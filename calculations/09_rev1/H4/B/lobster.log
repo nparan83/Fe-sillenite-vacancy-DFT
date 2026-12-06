@@ -1,0 +1,153 @@
+LOBSTER v6.0.0 (g++ 9.3.0)
+Copyright (C) 2026 by Chair of Solid-State and Quantum Chemistry, RWTH Aachen.
+All rights reserved. Contributions by S. Maintz, V. L. Deringer, M. Esser, R. Nelson, C. Ertural, P. C. Mueller, L. S. Reitz, M. Pauls, L. Sann, D. Schnieders, A. L. Tchougreeff, and R. Dronskowski
+starting on host barbun92 on 2026-12-04 at 11:59:13 +03 using 40 threads
+detecting used PAW program... Quantum Espresso
+initializing PW system...
+initializing Augmentations...
+recommended basis functions:
+Bi 5d 6p 6s 
+Fe 3d 3p 3s 4s 
+O 2p 2s 
+initializing LCAO system...
+setting up local basis functions...
+WARNING: You did not specify any basis functions in the lobsterin file.
+WARNING: Thus I will default to userecommendedbasisfunctions
+ O (pbevaspfit2015) 2s 2p_y 2p_z 2p_x 
+Bi (pbevaspfit2015) 6s 6p_y 6p_z 6p_x 5d_xy 5d_yz 5d_z^2 5d_xz 5d_x^2-y^2 
+Fe (pbevaspfit2015) 3s 4s 3p_y 3p_z 3p_x 3d_xy 3d_yz 3d_z^2 3d_xz 3d_x^2-y^2 
+INFO: There are more PAW bands than local basis functions available.
+INFO: To prevent trouble in orthonormalization and Hamiltonian reconstruction
+INFO: the PAW bands from 392 and upwards will be ignored.
+setting up CO interactions... found 125 interactions.
+projecting...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000966147
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000986782
+WARNING: If this value deviates too much from zero, please contact the author.
+******WARNING: PAW bands of k-point    0    0 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.000968224
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point    0    0 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.00096362
+WARNING: If this value deviates too much from zero, please contact the author.
+******WARNING: PAW bands of k-point    0 -0.5    0
+WARNING: only fulfill orthonormality with an accuracy of 0.000968223
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point    0 -0.5    0
+WARNING: only fulfill orthonormality with an accuracy of 0.00096362
+WARNING: If this value deviates too much from zero, please contact the author.
+******WARNING: PAW bands of k-point    0 -0.5 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.000972743
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point    0 -0.5 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.000976945
+WARNING: If this value deviates too much from zero, please contact the author.
+*******WARNING: PAW bands of k-point -0.5    0    0
+WARNING: only fulfill orthonormality with an accuracy of 0.000968223
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point -0.5    0    0
+WARNING: only fulfill orthonormality with an accuracy of 0.00096362
+WARNING: If this value deviates too much from zero, please contact the author.
+******WARNING: PAW bands of k-point -0.5    0 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.000972743
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point -0.5    0 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.000976945
+WARNING: If this value deviates too much from zero, please contact the author.
+******WARNING: PAW bands of k-point -0.5 -0.5    0
+WARNING: only fulfill orthonormality with an accuracy of 0.000972742
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point -0.5 -0.5    0
+WARNING: only fulfill orthonormality with an accuracy of 0.000976945
+WARNING: If this value deviates too much from zero, please contact the author.
+******WARNING: PAW bands of k-point -0.5 -0.5 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.000985432
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point -0.5 -0.5 -0.5
+WARNING: only fulfill orthonormality with an accuracy of 0.000983341
+WARNING: If this value deviates too much from zero, please contact the author.
+********
+
+WARNING: Cannot use the tetrahedron method for k-space integration and must fall
+WARNING: back to Gaussian smearing which can take significantly longer. Make
+WARNING: sure to use the tetrahedron method whenever applicable.
+
+calculating overlaps...
+post-processing projection...
+spillings for spin channel 1
+abs. charge spilling:   1.31%
+
+spillings for spin channel 2
+abs. charge spilling:   1.32%
+
+NOTE: The spilling is a measure for the relocation, *not* the absence of electrons.
+number of electrons recovered by projection: 625.0000 of 625
+
+calculating pDOS... using Gaussian smearing integration (sigma=0.2eV)
+writing DOSCAR.lobster...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+writing COOPCAR.lobster...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+Writing ICOOPLIST.lobster
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+calculating pCOHPs... using Gaussian smearing integration (sigma=0.2eV)
+writing CHARGE.lobster...
+Writing GROSSPOP.lobster...
+writing polarization to POLARIZATION.lobster...
+calculating Madelung energies...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+writing SitePotentials.lobster and MadelungEnergies.lobster...
+writing Valences.lobster...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+writing OxidationScores.lobster...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+writing COHPCAR.lobster...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+Writing ICOHPLIST.lobster
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+writing COBICAR.lobster...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+Writing ICOBILIST.lobster
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+finished in 1 h  3 min 35 s 958 ms of wall time
+            20 h 14 min 41 s 400 ms of user time
+            2 h 36 min  1 s  70 ms of sys  time

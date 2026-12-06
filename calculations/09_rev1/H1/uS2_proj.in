@@ -1,0 +1,7 @@
+&PROJWFC
+  prefix = 'uS2'
+  outdir = './out_uS2'
+  filpdos = 'pdos_uS2/uS2'
+  degauss = 0.01
+  DeltaE = 0.02
+/

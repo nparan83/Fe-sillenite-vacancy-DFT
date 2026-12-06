@@ -1,0 +1,7 @@
+&PROJWFC
+  prefix = 'lw_O39'
+  outdir = './out_lw_O39'
+  ngauss = 0
+  degauss = 0.005
+  lsym = .true.
+/

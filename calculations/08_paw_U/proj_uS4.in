@@ -1,0 +1,5 @@
+&PROJWFC
+  prefix='uS4', outdir='./out_uS4'
+  ngauss=0, degauss=0.01, DeltaE=0.02, Emin=-25.0, Emax=15.0
+  filpdos='pdos_uS4/uS4'
+/

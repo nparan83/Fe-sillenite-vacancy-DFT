@@ -1,0 +1,21 @@
+
+===== siteA =====
+  Bi_tet O komsulari (A) : [np.float64(2.187), np.float64(2.187), np.float64(2.187), np.float64(2.684), np.float64(3.085)]
+  koordinasyon (<2.5 A)  : 3
+  ELF_max (O yonleri HARIC, 1.5-2.5 A) = 0.3593
+  bu maksimumun ACIK YON ile acisi     =   69.2 derece
+  YORUM: yonelim zayif/yok
+
+===== lw_siteA =====
+  Bi_tet O komsulari (A) : [np.float64(2.187), np.float64(2.187), np.float64(2.187), np.float64(2.684), np.float64(3.085)]
+  koordinasyon (<2.5 A)  : 3
+  ELF_max (O yonleri HARIC, 1.5-2.5 A) = 0.3593
+  bu maksimumun ACIK YON ile acisi     =   69.2 derece
+  YORUM: yonelim zayif/yok
+
+===== siteB2 =====
+  Bi_tet O komsulari (A) : [np.float64(2.119), np.float64(2.119), np.float64(2.119), np.float64(3.152), np.float64(3.152)]
+  koordinasyon (<2.5 A)  : 3
+  ELF_max (O yonleri HARIC, 1.5-2.5 A) = 0.6705
+  bu maksimumun ACIK YON ile acisi     =    0.0 derece
+  YORUM: YALIN CIFT BOSLUGA BAKIYOR

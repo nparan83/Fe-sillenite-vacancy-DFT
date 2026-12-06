@@ -1,0 +1,7 @@
+/arf/scratch/nparan/Bi25FeO39/08_paw_U/../99_analiz/pdos_topla.py:31: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  " ".join(f"{k}={np.trapz(out[k][m],E[m]):7.3f}" for k in out))
+dosya: pdos_uC0/pdos_ozet.dat | E_F = 9.8712 | Bi_tet atom no = 26
+kolonlar: E-EF Fe_3d Bitet_6s Bitet_6p Bikaf_6s Bikaf_6p O_2p
+  VB tepesi    [ -1.0, +0.0] : Fe_3d=  0.967 Bitet_6s=  0.006 Bitet_6p=  0.001 Bikaf_6s=  0.002 Bikaf_6p=  0.005 O_2p=  1.785
+  CB tabani    [ +0.0, +2.0] : Fe_3d=  3.269 Bitet_6s=  0.007 Bitet_6p=  0.349 Bikaf_6s=  0.018 Bikaf_6p=  0.340 O_2p=  3.111
+  Bi-6s derin  [-12.0, -8.0] : Fe_3d=  0.031 Bitet_6s=  1.425 Bitet_6p=  0.034 Bikaf_6s=  1.399 Bikaf_6p=  0.046 O_2p=  9.487

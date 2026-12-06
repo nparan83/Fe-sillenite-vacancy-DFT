@@ -1,0 +1,6 @@
+&INPUTPP
+  prefix='siteC3a', outdir='../04_site_ABC/out_siteC3', plot_num=8
+/
+&PLOT
+  iflag=3, output_format=6, fileout='siteC3_elf.cube'
+/

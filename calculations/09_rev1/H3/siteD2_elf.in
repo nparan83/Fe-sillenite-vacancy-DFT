@@ -1,0 +1,11 @@
+&INPUTPP
+  prefix = 'siteD2'
+  outdir = './out_siteD2'
+  filplot = 'siteD2_elf.pp'
+  plot_num = 8
+/
+&PLOT
+  iflag = 3
+  output_format = 6
+  fileout = 'siteD2_elf.cube'
+/

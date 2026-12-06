@@ -1,0 +1,11 @@
+&INPUTPP
+  prefix = 'siteCp'
+  outdir = './out_siteCp'
+  filplot = 'siteCp_elf.pp'
+  plot_num = 8
+/
+&PLOT
+  iflag = 3
+  output_format = 6
+  fileout = 'siteCp_elf.cube'
+/

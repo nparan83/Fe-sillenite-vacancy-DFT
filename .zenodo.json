@@ -1,0 +1,8 @@
+{
+  "title": "Fe-sillenite-vacancy-DFT: data and scripts for the oxygen-vacancy site preference in Bi25FeO39",
+  "upload_type": "dataset",
+  "description": "Quantum ESPRESSO and LOBSTER input and output files, relaxed structures and analysis and figure scripts for N. Paran, 'Why the tetrahedral bismuth in iron sillenite is trivalent: oxygen-vacancy site preference and lone-pair activation in Bi25FeO39 from first principles' (J. Solid State Chem., under revision). The README maps every table and figure of the article to its files. Calculations were performed at TUBITAK ULAKBIM, High Performance and Grid Computing Center (TRUBA resources).",
+  "creators": [{"name": "Paran, Nejdet", "affiliation": "Department of Physics, Faculty of Science, Erciyes University", "orcid": "0000-0003-0317-0438"}],
+  "license": "cc-by-4.0",
+  "keywords": ["sillenite", "Bi25FeO39", "oxygen vacancy", "lone pair", "density functional theory", "Quantum ESPRESSO", "LOBSTER"]
+}

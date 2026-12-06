@@ -1,0 +1,28 @@
+
+===== lw_O40 =====
+  Bi_tet O komsulari (A) : [np.float64(2.044), np.float64(2.044), np.float64(2.044), np.float64(2.044), np.float64(3.333)]
+  koordinasyon (<2.5 A)  : 4
+  ELF_max (O yonleri HARIC, 1.5-2.5 A) = 0.1665
+  bu maksimumun ACIK YON ile acisi     =   45.6 derece
+  YORUM: yonelim zayif/yok
+
+===== lw_O39 =====
+  Bi_tet O komsulari (A) : [np.float64(2.044), np.float64(2.044), np.float64(2.044), np.float64(2.044), np.float64(3.333)]
+  koordinasyon (<2.5 A)  : 4
+  ELF_max (O yonleri HARIC, 1.5-2.5 A) = 0.1576
+  bu maksimumun ACIK YON ile acisi     =  134.4 derece
+  YORUM: yonelim zayif/yok
+
+===== siteC =====
+  Bi_tet O komsulari (A) : [np.float64(2.237), np.float64(2.249), np.float64(2.279), np.float64(2.437), np.float64(2.843)]
+  koordinasyon (<2.5 A)  : 4
+  ELF_max (O yonleri HARIC, 1.5-2.5 A) = 0.3355
+  bu maksimumun ACIK YON ile acisi     =   53.8 derece
+  YORUM: yonelim zayif/yok
+
+===== siteC3 =====
+  Bi_tet O komsulari (A) : [np.float64(2.237), np.float64(2.249), np.float64(2.279), np.float64(2.437), np.float64(2.843)]
+  koordinasyon (<2.5 A)  : 4
+  ELF_max (O yonleri HARIC, 1.5-2.5 A) = 0.3355
+  bu maksimumun ACIK YON ile acisi     =   53.8 derece
+  YORUM: yonelim zayif/yok

@@ -1,0 +1,240 @@
+=== H1
+uB0.out:! -24613.45521184
+uB2.out:! -24613.38984172
+uB4.out:! -24613.32926252
+uB6.out:! -24613.27329840
+uS2.out:! -24654.90952798
+uB0: nk=4 M=5.000 N_up/N_dw=315/310 E_F=9.8247 eV
+  up: VBM-E_F=-0.542  CBM-E_F=+1.089  gap=1.630 eV
+  dw: VBM-E_F=-1.119  CBM-E_F=+1.014  gap=2.133 eV
+  temel gap = 1.556 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.04,-0.54]: Bikaf6p=0.077 Bikaf6s=0.040 Bitet6p=0.000 Bitet6s=0.000 Fe3d=0.608 O2p=1.140
+   up CB [+1.09,+1.59]: Bikaf6p=1.345 Bikaf6s=0.075 Bitet6p=0.079 Bitet6s=0.025 Fe3d=0.002 O2p=0.417
+   dw VB [-1.62,-1.12]: Bikaf6p=0.463 Bikaf6s=0.909 Bitet6p=0.011 Bitet6s=0.015 Fe3d=0.030 O2p=6.161
+   dw CB [+1.01,+1.51]: Bikaf6p=1.302 Bikaf6s=0.066 Bitet6p=0.058 Bitet6s=0.018 Fe3d=1.391 O2p=0.569
+uB2: nk=4 M=5.000 N_up/N_dw=315/310 E_F=9.7926 eV
+  up: VBM-E_F=-0.862  CBM-E_F=+1.123  gap=1.985 eV
+  dw: VBM-E_F=-1.083  CBM-E_F=+1.090  gap=2.174 eV
+  temel gap = 1.953 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.36,-0.86]: Bikaf6p=0.230 Bikaf6s=0.361 Bitet6p=0.002 Bitet6s=0.003 Fe3d=0.448 O2p=3.716
+   up CB [+1.12,+1.62]: Bikaf6p=1.339 Bikaf6s=0.075 Bitet6p=0.078 Bitet6s=0.024 Fe3d=0.001 O2p=0.412
+   dw VB [-1.58,-1.08]: Bikaf6p=0.443 Bikaf6s=0.876 Bitet6p=0.010 Bitet6s=0.014 Fe3d=0.029 O2p=5.941
+   dw CB [+1.09,+1.59]: Bikaf6p=1.406 Bikaf6s=0.070 Bitet6p=0.070 Bitet6s=0.021 Fe3d=0.920 O2p=0.502
+uB4: nk=4 M=5.000 N_up/N_dw=315/310 E_F=9.7599 eV
+  up: VBM-E_F=-1.018  CBM-E_F=+1.159  gap=2.177 eV
+  dw: VBM-E_F=-1.049  CBM-E_F=+1.142  gap=2.191 eV
+  temel gap = 2.159 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.52,-1.02]: Bikaf6p=0.512 Bikaf6s=0.904 Bitet6p=0.009 Bitet6s=0.013 Fe3d=0.267 O2p=7.531
+   up CB [+1.16,+1.66]: Bikaf6p=1.342 Bikaf6s=0.075 Bitet6p=0.078 Bitet6s=0.025 Fe3d=0.000 O2p=0.413
+   dw VB [-1.55,-1.05]: Bikaf6p=0.474 Bikaf6s=0.929 Bitet6p=0.011 Bitet6s=0.015 Fe3d=0.032 O2p=6.303
+   dw CB [+1.14,+1.64]: Bikaf6p=1.376 Bikaf6s=0.072 Bitet6p=0.078 Bitet6s=0.023 Fe3d=0.120 O2p=0.416
+uB6: nk=4 M=5.000 N_up/N_dw=315/310 E_F=9.7195 eV
+  up: VBM-E_F=-1.057  CBM-E_F=+1.203  gap=2.260 eV
+  dw: VBM-E_F=-1.008  CBM-E_F=+1.193  gap=2.201 eV
+  temel gap = 2.201 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.56,-1.06]: Bikaf6p=0.647 Bikaf6s=1.132 Bitet6p=0.014 Bitet6s=0.017 Fe3d=0.167 O2p=9.211
+   up CB [+1.20,+1.70]: Bikaf6p=1.348 Bikaf6s=0.075 Bitet6p=0.079 Bitet6s=0.025 Fe3d=0.000 O2p=0.416
+   dw VB [-1.51,-1.01]: Bikaf6p=0.470 Bikaf6s=0.925 Bitet6p=0.011 Bitet6s=0.015 Fe3d=0.031 O2p=6.271
+   dw CB [+1.19,+1.69]: Bikaf6p=1.361 Bikaf6s=0.073 Bitet6p=0.078 Bitet6s=0.024 Fe3d=0.042 O2p=0.410
+uS2: nk=4 M=5.000 N_up/N_dw=318/313 E_F=9.3454 eV
+  up: VBM-E_F=-0.289  CBM-E_F=+0.285  gap=0.574 eV
+  dw: VBM-E_F=-0.611  CBM-E_F=+0.286  gap=0.898 eV
+  temel gap = 0.574 eV
+=== H2
+U  a(A)     V(A^3)    P(kbar)  E_son(Ry)          M_top  m_Fe(kure)  bfgs  Lowdin m_Fe
+0  10.2792    1086.12    -0.04    -24613.46321750   5.00     3.5014  OK  3.8204
+2  10.2801    1086.42    -0.01    -24613.39778913   5.00     3.6033  OK  3.9325
+4  10.2812    1086.77    -0.02    -24613.33733868   5.00     3.6941  OK  4.0340
+6  10.2822    1087.08    -0.01    -24613.28165886   5.00     3.7799  OK  4.1319
+Deney: a = 10.184(9) A (Radaev 1991, notron); ONCV U=0 safvc1: a = 10.3722 A
+vcB0: nk=4 M=5.000 N_up/N_dw=315/310 E_F=10.2420 eV
+  up: VBM-E_F=-0.629  CBM-E_F=+0.990  gap=1.619 eV
+  dw: VBM-E_F=-1.185  CBM-E_F=+0.893  gap=2.077 eV
+  temel gap = 1.522 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.13,-0.63]: Bikaf6p=0.075 Bikaf6s=0.042 Bitet6p=0.000 Bitet6s=0.000 Fe3d=0.604 O2p=1.127
+   up CB [+0.99,+1.49]: Bikaf6p=1.217 Bikaf6s=0.073 Bitet6p=0.066 Bitet6s=0.021 Fe3d=0.002 O2p=0.369
+   dw VB [-1.68,-1.18]: Bikaf6p=0.460 Bikaf6s=0.954 Bitet6p=0.009 Bitet6s=0.012 Fe3d=0.025 O2p=6.063
+   dw CB [+0.89,+1.39]: Bikaf6p=1.136 Bikaf6s=0.061 Bitet6p=0.044 Bitet6s=0.013 Fe3d=1.371 O2p=0.516
+vcB2: nk=4 M=5.000 N_up/N_dw=315/310 E_F=10.2048 eV
+  up: VBM-E_F=-0.986  CBM-E_F=+1.024  gap=2.010 eV
+  dw: VBM-E_F=-1.148  CBM-E_F=+0.971  gap=2.119 eV
+  temel gap = 1.956 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.49,-0.99]: Bikaf6p=0.330 Bikaf6s=0.587 Bitet6p=0.004 Bitet6s=0.005 Fe3d=0.439 O2p=5.039
+   up CB [+1.02,+1.52]: Bikaf6p=1.229 Bikaf6s=0.074 Bitet6p=0.068 Bitet6s=0.022 Fe3d=0.001 O2p=0.376
+   dw VB [-1.65,-1.15]: Bikaf6p=0.484 Bikaf6s=0.997 Bitet6p=0.009 Bitet6s=0.013 Fe3d=0.029 O2p=6.332
+   dw CB [+0.97,+1.47]: Bikaf6p=1.251 Bikaf6s=0.066 Bitet6p=0.057 Bitet6s=0.017 Fe3d=1.000 O2p=0.469
+vcB4: nk=4 M=5.000 N_up/N_dw=315/310 E_F=10.1655 eV
+  up: VBM-E_F=-1.137  CBM-E_F=+1.060  gap=2.197 eV
+  dw: VBM-E_F=-1.112  CBM-E_F=+1.029  gap=2.141 eV
+  temel gap = 2.141 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.64,-1.14]: Bikaf6p=0.641 Bikaf6s=1.163 Bitet6p=0.011 Bitet6s=0.014 Fe3d=0.263 O2p=8.952
+   up CB [+1.06,+1.56]: Bikaf6p=1.219 Bikaf6s=0.073 Bitet6p=0.067 Bitet6s=0.021 Fe3d=0.000 O2p=0.370
+   dw VB [-1.61,-1.11]: Bikaf6p=0.497 Bikaf6s=1.021 Bitet6p=0.010 Bitet6s=0.013 Fe3d=0.030 O2p=6.483
+   dw CB [+1.03,+1.53]: Bikaf6p=1.217 Bikaf6s=0.068 Bitet6p=0.063 Bitet6s=0.020 Fe3d=0.160 O2p=0.366
+vcB6: nk=4 M=5.000 N_up/N_dw=315/310 E_F=10.1248 eV
+  up: VBM-E_F=-1.106  CBM-E_F=+1.098  gap=2.204 eV
+  dw: VBM-E_F=-1.074  CBM-E_F=+1.078  gap=2.152 eV
+  temel gap = 2.152 eV
+  kenar karakteri (0.5 eV pencere, toplam durum sayisi): Bikaf6p Bikaf6s Bitet6p Bitet6s Fe3d O2p
+   up VB [-1.61,-1.11]: Bikaf6p=0.663 Bikaf6s=1.223 Bitet6p=0.011 Bitet6s=0.014 Fe3d=0.149 O2p=9.327
+   up CB [+1.10,+1.60]: Bikaf6p=1.209 Bikaf6s=0.072 Bitet6p=0.065 Bitet6s=0.021 Fe3d=0.000 O2p=0.364
+   dw VB [-1.57,-1.07]: Bikaf6p=0.480 Bikaf6s=0.995 Bitet6p=0.009 Bitet6s=0.012 Fe3d=0.027 O2p=6.299
+   dw CB [+1.08,+1.58]: Bikaf6p=1.222 Bikaf6s=0.070 Bitet6p=0.066 Bitet6s=0.021 Fe3d=0.057 O2p=0.365
+=== H3
+A (ref) +0.636 eV, C (ref) +0.822 eV
+siteD1: YAKINSADI | scf adimi 86 | E = -4880.25790368 Ry | E - E_B = +0.847 eV | M = 5.00
+   en buyuk kaymalar: Bi#3 0.393 A, Bi#7 0.393 A, Bi#11 0.393 A | bos CIF O siteleri: [30]
+siteD2: YAKINSADI | scf adimi 72 | E = -4880.23747930 Ry | E - E_B = +1.125 eV | M = 5.00
+   en buyuk kaymalar: Bi#22 0.433 A, Bi#18 0.433 A, Bi#14 0.433 A | bos CIF O siteleri: [33]
+siteCp: BITMEDI | scf adimi 28 | E = -4880.23318576 Ry | E - E_B = +1.183 eV | M = 5.00
+   en buyuk kaymalar: O#62 0.683 A, Bi#25 0.522 A, Bi#2 0.257 A | bos CIF O siteleri: [17]
+=== H4
+--- saf
+WARNING: You did not specify any basis functions in the lobsterin file.
+WARNING: Thus I will default to userecommendedbasisfunctions
+projecting...WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000999205
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.0010006
+WARNING: If this value deviates too much from zero, please contact the author.
+                                                             for spin 1       for spin 2 
+         1       Bi2       O30    2.58685    -1   0   0        -0.73994         -0.72161 
+         2       Bi2       O34    2.11999    -1   0   0        -2.17591         -2.18137 
+         3       Bi2       O43    2.29987     0   0   0        -1.35630         -1.36124 
+         4       Bi2       O44    2.61394    -1   0   0        -0.60850         -0.60567 
+         5       Bi2       O55    2.25572     0   0   0        -1.53260         -1.53534 
+       121      Bi26       O63    2.03071     0   0   0        -2.74830         -2.74858 
+       122      Bi26       O64    2.03071     0   0   0        -2.74830         -2.74858 
+       123      Bi26       O65    2.03071     0   0   0        -2.74830         -2.74858 
+       124      Bi26       O66    2.03071     0   0   0        -2.74830         -2.74858 
+       125      Bi26       O63    2.03071     0   0   0        -2.74830         -2.74858 
+       126      Bi26       O64    2.03071     0   0   0        -2.74830         -2.74858 
+       127      Bi26       O65    2.03071     0   0   0        -2.74830         -2.74858 
+       128      Bi26       O66    2.03071     0   0   0        -2.74830         -2.74858 
+       129       Bi2       O30    9.38880     0   0   0         0.00001          0.00001 
+       130       Bi2       O34   10.31595     0   0   0        -0.00000         -0.00000 
+       131       Bi2       O43    2.29987     0   0   0        -1.35630         -1.36124 
+       132       Bi2       O44    9.12813     0   0   0        -0.00012         -0.00009 
+       133       Bi2       O55    2.25572     0   0   0        -1.53260         -1.53534 
+      2      Bi                1.40                  1.28 
+     26      Bi                1.85                  1.70 
+--- B
+WARNING: You did not specify any basis functions in the lobsterin file.
+WARNING: Thus I will default to userecommendedbasisfunctions
+projecting...WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000966147
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000986782
+WARNING: If this value deviates too much from zero, please contact the author.
+                                                             for spin 1       for spin 2 
+         1       Bi2       O34    2.11432    -1   0   0        -2.20777         -2.21284 
+         2       Bi2       O43    2.23673     0   0   0        -1.59014         -1.59845 
+         3       Bi2       O44    2.55884    -1   0   0        -0.70511         -0.70485 
+         4       Bi2       O55    2.27095     0   0   0        -1.47369         -1.47441 
+       109      Bi26       O63    2.11869     0   0   0        -2.18384         -2.18563 
+       110      Bi26       O64    2.11869     0   0   0        -2.18384         -2.18563 
+       111      Bi26       O65    2.11869     0   0   0        -2.18384         -2.18563 
+       112      Bi26       O63    2.11869     0   0   0        -2.18384         -2.18563 
+       113      Bi26       O64    2.11869     0   0   0        -2.18384         -2.18563 
+       114      Bi26       O65    2.11869     0   0   0        -2.18384         -2.18563 
+       115       Bi2       O34   10.28389     0   0   0        -0.00000         -0.00000 
+       116       Bi2       O43    2.23673     0   0   0        -1.59014         -1.59845 
+       117       Bi2       O44    9.10096     0   0   0        -0.00013         -0.00015 
+       118       Bi2       O55    2.27095     0   0   0        -1.47369         -1.47441 
+      2      Bi                1.40                  1.28 
+     26      Bi                1.23                  1.13 
+--- A
+WARNING: You did not specify any basis functions in the lobsterin file.
+WARNING: Thus I will default to userecommendedbasisfunctions
+projecting...WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.00099155
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000995882
+WARNING: If this value deviates too much from zero, please contact the author.
+                                                             for spin 1       for spin 2 
+         1       Bi2       O29    2.43884    -1   0   0        -1.00745         -0.98341 
+         2       Bi2       O33    2.12329    -1   0   0        -2.17424         -2.18380 
+         3       Bi2       O42    2.36804     0   0   0        -1.11116         -1.14253 
+         4       Bi2       O43    2.61175    -1   0   0        -0.58193         -0.58534 
+         5       Bi2       O54    2.23129     0   0   0        -1.62386         -1.63216 
+       109      Bi26       O62    2.18662     0   0   0        -1.82321         -1.82396 
+       110      Bi26       O63    2.68373     0   0   0        -0.40912         -0.40918 
+       111      Bi26       O64    2.18662     0   0   0        -1.82321         -1.82396 
+       112      Bi26       O65    2.18662     0   0   0        -1.82321         -1.82396 
+       113      Bi26       O62    2.18662     0   0   0        -1.82321         -1.82396 
+       114      Bi26       O63    2.68373     0   0   0        -0.40912         -0.40918 
+       115      Bi26       O64    2.18662     0   0   0        -1.82321         -1.82396 
+       116      Bi26       O65    2.18662     0   0   0        -1.82321         -1.82396 
+       117       Bi2       O29    9.44321     0   0   0         0.00001          0.00001 
+       118       Bi2       O33   10.19404     0   0   0        -0.00000         -0.00000 
+       119       Bi2       O42    2.36804     0   0   0        -1.11116         -1.14253 
+       120       Bi2       O43    9.14147     0   0   0        -0.00008         -0.00011 
+       121       Bi2       O54    2.23129     0   0   0        -1.62386         -1.63216 
+      2      Bi                1.41                  1.28 
+     26      Bi                1.30                  1.19 
+--- C
+WARNING: You did not specify any basis functions in the lobsterin file.
+WARNING: Thus I will default to userecommendedbasisfunctions
+projecting...WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000971211
+WARNING: If this value deviates too much from zero, please contact the author.
+WARNING: PAW bands of k-point 0 0 0
+WARNING: only fulfill orthonormality with an accuracy of 0.000974011
+WARNING: If this value deviates too much from zero, please contact the author.
+                                                             for spin 1       for spin 2 
+         1       Bi2       O30    2.68494    -1   0   0        -0.57053         -0.55773 
+         2       Bi2       O33    2.11216    -1   0   0        -2.25283         -2.25965 
+         3       Bi2       O42    2.26830     0   0   0        -1.45844         -1.47411 
+         4       Bi2       O43    2.47798    -1   0   0        -0.84775         -0.84943 
+         5       Bi2       O54    2.28058     0   0   0        -1.41894         -1.42003 
+       111      Bi26       O62    2.27858     0   0   0        -1.42615         -1.42621 
+       112      Bi26       O63    2.43667     0   0   0        -0.84701         -0.84703 
+       113      Bi26       O64    2.24919     0   0   0        -1.54366         -1.54402 
+       114      Bi26       O65    2.23664     0   0   0        -1.58034         -1.58269 
+       115      Bi26       O62    2.27858     0   0   0        -1.42615         -1.42621 
+       116      Bi26       O63    2.43667     0   0   0        -0.84701         -0.84703 
+       117      Bi26       O64    2.24919     0   0   0        -1.54366         -1.54402 
+       118      Bi26       O65    2.23664     0   0   0        -1.58034         -1.58269 
+       119       Bi2       O30    9.39271     0   0   0        -0.00005         -0.00007 
+       120       Bi2       O33   10.28043     0   0   0        -0.00001         -0.00001 
+       121       Bi2       O42    2.26830     0   0   0        -1.45844         -1.47411 
+       122       Bi2       O43    9.19443     0   0   0        -0.00016         -0.00015 
+       123       Bi2       O54    2.28058     0   0   0        -1.41894         -1.42003 
+      2      Bi                1.39                  1.27 
+     26      Bi                1.33                  1.22 
+=== boyut
+6.6M	H4/A/COHPCAR.lobster
+5.5M	H4/B/COHPCAR.lobster
+6.6M	H4/C/COHPCAR.lobster
+6.7M	H4/saf/COHPCAR.lobster
+3.2M	H4/A/DOSCAR.lobster
+3.2M	H4/B/DOSCAR.lobster
+3.2M	H4/C/DOSCAR.lobster
+3.2M	H4/saf/DOSCAR.lobster
+40K	H4/A/ICOHPLIST.lobster
+32K	H4/B/ICOHPLIST.lobster
+40K	H4/C/ICOHPLIST.lobster
+40K	H4/saf/ICOHPLIST.lobster
+=== maliyet
+7128379         rev1_H1  COMPLETED   01:04:49         40 
+7128380         rev1_H2  COMPLETED   07:39:45         40 
+7128381         rev1_H2  COMPLETED   13:33:08         40 
+7128382         rev1_H2  COMPLETED   13:42:24         40 
+7128383         rev1_H2  COMPLETED   15:12:18         40 
+7128384         rev1_H3  COMPLETED   14:55:39         40 
+7128385         rev1_H3  COMPLETED   12:24:05         40 
+7128386         rev1_H3    RUNNING   10:40:55         40 
+7129411         rev1_H4  COMPLETED   01:21:12         40 
+7129461         rev1_H4  COMPLETED   01:20:47         40 
+7129462         rev1_H4  COMPLETED   01:18:35         40 
+7129463         rev1_H4  COMPLETED   01:23:17         40 

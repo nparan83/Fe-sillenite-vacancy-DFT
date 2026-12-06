@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Fe(Bi5O8)5
+_symmetry_space_group_name_H-M   P23
+_cell_length_a   10.36248500
+_cell_length_b   10.36248500
+_cell_length_c   10.36248500
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   195
+_chemical_formula_structural   Fe(Bi5O8)5
+_chemical_formula_sum   'Fe1 Bi25 O40'
+_cell_volume   1112.73499011
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z'
+  3  'x, -y, -z'
+  4  '-x, y, -z'
+  5  'z, x, y'
+  6  'z, -x, -y'
+  7  '-z, x, -y'
+  8  '-z, -x, y'
+  9  'y, z, x'
+  10  '-y, z, -x'
+  11  '-y, -z, x'
+  12  'y, -z, -x'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Fe+  1.0
+  Bi3+  3.0
+  O2-  -2.0
+  O-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe+  Fe0  1  0.00000000  0.00000000  0.00000000  1
+  Bi3+  Bi1  12  0.01312800  0.31467700  0.82548000  1
+  Bi3+  Bi2  12  0.17631000  0.31927800  0.48487100  1
+  Bi3+  Bi3  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O4  12  0.01055200  0.24769000  0.36708800  1
+  O2-  O5  12  0.13072800  0.48844400  0.75336500  1
+  O-  O6  4  0.10771100  0.10771100  0.10771100  1
+  O2-  O7  4  0.19107200  0.19107200  0.80892800  1
+  O2-  O8  4  0.31432400  0.31432400  0.31432400  1
+  O2-  O9  4  0.38614200  0.38614200  0.61385800  1

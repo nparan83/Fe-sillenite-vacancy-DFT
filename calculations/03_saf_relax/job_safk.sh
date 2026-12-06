@@ -1,0 +1,24 @@
+#!/bin/bash
+#SBATCH -J Bi40_safk
+#SBATCH -p hamsi
+#SBATCH -A nparan
+#SBATCH -N 1
+#SBATCH -n 56
+#SBATCH --time=6:00:00
+#SBATCH --output=safk_%j.out
+#SBATCH --error=safk_%j.err
+
+export OMP_NUM_THREADS=1
+module purge
+module load comp/oneapi/2023
+module load lib/hdf5/1.14.3-oneapi-2023.0
+module load apps/espresso/7.2-oneapi-2023.0
+
+cd $SLURM_SUBMIT_DIR
+for T in safk2 safk3 safk4; do
+  echo "### $T basladi $(date +%H:%M:%S)"
+  mpirun pw.x -in ${T}.in > ${T}.out 2>&1
+  echo "### $T bitti   $(date +%H:%M:%S)  $(grep -c 'JOB DONE' ${T}.out) JOB_DONE"
+  rm -rf out_${T}/${T}.save/wfc*.dat out_${T}/${T}.wfc*
+done
+echo "### HEPSI BITTI $(date)"

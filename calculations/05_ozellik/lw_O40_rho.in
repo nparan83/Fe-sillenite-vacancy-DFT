@@ -1,0 +1,11 @@
+&INPUTPP
+  prefix   = 'lw_O40'
+  outdir   = './out_lw_O40'
+  plot_num = 0
+  spin_component = 0
+/
+&PLOT
+  iflag = 3
+  output_format = 6
+  fileout = 'lw_O40_rho.cube'
+/

@@ -1,0 +1,7 @@
+&PROJWFC
+  prefix = 'uB2'
+  outdir = './out_uB2'
+  filpdos = 'pdos_uB2/uB2'
+  degauss = 0.01
+  DeltaE = 0.02
+/

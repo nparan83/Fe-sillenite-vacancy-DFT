@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the article and this dataset."
+title: "Fe-sillenite-vacancy-DFT: data and scripts for the oxygen-vacancy site preference in Bi25FeO39"
+type: dataset
+authors:
+  - family-names: Paran
+    given-names: Nejdet
+    affiliation: "Department of Physics, Faculty of Science, Erciyes University"
+    orcid: "https://orcid.org/0000-0003-0317-0438"
+license: CC-BY-4.0
+repository-code: "https://github.com/nparan83/fe-sillenite-vacancy-dft"
+keywords: [sillenite, Bi25FeO39, oxygen vacancy, lone pair, density functional theory, Quantum ESPRESSO, LOBSTER]

@@ -1,0 +1,3958 @@
+
+     Program PWSCF v.7.2 starts on 12Aug2026 at 18:31:45 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    56 processors
+
+     MPI processes distributed on     1 nodes
+     178249 MiB available memory on the printing compute node when the environment starts
+ 
+     Reading input from Fe2O3_afm1.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+
+     File ./out_Fe2O3_afm1/Fe2O3_afm1.update deleted, as requested
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+ 
+     K-points division:     npool     =       2
+     R & G space division:  proc/nbgrp/npool/nimage =      28
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+ 
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min          79      79     22                 2401     2401     368
+     Max          80      80     23                 2405     2405     373
+     Sum        2237    2237    641                67303    67303   10389
+ 
+     Using Slab Decomposition
+ 
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      10.3027  a.u.
+     unit-cell volume          =     695.7217 (a.u.)^3
+     number of atoms/cell      =           10
+     number of atomic types    =            3
+     number of electrons       =       100.00
+     number of Kohn-Sham states=           60
+     kinetic-energy cutoff     =      80.0000  Ry
+     charge density cutoff     =     320.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.2000
+     number of iterations used =            8  local-TF  mixing
+     energy convergence thresh.=      1.0E-05
+     force convergence thresh. =      1.0E-04
+     press convergence thresh. =      1.0E-01
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     nstep                     =          300
+
+
+     celldm(1)=  10.302689  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   0.884268  -0.466980   0.000000 )  
+               a(2) = (   0.884268   0.466980   0.000000 )  
+               a(3) = (   0.637657   0.000000   0.770321 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  0.565440 -1.070710 -0.468060 )  
+               b(2) = (  0.565440  1.070710 -0.468060 )  
+               b(3) = (  0.000000  0.000000  1.298161 )  
+
+
+     PseudoPot. # 1 for Fe read from file:
+     /arf/scratch/nparan/Bi25FeO39/00_pseudo/Fe_ONCV_PBE-1.0.upf
+     MD5 check sum: fe283b6ba02a3a1f8320501f93d169b6
+     Pseudo is Norm-conserving, Zval = 16.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of  602 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     PseudoPot. # 2 for Fe read from file:
+     /arf/scratch/nparan/Bi25FeO39/00_pseudo/Fe_ONCV_PBE-1.0.upf
+     MD5 check sum: fe283b6ba02a3a1f8320501f93d169b6
+     Pseudo is Norm-conserving, Zval = 16.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of  602 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     PseudoPot. # 3 for O  read from file:
+     /arf/scratch/nparan/Bi25FeO39/00_pseudo/O_ONCV_PBE-1.0.upf
+     MD5 check sum: 80a85145cbbb6f60b39549a50e3ff56c
+     Pseudo is Norm-conserving, Zval =  6.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of  602 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+
+     atomic species   valence    mass     pseudopotential
+        Fe1           16.00    55.84500     Fe( 1.00)
+        Fe2           16.00    55.84500     Fe( 1.00)
+        O              6.00    15.99900     O ( 1.00)
+
+     Starting magnetic structure 
+     atomic species   magnetization
+        Fe1          0.700
+        Fe2         -0.700
+        O            0.000
+
+      2 Sym. Ops. (no inversion) found ( 1 have fractional translation)
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1           Fe1 tau(   1) = (   0.3493242   0.0000000   0.1118330  )
+         2           Fe2 tau(   2) = (   2.0568682   0.0000000   0.6584877  )
+         3           Fe1 tau(   3) = (   0.8537720   0.0000000   0.2733274  )
+         4           Fe2 tau(   4) = (   1.5524204   0.0000000   0.4969933  )
+         5           O   tau(   5) = (   0.9956917  -0.3243639   0.3424839  )
+         6           O   tau(   6) = (   1.4105007   0.3243639   0.4278368  )
+         7           O   tau(   7) = (   1.0916723   0.1426161   0.0426765  )
+         8           O   tau(   8) = (   1.3145201  -0.1426161   0.7276442  )
+         9           O   tau(   9) = (   0.9203764   0.1817478   0.5777405  )
+        10           O   tau(  10) = (   1.4858160  -0.1817478   0.1925802  )
+
+     number of k points=    68  Gaussian smearing, width (Ry)=  0.0050
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0046296
+        k(    2) = (   0.0000000   0.0000000   0.2163601), wk =   0.0092593
+        k(    3) = (   0.0000000   0.0000000   0.4327202), wk =   0.0092593
+        k(    4) = (   0.0000000   0.0000000  -0.6490803), wk =   0.0046296
+        k(    5) = (   0.0942399   0.1784516  -0.0780100), wk =   0.0185185
+        k(    6) = (   0.0942399   0.1784516   0.1383501), wk =   0.0185185
+        k(    7) = (   0.0942399   0.1784516   0.3547102), wk =   0.0185185
+        k(    8) = (   0.0942399   0.1784516  -0.7270903), wk =   0.0185185
+        k(    9) = (   0.0942399   0.1784516  -0.5107302), wk =   0.0185185
+        k(   10) = (   0.0942399   0.1784516  -0.2943701), wk =   0.0185185
+        k(   11) = (   0.1884798   0.3569032  -0.1560200), wk =   0.0185185
+        k(   12) = (   0.1884798   0.3569032   0.0603401), wk =   0.0185185
+        k(   13) = (   0.1884798   0.3569032   0.2767002), wk =   0.0185185
+        k(   14) = (   0.1884798   0.3569032  -0.8051003), wk =   0.0185185
+        k(   15) = (   0.1884798   0.3569032  -0.5887402), wk =   0.0185185
+        k(   16) = (   0.1884798   0.3569032  -0.3723801), wk =   0.0185185
+        k(   17) = (  -0.2827198  -0.5353548   0.2340300), wk =   0.0092593
+        k(   18) = (  -0.2827198  -0.5353548   0.4503901), wk =   0.0185185
+        k(   19) = (  -0.2827198  -0.5353548   0.6667502), wk =   0.0185185
+        k(   20) = (  -0.2827198  -0.5353548  -0.4150503), wk =   0.0092593
+        k(   21) = (   0.1884798   0.0000000  -0.1560200), wk =   0.0092593
+        k(   22) = (   0.1884798   0.0000000   0.0603401), wk =   0.0092593
+        k(   23) = (   0.1884798   0.0000000   0.2767002), wk =   0.0092593
+        k(   24) = (   0.1884798   0.0000000  -0.8051003), wk =   0.0092593
+        k(   25) = (   0.1884798   0.0000000  -0.5887402), wk =   0.0092593
+        k(   26) = (   0.1884798   0.0000000  -0.3723801), wk =   0.0092593
+        k(   27) = (   0.2827198   0.1784516  -0.2340300), wk =   0.0185185
+        k(   28) = (   0.2827198   0.1784516  -0.0176699), wk =   0.0185185
+        k(   29) = (   0.2827198   0.1784516   0.1986902), wk =   0.0185185
+        k(   30) = (   0.2827198   0.1784516  -0.8831103), wk =   0.0185185
+        k(   31) = (   0.2827198   0.1784516  -0.6667502), wk =   0.0185185
+        k(   32) = (   0.2827198   0.1784516  -0.4503901), wk =   0.0185185
+        k(   33) = (  -0.1884798  -0.7138064   0.1560200), wk =   0.0185185
+        k(   34) = (  -0.1884798  -0.7138064   0.3723801), wk =   0.0185185
+        k(   35) = (  -0.1884798  -0.7138064   0.5887402), wk =   0.0185185
+        k(   36) = (  -0.1884798  -0.7138064  -0.4930603), wk =   0.0185185
+        k(   37) = (  -0.1884798  -0.7138064  -0.2767002), wk =   0.0185185
+        k(   38) = (  -0.1884798  -0.7138064  -0.0603401), wk =   0.0185185
+        k(   39) = (  -0.0942399  -0.5353548   0.0780100), wk =   0.0185185
+        k(   40) = (  -0.0942399  -0.5353548   0.2943701), wk =   0.0185185
+        k(   41) = (  -0.0942399  -0.5353548   0.5107302), wk =   0.0185185
+        k(   42) = (  -0.0942399  -0.5353548  -0.5710703), wk =   0.0185185
+        k(   43) = (  -0.0942399  -0.5353548  -0.3547102), wk =   0.0185185
+        k(   44) = (  -0.0942399  -0.5353548  -0.1383501), wk =   0.0185185
+        k(   45) = (   0.0000000  -0.3569032  -0.0000000), wk =   0.0092593
+        k(   46) = (   0.0000000  -0.3569032   0.2163601), wk =   0.0185185
+        k(   47) = (   0.0000000  -0.3569032   0.4327202), wk =   0.0185185
+        k(   48) = (   0.0000000  -0.3569032  -0.6490803), wk =   0.0092593
+        k(   49) = (   0.3769597   0.0000000  -0.3120400), wk =   0.0092593
+        k(   50) = (   0.3769597   0.0000000  -0.0956799), wk =   0.0092593
+        k(   51) = (   0.3769597   0.0000000   0.1206802), wk =   0.0092593
+        k(   52) = (   0.3769597   0.0000000  -0.9611203), wk =   0.0092593
+        k(   53) = (   0.3769597   0.0000000  -0.7447602), wk =   0.0092593
+        k(   54) = (   0.3769597   0.0000000  -0.5284001), wk =   0.0092593
+        k(   55) = (  -0.0942399  -0.8922580   0.0780100), wk =   0.0185185
+        k(   56) = (  -0.0942399  -0.8922580   0.2943701), wk =   0.0185185
+        k(   57) = (  -0.0942399  -0.8922580   0.5107302), wk =   0.0185185
+        k(   58) = (  -0.0942399  -0.8922580  -0.5710703), wk =   0.0185185
+        k(   59) = (  -0.0942399  -0.8922580  -0.3547102), wk =   0.0185185
+        k(   60) = (  -0.0942399  -0.8922580  -0.1383501), wk =   0.0185185
+        k(   61) = (  -0.0000000  -0.7138064   0.0000000), wk =   0.0092593
+        k(   62) = (  -0.0000000  -0.7138064   0.2163601), wk =   0.0185185
+        k(   63) = (  -0.0000000  -0.7138064   0.4327202), wk =   0.0185185
+        k(   64) = (  -0.0000000  -0.7138064  -0.6490803), wk =   0.0092593
+        k(   65) = (  -0.5654395   0.0000000   0.4680600), wk =   0.0046296
+        k(   66) = (  -0.5654395   0.0000000   0.6844201), wk =   0.0092593
+        k(   67) = (  -0.5654395   0.0000000   0.9007802), wk =   0.0092593
+        k(   68) = (  -0.5654395   0.0000000  -0.1810203), wk =   0.0046296
+
+     Dense  grid:    67303 G-vectors     FFT dimensions: (  60,  60,  60)
+
+     Estimated max dynamical RAM per process >      32.22 MB
+
+     Estimated total dynamical RAM >       1.73 GB
+     Generating pointlists ...
+     new r_m :   0.1488 (alat units)  1.5331 (a.u.) for type    1
+     new r_m :   0.1488 (alat units)  1.5331 (a.u.) for type    2
+     new r_m :   0.1488 (alat units)  1.5331 (a.u.) for type    3
+
+     Initial potential from superposition of free atoms
+
+     starting charge      99.8142, renormalised to     100.0000
+     Starting wfcs are random
+
+     total cpu time spent up to now is        2.0 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations = 21.0
+
+     total cpu time spent up to now is       26.6 secs
+
+     total energy              =   -1136.58734648 Ry
+     estimated scf accuracy    <       7.97132397 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    19.25 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  7.97E-03,  avg # of iterations = 11.6
+
+     total cpu time spent up to now is       40.0 secs
+
+     total energy              =   -1137.64490761 Ry
+     estimated scf accuracy    <       4.87560607 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    19.37 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.88E-03,  avg # of iterations = 11.3
+
+     total cpu time spent up to now is       53.3 secs
+
+     total energy              =   -1138.65383068 Ry
+     estimated scf accuracy    <       1.68325133 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.14 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.68E-03,  avg # of iterations =  2.8
+
+     negative rho (up, down):  1.845E-04 0.000E+00
+
+     total cpu time spent up to now is       56.9 secs
+
+     total energy              =   -1141.66942942 Ry
+     estimated scf accuracy    <       1.78175408 Ry
+
+     total magnetization       =    -0.13 Bohr mag/cell
+     absolute magnetization    =    14.94 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.68E-03,  avg # of iterations =  2.3
+
+     negative rho (up, down):  1.274E-03 0.000E+00
+
+     total cpu time spent up to now is       59.8 secs
+
+     total energy              =   -1147.84328659 Ry
+     estimated scf accuracy    <       1.73593454 Ry
+
+     total magnetization       =     0.44 Bohr mag/cell
+     absolute magnetization    =    14.76 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.68E-03,  avg # of iterations =  2.4
+
+     negative rho (up, down):  1.277E-02 0.000E+00
+
+     total cpu time spent up to now is       62.9 secs
+
+     total energy              =   -1139.68918537 Ry
+     estimated scf accuracy    <       1.50893468 Ry
+
+     total magnetization       =     0.70 Bohr mag/cell
+     absolute magnetization    =    15.04 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.51E-03,  avg # of iterations =  5.5
+
+     negative rho (up, down):  2.771E-02 0.000E+00
+
+     total cpu time spent up to now is       69.8 secs
+
+     total energy              =   -1138.49622065 Ry
+     estimated scf accuracy    <       0.86644370 Ry
+
+     total magnetization       =     0.46 Bohr mag/cell
+     absolute magnetization    =    15.62 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.66E-04,  avg # of iterations =  5.0
+
+     negative rho (up, down):  3.657E-02 0.000E+00
+
+     total cpu time spent up to now is       76.2 secs
+
+     total energy              =   -1138.69174496 Ry
+     estimated scf accuracy    <       0.40664536 Ry
+
+     total magnetization       =     0.28 Bohr mag/cell
+     absolute magnetization    =    16.17 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.07E-04,  avg # of iterations =  5.1
+
+     negative rho (up, down):  1.561E-02 0.000E+00
+
+     total cpu time spent up to now is       82.7 secs
+
+     total energy              =   -1138.95319807 Ry
+     estimated scf accuracy    <       0.29346117 Ry
+
+     total magnetization       =     0.21 Bohr mag/cell
+     absolute magnetization    =    16.26 Bohr mag/cell
+
+     iteration # 10     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.93E-04,  avg # of iterations =  4.9
+
+     negative rho (up, down):  1.162E-02 0.000E+00
+
+     total cpu time spent up to now is       89.5 secs
+
+     total energy              =   -1138.55635922 Ry
+     estimated scf accuracy    <       0.12621491 Ry
+
+     total magnetization       =     0.03 Bohr mag/cell
+     absolute magnetization    =    16.43 Bohr mag/cell
+
+     iteration # 11     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.26E-04,  avg # of iterations =  4.5
+
+     negative rho (up, down):  8.994E-03 0.000E+00
+
+     total cpu time spent up to now is       94.9 secs
+
+     total energy              =   -1139.11974431 Ry
+     estimated scf accuracy    <       0.09601832 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.39 Bohr mag/cell
+
+     iteration # 12     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  9.60E-05,  avg # of iterations =  2.8
+
+     negative rho (up, down):  5.857E-04 0.000E+00
+
+     total cpu time spent up to now is       98.4 secs
+
+     total energy              =   -1138.56853274 Ry
+     estimated scf accuracy    <       0.06570301 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.50 Bohr mag/cell
+
+     iteration # 13     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.57E-05,  avg # of iterations =  6.3
+
+     negative rho (up, down):  1.040E-03 3.000E-06
+
+     total cpu time spent up to now is      105.7 secs
+
+     total energy              =   -1138.57464671 Ry
+     estimated scf accuracy    <       0.01615425 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.48 Bohr mag/cell
+
+     iteration # 14     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.62E-05,  avg # of iterations =  5.7
+
+     negative rho (up, down):  5.211E-04 1.495E-04
+
+     total cpu time spent up to now is      112.5 secs
+
+     total energy              =   -1138.57591055 Ry
+     estimated scf accuracy    <       0.01520758 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.37 Bohr mag/cell
+
+     iteration # 15     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.52E-05,  avg # of iterations =  5.5
+
+     negative rho (up, down):  1.113E-04 5.660E-05
+
+     total cpu time spent up to now is      119.2 secs
+
+     total energy              =   -1138.57583018 Ry
+     estimated scf accuracy    <       0.00661742 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.35 Bohr mag/cell
+
+     iteration # 16     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.62E-06,  avg # of iterations =  5.2
+
+     negative rho (up, down):  3.476E-05 0.000E+00
+
+     total cpu time spent up to now is      125.9 secs
+
+     total energy              =   -1138.57620154 Ry
+     estimated scf accuracy    <       0.00109976 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.36 Bohr mag/cell
+
+     iteration # 17     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.10E-06,  avg # of iterations =  6.0
+
+     negative rho (up, down):  5.176E-05 0.000E+00
+
+     total cpu time spent up to now is      132.7 secs
+
+     total energy              =   -1138.57630739 Ry
+     estimated scf accuracy    <       0.00015233 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.35 Bohr mag/cell
+
+     iteration # 18     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.52E-07,  avg # of iterations =  5.7
+
+     negative rho (up, down):  6.773E-06 0.000E+00
+
+     total cpu time spent up to now is      139.4 secs
+
+     total energy              =   -1138.57633240 Ry
+     estimated scf accuracy    <       0.00010788 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.35 Bohr mag/cell
+
+     iteration # 19     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.08E-07,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is      146.3 secs
+
+     total energy              =   -1138.57636176 Ry
+     estimated scf accuracy    <       0.00013237 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.35 Bohr mag/cell
+
+     iteration # 20     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.08E-07,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      152.8 secs
+
+     total energy              =   -1138.57635809 Ry
+     estimated scf accuracy    <       0.00002372 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.35 Bohr mag/cell
+
+     iteration # 21     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.37E-08,  avg # of iterations =  5.6
+
+     total cpu time spent up to now is      159.2 secs
+
+     total energy              =   -1138.57636498 Ry
+     estimated scf accuracy    <       0.00000320 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.34 Bohr mag/cell
+
+     iteration # 22     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.20E-09,  avg # of iterations =  5.7
+
+     total cpu time spent up to now is      165.9 secs
+
+     total energy              =   -1138.57636638 Ry
+     estimated scf accuracy    <       0.00000033 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.34 Bohr mag/cell
+
+     iteration # 23     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.29E-10,  avg # of iterations =  5.8
+
+     total cpu time spent up to now is      172.7 secs
+
+     total energy              =   -1138.57636651 Ry
+     estimated scf accuracy    <       0.00000008 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.34 Bohr mag/cell
+
+     iteration # 24     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.04E-11,  avg # of iterations =  5.7
+
+     total cpu time spent up to now is      179.3 secs
+
+     total energy              =   -1138.57636663 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.34 Bohr mag/cell
+
+     iteration # 25     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.13E-11,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      185.3 secs
+
+     total energy              =   -1138.57636669 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.34 Bohr mag/cell
+
+     iteration # 26     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.22E-11,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9861  magn=  3.5557
+     atom   2 (R=0.149)  charge= 12.9861  magn= -3.5557
+     atom   3 (R=0.149)  charge= 12.9861  magn=  3.5557
+     atom   4 (R=0.149)  charge= 12.9861  magn= -3.5557
+     atom   5 (R=0.149)  charge=  5.4053  magn=  0.0996
+     atom   6 (R=0.149)  charge=  5.4053  magn= -0.0996
+     atom   7 (R=0.149)  charge=  5.4053  magn=  0.0996
+     atom   8 (R=0.149)  charge=  5.4053  magn= -0.0996
+     atom   9 (R=0.149)  charge=  5.4053  magn=  0.0996
+     atom  10 (R=0.149)  charge=  5.4053  magn= -0.0996
+
+     total cpu time spent up to now is      191.2 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.4510 ev
+
+!    total energy              =   -1138.57636672 Ry
+     estimated scf accuracy    <          6.8E-09 Ry
+     smearing contrib. (-TS)   =      -0.00000163 Ry
+     internal energy E=F+TS    =   -1138.57636508 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -569.05181143 Ry
+     hartree contribution      =     328.86381039 Ry
+     xc contribution           =    -142.55532681 Ry
+     ewald contribution        =    -755.83303724 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.34 Bohr mag/cell
+
+     convergence has been achieved in  26 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00746103    0.00000088    0.00238847
+     atom    2 type  2   force =    -0.00746008   -0.00000046   -0.00238807
+     atom    3 type  1   force =    -0.00746103    0.00000088   -0.00238847
+     atom    4 type  2   force =     0.00746008   -0.00000046    0.00238807
+     atom    5 type  3   force =    -0.00117074   -0.00221900    0.00365882
+     atom    6 type  3   force =     0.00117057    0.00221765   -0.00365778
+     atom    7 type  3   force =     0.00117074   -0.00221900   -0.00365882
+     atom    8 type  3   force =    -0.00117057    0.00221765    0.00365778
+     atom    9 type  3   force =     0.00000000    0.00443768    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.00443581    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.07939588    0.00000690    0.02543126
+     atom    2 type  2   force =    -0.07935545   -0.00000559   -0.02540048
+     atom    3 type  1   force =    -0.07939588    0.00000690   -0.02543126
+     atom    4 type  2   force =     0.07935545   -0.00000559    0.02540048
+     atom    5 type  3   force =     0.00324593    0.00613844   -0.01013136
+     atom    6 type  3   force =    -0.00324455   -0.00613821    0.01013141
+     atom    7 type  3   force =    -0.00324593    0.00613844    0.01013136
+     atom    8 type  3   force =     0.00324455   -0.00613821   -0.01013141
+     atom    9 type  3   force =     0.00000000   -0.01227124    0.00000000
+     atom   10 type  3   force =     0.00000000    0.01228223    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -6.48501912    0.00000000   -2.07612008
+     atom    2 type  2   force =     6.48501912   -0.00000000    2.07612008
+     atom    3 type  1   force =     6.48501912    0.00000000    2.07612008
+     atom    4 type  2   force =    -6.48501912   -0.00000000   -2.07612008
+     atom    5 type  3   force =     0.54121321    1.02483495   -1.69054674
+     atom    6 type  3   force =    -0.54121321   -1.02483495    1.69054674
+     atom    7 type  3   force =    -0.54121321    1.02483495    1.69054674
+     atom    8 type  3   force =     0.54121321   -1.02483495   -1.69054674
+     atom    9 type  3   force =     0.00000000   -2.04966990    0.00000000
+     atom   10 type  3   force =    -0.00000000    2.04966990    0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     6.41316107    0.00002829    2.05315795
+     atom    2 type  2   force =    -6.41305712   -0.00002240   -2.05306149
+     atom    3 type  1   force =    -6.41316107    0.00002829   -2.05315795
+     atom    4 type  2   force =     6.41305712   -0.00002240    2.05306149
+     atom    5 type  3   force =    -0.54562218   -1.03319995    1.70432435
+     atom    6 type  3   force =     0.54561866    1.03319336   -1.70433469
+     atom    7 type  3   force =     0.54562218   -1.03319995   -1.70432435
+     atom    8 type  3   force =    -0.54561866    1.03319336    1.70433469
+     atom    9 type  3   force =     0.00000000    2.06639666   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -2.06639263    0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =    -0.00007681   -0.00003422   -0.00008066
+     atom    2 type  2   force =    -0.00006662    0.00002763   -0.00004618
+     atom    3 type  1   force =     0.00007681   -0.00003422    0.00008066
+     atom    4 type  2   force =     0.00006662    0.00002763    0.00004618
+     atom    5 type  3   force =    -0.00000771    0.00000766    0.00001256
+     atom    6 type  3   force =     0.00000968   -0.00000245   -0.00000124
+     atom    7 type  3   force =     0.00000771    0.00000766   -0.00001256
+     atom    8 type  3   force =    -0.00000968   -0.00000245    0.00000124
+     atom    9 type  3   force =     0.00000000   -0.00001774   -0.00000000
+     atom   10 type  3   force =    -0.00000000    0.00000479    0.00000000
+
+     Total force =     0.019066     Total SCF correction =     0.000207
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -9.62
+  -0.00012395   0.00000000  -0.00002959          -18.23        0.00       -4.35
+   0.00000000  -0.00003143   0.00000000            0.00       -4.62        0.00
+  -0.00002959   0.00000000  -0.00004081           -4.35        0.00       -6.00
+
+
+     BFGS Geometry Optimization
+     Energy error            =      0.0E+00 Ry
+     Gradient error          =      7.5E-03 Ry/Bohr
+     Cell gradient error     =      1.8E+01 kbar
+
+     number of scf cycles    =   1
+     number of bfgs steps    =   0
+
+     enthalpy           new  =   -1138.5763667179 Ry
+
+     new trust radius        =       0.0168067829 bohr
+     new conv_thr            =       0.0000000100 Ry
+
+     new unit-cell volume =    692.31335 a.u.^3 (   102.59025 Ang^3 )
+     density =      5.16943 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.806043350  -2.543950385  -0.003566833
+   4.806043350   2.543950385  -0.003566833
+   3.462591101   0.000000000   4.192892193
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1454780504        0.1454782324        0.1454781217
+Fe2           0.8545219400        0.8545218451        0.8545219285
+Fe1           0.3545217676        0.3545219496        0.3545218783
+Fe2           0.6454781549        0.6454780600        0.6454780715
+O             0.7500001340        0.0549398133        0.4450601188
+O             0.2499999502        0.9450599900        0.5549400121
+O             0.4450601867        0.7499998660        0.0549398812
+O             0.5549400100        0.2500000498        0.9450599879
+O             0.0549397132        0.4450602868        0.7500000000
+O             0.9450600931        0.5549399069        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge   99.50861, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      195.6 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  8.9
+
+     total cpu time spent up to now is      206.0 secs
+
+     total energy              =   -1138.55211724 Ry
+     estimated scf accuracy    <       0.07166160 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.74 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  7.17E-05,  avg # of iterations =  6.2
+
+     total cpu time spent up to now is      213.1 secs
+
+     total energy              =   -1138.57734268 Ry
+     estimated scf accuracy    <       0.00646007 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.40 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.46E-06,  avg # of iterations =  4.8
+
+     total cpu time spent up to now is      218.5 secs
+
+     total energy              =   -1138.57686407 Ry
+     estimated scf accuracy    <       0.00327593 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.37 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.28E-06,  avg # of iterations =  5.9
+
+     total cpu time spent up to now is      225.1 secs
+
+     total energy              =   -1138.57692380 Ry
+     estimated scf accuracy    <       0.00059489 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.32 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.95E-07,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is      231.7 secs
+
+     total energy              =   -1138.57686584 Ry
+     estimated scf accuracy    <       0.00029630 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.31 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.96E-07,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      237.6 secs
+
+     total energy              =   -1138.57690228 Ry
+     estimated scf accuracy    <       0.00000093 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.29 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  9.30E-10,  avg # of iterations =  5.5
+
+     total cpu time spent up to now is      243.7 secs
+
+     total energy              =   -1138.57690235 Ry
+     estimated scf accuracy    <       0.00000014 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.29 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.37E-10,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      249.6 secs
+
+     total energy              =   -1138.57690237 Ry
+     estimated scf accuracy    <       0.00000007 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.29 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  7.08E-11,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9881  magn=  3.5495
+     atom   2 (R=0.149)  charge= 12.9881  magn= -3.5495
+     atom   3 (R=0.149)  charge= 12.9881  magn=  3.5495
+     atom   4 (R=0.149)  charge= 12.9881  magn= -3.5495
+     atom   5 (R=0.149)  charge=  5.4081  magn=  0.0947
+     atom   6 (R=0.149)  charge=  5.4081  magn= -0.0947
+     atom   7 (R=0.149)  charge=  5.4081  magn=  0.0947
+     atom   8 (R=0.149)  charge=  5.4081  magn= -0.0947
+     atom   9 (R=0.149)  charge=  5.4081  magn=  0.0947
+     atom  10 (R=0.149)  charge=  5.4081  magn= -0.0947
+
+     total cpu time spent up to now is      255.4 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5356 ev
+
+!    total energy              =   -1138.57690238 Ry
+     estimated scf accuracy    <          2.5E-09 Ry
+     smearing contrib. (-TS)   =      -0.00000239 Ry
+     internal energy E=F+TS    =   -1138.57689999 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -567.60145771 Ry
+     hartree contribution      =     328.44214664 Ry
+     xc contribution           =    -142.58087591 Ry
+     ewald contribution        =    -756.83671301 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.29 Bohr mag/cell
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00531725    0.00000033    0.00170180
+     atom    2 type  2   force =    -0.00531801   -0.00000041   -0.00170202
+     atom    3 type  1   force =    -0.00531725    0.00000033   -0.00170180
+     atom    4 type  2   force =     0.00531801   -0.00000041    0.00170202
+     atom    5 type  3   force =    -0.00077073   -0.00145883    0.00240712
+     atom    6 type  3   force =     0.00077086    0.00145918   -0.00240748
+     atom    7 type  3   force =     0.00077073   -0.00145883   -0.00240712
+     atom    8 type  3   force =    -0.00077086    0.00145918    0.00240748
+     atom    9 type  3   force =     0.00000000    0.00291746    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.00291801    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.07304346    0.00000005    0.02338320
+     atom    2 type  2   force =    -0.07304369   -0.00000044   -0.02338370
+     atom    3 type  1   force =    -0.07304346    0.00000005   -0.02338320
+     atom    4 type  2   force =     0.07304369   -0.00000044    0.02338370
+     atom    5 type  3   force =     0.00092695    0.00176458   -0.00290997
+     atom    6 type  3   force =    -0.00092606   -0.00176419    0.00290936
+     atom    7 type  3   force =    -0.00092695    0.00176458    0.00290997
+     atom    8 type  3   force =     0.00092606   -0.00176419   -0.00290936
+     atom    9 type  3   force =     0.00000000   -0.00351994    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00351863    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -6.77289111   -0.00001281   -2.16828328
+     atom    2 type  2   force =     6.77287552    0.00000740    2.16827075
+     atom    3 type  1   force =     6.77289111   -0.00001281    2.16828328
+     atom    4 type  2   force =    -6.77287552    0.00000740   -2.16827075
+     atom    5 type  3   force =     0.58582800    1.10927600   -1.82979808
+     atom    6 type  3   force =    -0.58583086   -1.10926303    1.82978802
+     atom    7 type  3   force =    -0.58582800    1.10927600    1.82979808
+     atom    8 type  3   force =     0.58583086   -1.10926303   -1.82978802
+     atom    9 type  3   force =    -0.00000000   -2.21863643    0.00000000
+     atom   10 type  3   force =    -0.00000000    2.21862133    0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     6.70512201    0.00001250    2.14658822
+     atom    2 type  2   force =    -6.70510218   -0.00000691   -2.14657404
+     atom    3 type  1   force =    -6.70512201    0.00001250   -2.14658822
+     atom    4 type  2   force =     6.70510218   -0.00000691    2.14657404
+     atom    5 type  3   force =    -0.58752612   -1.11250007    1.83511650
+     atom    6 type  3   force =     0.58752455    1.11248014   -1.83509463
+     atom    7 type  3   force =     0.58752612   -1.11250007   -1.83511650
+     atom    8 type  3   force =    -0.58752455    1.11248014    1.83509463
+     atom    9 type  3   force =     0.00000000    2.22507517   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -2.22504560   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =     0.00004288    0.00000059    0.00001365
+     atom    2 type  2   force =    -0.00004766   -0.00000046   -0.00001503
+     atom    3 type  1   force =    -0.00004288    0.00000059   -0.00001365
+     atom    4 type  2   force =     0.00004766   -0.00000046    0.00001503
+     atom    5 type  3   force =     0.00000044    0.00000065   -0.00000134
+     atom    6 type  3   force =     0.00000323    0.00000625   -0.00001023
+     atom    7 type  3   force =    -0.00000044    0.00000065    0.00000134
+     atom    8 type  3   force =    -0.00000323    0.00000625    0.00001023
+     atom    9 type  3   force =     0.00000000   -0.00000134    0.00000000
+     atom   10 type  3   force =    -0.00000000   -0.00001236   -0.00000000
+
+     Total force =     0.013259     Total SCF correction =     0.000098
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -1.39
+  -0.00004788   0.00000000  -0.00001948           -7.04        0.00       -2.87
+   0.00000000   0.00001294   0.00000000            0.00        1.90        0.00
+  -0.00001948   0.00000000   0.00000667           -2.87        0.00        0.98
+
+     Energy error            =      5.4E-04 Ry
+     Gradient error          =      5.3E-03 Ry/Bohr
+     Cell gradient error     =      7.0E+00 kbar
+
+     number of scf cycles    =   2
+     number of bfgs steps    =   1
+
+     enthalpy           old  =   -1138.5763667179 Ry
+     enthalpy           new  =   -1138.5769023774 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0184728397 bohr
+     new conv_thr            =       0.0000000053 Ry
+
+     new unit-cell volume =    690.38667 a.u.^3 (   102.30475 Ang^3 )
+     density =      5.18386 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.790194508  -2.545100458  -0.009338437
+   4.790194508   2.545100458  -0.009338437
+   3.446134456   0.000000000   4.189013606
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1459981344        0.1459985065        0.1459981329
+Fe2           0.8540018036        0.8540015102        0.8540018736
+Fe1           0.3540014935        0.3540018656        0.3540018671
+Fe2           0.6459984898        0.6459981964        0.6459981264
+O             0.7500000718        0.0541932806        0.4458067065
+O             0.2500000088        0.9458065928        0.5541933651
+O             0.4458067194        0.7499999282        0.0541932935
+O             0.5541934072        0.2499999912        0.9458066349
+O             0.0541932958        0.4458067042        0.7500000000
+O             0.9458065756        0.5541934244        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge   99.72145, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      259.9 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  9.3
+
+     total cpu time spent up to now is      270.7 secs
+
+     total energy              =   -1138.56969802 Ry
+     estimated scf accuracy    <       0.02103525 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    15.94 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.10E-05,  avg # of iterations =  6.8
+
+     total cpu time spent up to now is      278.3 secs
+
+     total energy              =   -1138.57728073 Ry
+     estimated scf accuracy    <       0.00190724 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.29 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.91E-06,  avg # of iterations =  4.8
+
+     total cpu time spent up to now is      283.7 secs
+
+     total energy              =   -1138.57712233 Ry
+     estimated scf accuracy    <       0.00098662 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.27 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  9.87E-07,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is      290.4 secs
+
+     total energy              =   -1138.57720448 Ry
+     estimated scf accuracy    <       0.00008020 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.23 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.02E-08,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      296.3 secs
+
+     total energy              =   -1138.57720070 Ry
+     estimated scf accuracy    <       0.00006371 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.23 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.37E-08,  avg # of iterations =  5.5
+
+     total cpu time spent up to now is      302.4 secs
+
+     total energy              =   -1138.57721020 Ry
+     estimated scf accuracy    <       0.00000321 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.21E-09,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      308.2 secs
+
+     total energy              =   -1138.57721062 Ry
+     estimated scf accuracy    <       0.00000005 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.66E-11,  avg # of iterations =  6.2
+
+     total cpu time spent up to now is      315.0 secs
+
+     total energy              =   -1138.57721062 Ry
+     estimated scf accuracy    <       0.00000006 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.66E-11,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9893  magn=  3.5446
+     atom   2 (R=0.149)  charge= 12.9893  magn= -3.5446
+     atom   3 (R=0.149)  charge= 12.9893  magn=  3.5446
+     atom   4 (R=0.149)  charge= 12.9893  magn= -3.5446
+     atom   5 (R=0.149)  charge=  5.4095  magn=  0.0864
+     atom   6 (R=0.149)  charge=  5.4095  magn= -0.0864
+     atom   7 (R=0.149)  charge=  5.4095  magn=  0.0864
+     atom   8 (R=0.149)  charge=  5.4095  magn= -0.0864
+     atom   9 (R=0.149)  charge=  5.4095  magn=  0.0864
+     atom  10 (R=0.149)  charge=  5.4095  magn= -0.0864
+
+     total cpu time spent up to now is      320.9 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5756 ev
+
+!    total energy              =   -1138.57721063 Ry
+     estimated scf accuracy    <          2.7E-10 Ry
+     smearing contrib. (-TS)   =      -0.00000327 Ry
+     internal energy E=F+TS    =   -1138.57720737 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -567.38425026 Ry
+     hartree contribution      =     328.50432781 Ry
+     xc contribution           =    -142.59506005 Ry
+     ewald contribution        =    -757.10222486 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00128694   -0.00000029    0.00041206
+     atom    2 type  2   force =    -0.00128678    0.00000019   -0.00041200
+     atom    3 type  1   force =    -0.00128694   -0.00000029   -0.00041206
+     atom    4 type  2   force =     0.00128678    0.00000019    0.00041200
+     atom    5 type  3   force =    -0.00007213   -0.00013626    0.00022514
+     atom    6 type  3   force =     0.00007217    0.00013651   -0.00022534
+     atom    7 type  3   force =     0.00007213   -0.00013626   -0.00022514
+     atom    8 type  3   force =    -0.00007217    0.00013651    0.00022534
+     atom    9 type  3   force =     0.00000000    0.00027268    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.00027297    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06223289    0.00000027    0.01992287
+     atom    2 type  2   force =    -0.06223282   -0.00000063   -0.01992301
+     atom    3 type  1   force =    -0.06223289    0.00000027   -0.01992287
+     atom    4 type  2   force =     0.06223282   -0.00000063    0.01992301
+     atom    5 type  3   force =    -0.00292916   -0.00554093    0.00913871
+     atom    6 type  3   force =     0.00292971    0.00554083   -0.00913878
+     atom    7 type  3   force =     0.00292916   -0.00554093   -0.00913871
+     atom    8 type  3   force =    -0.00292971    0.00554083    0.00913878
+     atom    9 type  3   force =     0.00000000    0.01108636    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01108676    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.23656088   -0.00003428   -2.31670009
+     atom    2 type  2   force =     7.23657898    0.00002912    2.31669799
+     atom    3 type  1   force =     7.23656088   -0.00003428    2.31670009
+     atom    4 type  2   force =    -7.23657898    0.00002912   -2.31669799
+     atom    5 type  3   force =     0.65951317    1.24882032   -2.05998471
+     atom    6 type  3   force =    -0.65951599   -1.24880777    2.05997603
+     atom    7 type  3   force =    -0.65951317    1.24882032    2.05998471
+     atom    8 type  3   force =     0.65951599   -1.24880777   -2.05997603
+     atom    9 type  3   force =    -0.00000000   -2.49767197    0.00000000
+     atom   10 type  3   force =    -0.00000000    2.49765718   -0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.17557451    0.00003342    2.29717659
+     atom    2 type  2   force =    -7.17559096   -0.00002802   -2.29717371
+     atom    3 type  1   force =    -7.17557451    0.00003342   -2.29717659
+     atom    4 type  2   force =     7.17559096   -0.00002802    2.29717371
+     atom    5 type  3   force =    -0.65665466   -1.24341283    2.05106652
+     atom    6 type  3   force =     0.65665952    1.24340544   -2.05106593
+     atom    7 type  3   force =     0.65665466   -1.24341283   -2.05106652
+     atom    8 type  3   force =    -0.65665952    1.24340544    2.05106593
+     atom    9 type  3   force =     0.00000000    2.48685266   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -2.48684743    0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =     0.00004041    0.00000029    0.00001269
+     atom    2 type  2   force =    -0.00004197   -0.00000028   -0.00001326
+     atom    3 type  1   force =    -0.00004041    0.00000029   -0.00001269
+     atom    4 type  2   force =     0.00004197   -0.00000028    0.00001326
+     atom    5 type  3   force =    -0.00000148   -0.00000283    0.00000462
+     atom    6 type  3   force =    -0.00000107   -0.00000201    0.00000334
+     atom    7 type  3   force =     0.00000148   -0.00000283   -0.00000462
+     atom    8 type  3   force =     0.00000107   -0.00000201   -0.00000334
+     atom    9 type  3   force =    -0.00000000    0.00000561   -0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000404    0.00000000
+
+     Total force =     0.002784     Total SCF correction =     0.000087
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=        2.99
+   0.00002149   0.00000000   0.00000059            3.16        0.00        0.09
+   0.00000000   0.00001964   0.00000000            0.00        2.89        0.00
+   0.00000059   0.00000000   0.00001981            0.09        0.00        2.91
+
+     Energy error            =      3.1E-04 Ry
+     Gradient error          =      1.3E-03 Ry/Bohr
+     Cell gradient error     =      3.2E+00 kbar
+
+     number of scf cycles    =   3
+     number of bfgs steps    =   2
+
+     enthalpy           old  =   -1138.5769023774 Ry
+     enthalpy           new  =   -1138.5772106311 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0024330384 bohr
+     new conv_thr            =       0.0000000013 Ry
+
+     new unit-cell volume =    691.12830 a.u.^3 (   102.41465 Ang^3 )
+     density =      5.17829 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.791184437  -2.546235820  -0.009709661
+   4.791184437   2.546235820  -0.009709661
+   3.446524924   0.000000000   4.190514069
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1460922850        0.1460926134        0.1460922693
+Fe2           0.8539076687        0.8539074055        0.8539077511
+Fe1           0.3539073866        0.3539077150        0.3539077307
+Fe2           0.6460925945        0.6460923313        0.6460922489
+O             0.7500000573        0.0541042361        0.4458957662
+O             0.2500000170        0.9458956571        0.5541042909
+O             0.4458957639        0.7499999427        0.0541042338
+O             0.5541043429        0.2499999830        0.9458957091
+O             0.0541042525        0.4458957475        0.7500000000
+O             0.9458956316        0.5541043684        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge  100.10711, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      325.3 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  8.0
+
+     total cpu time spent up to now is      334.6 secs
+
+     total energy              =   -1138.57623850 Ry
+     estimated scf accuracy    <       0.00255532 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.32 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.56E-06,  avg # of iterations =  7.0
+
+     total cpu time spent up to now is      342.4 secs
+
+     total energy              =   -1138.57724450 Ry
+     estimated scf accuracy    <       0.00023400 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.20 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.34E-07,  avg # of iterations =  4.5
+
+     total cpu time spent up to now is      347.3 secs
+
+     total energy              =   -1138.57722821 Ry
+     estimated scf accuracy    <       0.00011713 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.21 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.17E-07,  avg # of iterations =  5.0
+
+     total cpu time spent up to now is      352.9 secs
+
+     total energy              =   -1138.57722946 Ry
+     estimated scf accuracy    <       0.00002225 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.23E-08,  avg # of iterations =  5.6
+
+     total cpu time spent up to now is      359.1 secs
+
+     total energy              =   -1138.57722915 Ry
+     estimated scf accuracy    <       0.00000802 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.02E-09,  avg # of iterations =  5.6
+
+     total cpu time spent up to now is      365.2 secs
+
+     total energy              =   -1138.57722977 Ry
+     estimated scf accuracy    <       0.00000028 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.75E-10,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      371.1 secs
+
+     total energy              =   -1138.57722982 Ry
+     estimated scf accuracy    <       0.00000002 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.30E-11,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      377.0 secs
+
+     total energy              =   -1138.57722983 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.30E-11,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9888  magn=  3.5455
+     atom   2 (R=0.149)  charge= 12.9888  magn= -3.5455
+     atom   3 (R=0.149)  charge= 12.9888  magn=  3.5455
+     atom   4 (R=0.149)  charge= 12.9888  magn= -3.5455
+     atom   5 (R=0.149)  charge=  5.4088  magn=  0.0852
+     atom   6 (R=0.149)  charge=  5.4088  magn= -0.0852
+     atom   7 (R=0.149)  charge=  5.4088  magn=  0.0852
+     atom   8 (R=0.149)  charge=  5.4088  magn= -0.0852
+     atom   9 (R=0.149)  charge=  5.4088  magn=  0.0852
+     atom  10 (R=0.149)  charge=  5.4088  magn= -0.0852
+
+     total cpu time spent up to now is      382.9 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5539 ev
+
+!    total energy              =   -1138.57722983 Ry
+     estimated scf accuracy    <          9.0E-10 Ry
+     smearing contrib. (-TS)   =      -0.00000311 Ry
+     internal energy E=F+TS    =   -1138.57722672 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -567.96773677 Ry
+     hartree contribution      =     328.72750901 Ry
+     xc contribution           =    -142.58924701 Ry
+     ewald contribution        =    -756.74775194 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00065052   -0.00000023    0.00020830
+     atom    2 type  2   force =    -0.00065046    0.00000018   -0.00020834
+     atom    3 type  1   force =    -0.00065052   -0.00000023   -0.00020830
+     atom    4 type  2   force =     0.00065046    0.00000018    0.00020834
+     atom    5 type  3   force =     0.00002406    0.00004582   -0.00007532
+     atom    6 type  3   force =    -0.00002401   -0.00004563    0.00007518
+     atom    7 type  3   force =    -0.00002406    0.00004582    0.00007532
+     atom    8 type  3   force =     0.00002401   -0.00004563   -0.00007518
+     atom    9 type  3   force =     0.00000000   -0.00009156    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00009128    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06075707    0.00000026    0.01945046
+     atom    2 type  2   force =    -0.06075673   -0.00000051   -0.01945059
+     atom    3 type  1   force =    -0.06075707    0.00000026   -0.01945046
+     atom    4 type  2   force =     0.06075673   -0.00000051    0.01945059
+     atom    5 type  3   force =    -0.00350415   -0.00663055    0.01093561
+     atom    6 type  3   force =     0.00350472    0.00663052   -0.01093583
+     atom    7 type  3   force =     0.00350415   -0.00663055   -0.01093561
+     atom    8 type  3   force =    -0.00350472    0.00663052    0.01093583
+     atom    9 type  3   force =     0.00000000    0.01326430    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01326486    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.29355962   -0.00003054   -2.33495162
+     atom    2 type  2   force =     7.29356927    0.00002625    2.33494659
+     atom    3 type  1   force =     7.29355962   -0.00003054    2.33495162
+     atom    4 type  2   force =    -7.29356927    0.00002625   -2.33494659
+     atom    5 type  3   force =     0.66993530    1.26855988   -2.09254662
+     atom    6 type  3   force =    -0.66993822   -1.26854924    2.09254076
+     atom    7 type  3   force =    -0.66993530    1.26855988    2.09254662
+     atom    8 type  3   force =     0.66993822   -1.26854924   -2.09254076
+     atom    9 type  3   force =    -0.00000000   -2.53714110    0.00000000
+     atom   10 type  3   force =     0.00000000    2.53712841    0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.23346047    0.00002995    2.31571190
+     atom    2 type  2   force =    -7.23347211   -0.00002545   -2.31570738
+     atom    3 type  1   force =    -7.23346047    0.00002995   -2.31571190
+     atom    4 type  2   force =     7.23347211   -0.00002545    2.31570738
+     atom    5 type  3   force =    -0.66641001   -1.26188902    2.08154480
+     atom    6 type  3   force =     0.66640968    1.26187345   -2.08153038
+     atom    7 type  3   force =     0.66641001   -1.26188902   -2.08154480
+     atom    8 type  3   force =    -0.66640968    1.26187345    2.08153038
+     atom    9 type  3   force =     0.00000000    2.52379629   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -2.52377303   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =    -0.00000740    0.00000010   -0.00000244
+     atom    2 type  2   force =     0.00000912   -0.00000011    0.00000305
+     atom    3 type  1   force =     0.00000740    0.00000010    0.00000244
+     atom    4 type  2   force =    -0.00000912   -0.00000011   -0.00000305
+     atom    5 type  3   force =     0.00000292    0.00000551   -0.00000911
+     atom    6 type  3   force =    -0.00000020   -0.00000037    0.00000063
+     atom    7 type  3   force =    -0.00000292    0.00000551    0.00000911
+     atom    8 type  3   force =     0.00000020   -0.00000037   -0.00000063
+     atom    9 type  3   force =     0.00000000   -0.00001105    0.00000000
+     atom   10 type  3   force =    -0.00000000    0.00000076   -0.00000000
+
+     Total force =     0.001384     Total SCF correction =     0.000026
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=        0.91
+   0.00001253   0.00000000   0.00000322            1.84        0.00        0.47
+   0.00000000   0.00000247   0.00000000            0.00        0.36        0.00
+   0.00000322   0.00000000   0.00000349            0.47        0.00        0.51
+
+     Energy error            =      1.9E-05 Ry
+     Gradient error          =      6.5E-04 Ry/Bohr
+     Cell gradient error     =      1.8E+00 kbar
+
+     number of scf cycles    =   4
+     number of bfgs steps    =   3
+
+     enthalpy           old  =   -1138.5772106311 Ry
+     enthalpy           new  =   -1138.5772298280 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0020891492 bohr
+     new conv_thr            =       0.0000000002 Ry
+
+     new unit-cell volume =    691.57380 a.u.^3 (   102.48066 Ang^3 )
+     density =      5.17496 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.793040776  -2.546527903  -0.009292717
+   4.793040776   2.546527903  -0.009292717
+   3.448226776   0.000000000   4.191410676
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1461519662        0.1461522236        0.1461519269
+Fe2           0.8538480055        0.8538477994        0.8538480900
+Fe1           0.3538477764        0.3538480338        0.3538480731
+Fe2           0.6461522006        0.6461519945        0.6461519100
+O             0.7500000322        0.0540926711        0.4459073501
+O             0.2500000292        0.9459072584        0.5540926838
+O             0.4459073289        0.7499999678        0.0540926499
+O             0.5540927416        0.2499999708        0.9459073162
+O             0.0540926982        0.4459073018        0.7500000000
+O             0.9459072211        0.5540927789        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge  100.06430, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      387.3 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is      394.3 secs
+
+     total energy              =   -1138.57687457 Ry
+     estimated scf accuracy    <       0.00094561 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.28 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  9.46E-07,  avg # of iterations =  6.8
+
+     total cpu time spent up to now is      401.9 secs
+
+     total energy              =   -1138.57724039 Ry
+     estimated scf accuracy    <       0.00008389 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.21 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.39E-08,  avg # of iterations =  4.4
+
+     total cpu time spent up to now is      406.8 secs
+
+     total energy              =   -1138.57723450 Ry
+     estimated scf accuracy    <       0.00004184 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.21 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.18E-08,  avg # of iterations =  4.5
+
+     total cpu time spent up to now is      411.8 secs
+
+     total energy              =   -1138.57723519 Ry
+     estimated scf accuracy    <       0.00000735 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  7.35E-09,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      417.7 secs
+
+     total energy              =   -1138.57723515 Ry
+     estimated scf accuracy    <       0.00000223 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.23E-09,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      423.7 secs
+
+     total energy              =   -1138.57723538 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.36E-11,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      429.5 secs
+
+     total energy              =   -1138.57723539 Ry
+     estimated scf accuracy    <          5.0E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.04E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      435.4 secs
+
+     total energy              =   -1138.57723539 Ry
+     estimated scf accuracy    <          7.9E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.04E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      441.3 secs
+
+     total energy              =   -1138.57723539 Ry
+     estimated scf accuracy    <          2.1E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration # 10     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.11E-13,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9885  magn=  3.5461
+     atom   2 (R=0.149)  charge= 12.9885  magn= -3.5461
+     atom   3 (R=0.149)  charge= 12.9885  magn=  3.5461
+     atom   4 (R=0.149)  charge= 12.9885  magn= -3.5461
+     atom   5 (R=0.149)  charge=  5.4084  magn=  0.0848
+     atom   6 (R=0.149)  charge=  5.4084  magn= -0.0848
+     atom   7 (R=0.149)  charge=  5.4084  magn=  0.0848
+     atom   8 (R=0.149)  charge=  5.4084  magn= -0.0848
+     atom   9 (R=0.149)  charge=  5.4084  magn=  0.0848
+     atom  10 (R=0.149)  charge=  5.4084  magn= -0.0848
+
+     total cpu time spent up to now is      447.2 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5412 ev
+
+!    total energy              =   -1138.57723539 Ry
+     estimated scf accuracy    <          5.8E-12 Ry
+     smearing contrib. (-TS)   =      -0.00000298 Ry
+     internal energy E=F+TS    =   -1138.57723241 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.32140629 Ry
+     hartree contribution      =     328.86223462 Ry
+     xc contribution           =    -142.58588374 Ry
+     ewald contribution        =    -756.53217700 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in  10 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00037398   -0.00000022    0.00011978
+     atom    2 type  2   force =    -0.00037402    0.00000019   -0.00011984
+     atom    3 type  1   force =    -0.00037398   -0.00000022   -0.00011978
+     atom    4 type  2   force =     0.00037402    0.00000019    0.00011984
+     atom    5 type  3   force =     0.00005773    0.00010951   -0.00018048
+     atom    6 type  3   force =    -0.00005772   -0.00010937    0.00018040
+     atom    7 type  3   force =    -0.00005773    0.00010951    0.00018048
+     atom    8 type  3   force =     0.00005772   -0.00010937   -0.00018040
+     atom    9 type  3   force =     0.00000000   -0.00021893    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00021873    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06042406    0.00000013    0.01934401
+     atom    2 type  2   force =    -0.06042387   -0.00000034   -0.01934414
+     atom    3 type  1   force =    -0.06042406    0.00000013   -0.01934401
+     atom    4 type  2   force =     0.06042387   -0.00000034    0.01934414
+     atom    5 type  3   force =    -0.00377292   -0.00714117    0.01177766
+     atom    6 type  3   force =     0.00377336    0.00714113   -0.01177777
+     atom    7 type  3   force =     0.00377292   -0.00714117   -0.01177766
+     atom    8 type  3   force =    -0.00377336    0.00714113    0.01177777
+     atom    9 type  3   force =     0.00000000    0.01428358    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01428399    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.31046160   -0.00002423   -2.34036596
+     atom    2 type  2   force =     7.31046421    0.00002064    2.34036108
+     atom    3 type  1   force =     7.31046160   -0.00002423    2.34036596
+     atom    4 type  2   force =    -7.31046421    0.00002064   -2.34036108
+     atom    5 type  3   force =     0.67434787    1.27692384   -2.10635008
+     atom    6 type  3   force =    -0.67435105   -1.27691638    2.10634677
+     atom    7 type  3   force =    -0.67434787    1.27692384    2.10635008
+     atom    8 type  3   force =     0.67435105   -1.27691638   -2.10634677
+     atom    9 type  3   force =     0.00000000   -2.55385203    0.00000000
+     atom   10 type  3   force =    -0.00000000    2.55384430   -0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.25041369    0.00002385    2.32114244
+     atom    2 type  2   force =    -7.25041634   -0.00002009   -2.32113743
+     atom    3 type  1   force =    -7.25041369    0.00002385   -2.32114244
+     atom    4 type  2   force =     7.25041634   -0.00002009    2.32113743
+     atom    5 type  3   force =    -0.67051759   -1.26967386    2.09439310
+     atom    6 type  3   force =     0.67052039    1.26966668   -2.09438994
+     atom    7 type  3   force =     0.67051759   -1.26967386   -2.09439310
+     atom    8 type  3   force =    -0.67052039    1.26966668    2.09438994
+     atom    9 type  3   force =    -0.00000000    2.53935092   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -2.53934320    0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =    -0.00000217    0.00000002   -0.00000071
+     atom    2 type  2   force =     0.00000198   -0.00000002    0.00000065
+     atom    3 type  1   force =     0.00000217    0.00000002    0.00000071
+     atom    4 type  2   force =    -0.00000198   -0.00000002   -0.00000065
+     atom    5 type  3   force =     0.00000037    0.00000070   -0.00000116
+     atom    6 type  3   force =    -0.00000043   -0.00000081    0.00000133
+     atom    7 type  3   force =    -0.00000037    0.00000070    0.00000116
+     atom    8 type  3   force =     0.00000043   -0.00000081   -0.00000133
+     atom    9 type  3   force =    -0.00000000   -0.00000141   -0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000162    0.00000000
+
+     Total force =     0.000951     Total SCF correction =     0.000006
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.31
+   0.00000410   0.00000000   0.00000315            0.60        0.00        0.46
+   0.00000000  -0.00000574   0.00000000            0.00       -0.84        0.00
+   0.00000315   0.00000000  -0.00000474            0.46        0.00       -0.70
+
+     Energy error            =      5.6E-06 Ry
+     Gradient error          =      3.7E-04 Ry/Bohr
+     Cell gradient error     =      8.4E-01 kbar
+
+     number of scf cycles    =   5
+     number of bfgs steps    =   4
+
+     enthalpy           old  =   -1138.5772298280 Ry
+     enthalpy           new  =   -1138.5772353912 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0020693341 bohr
+     new conv_thr            =            1.0E-10 Ry
+
+     new unit-cell volume =    691.72358 a.u.^3 (   102.50286 Ang^3 )
+     density =      5.17384 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.794787094  -2.546280069  -0.008583908
+   4.794787094   2.546280069  -0.008583908
+   3.450103546   0.000000000   4.191707909
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1462083213        0.1462084736        0.1462082490
+Fe2           0.8537916656        0.8537915447        0.8537917571
+Fe1           0.3537915264        0.3537916787        0.3537917510
+Fe2           0.6462084553        0.6462083344        0.6462082429
+O             0.7499999999        0.0541139171        0.4458861259
+O             0.2500000402        0.9458860608        0.5541138788
+O             0.4458860829        0.7500000001        0.0541138741
+O             0.5541139392        0.2499999598        0.9458861212
+O             0.0541139557        0.4458860443        0.7500000000
+O             0.9458860135        0.5541139865        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge  100.02161, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      451.6 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is      458.6 secs
+
+     total energy              =   -1138.57719670 Ry
+     estimated scf accuracy    <       0.00011046 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.24 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.10E-07,  avg # of iterations =  7.0
+
+     total cpu time spent up to now is      466.4 secs
+
+     total energy              =   -1138.57723887 Ry
+     estimated scf accuracy    <       0.00001102 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.10E-08,  avg # of iterations =  4.2
+
+     total cpu time spent up to now is      471.1 secs
+
+     total energy              =   -1138.57723819 Ry
+     estimated scf accuracy    <       0.00000580 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.80E-09,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      476.9 secs
+
+     total energy              =   -1138.57723894 Ry
+     estimated scf accuracy    <       0.00000044 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.40E-10,  avg # of iterations =  6.1
+
+     total cpu time spent up to now is      483.6 secs
+
+     total energy              =   -1138.57723896 Ry
+     estimated scf accuracy    <       0.00000043 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.25E-10,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      489.5 secs
+
+     total energy              =   -1138.57723902 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.14E-11,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      495.3 secs
+
+     total energy              =   -1138.57723902 Ry
+     estimated scf accuracy    <          6.3E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.35E-13,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      501.3 secs
+
+     total energy              =   -1138.57723902 Ry
+     estimated scf accuracy    <          2.6E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.59E-13,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9885  magn=  3.5462
+     atom   2 (R=0.149)  charge= 12.9885  magn= -3.5462
+     atom   3 (R=0.149)  charge= 12.9885  magn=  3.5462
+     atom   4 (R=0.149)  charge= 12.9885  magn= -3.5462
+     atom   5 (R=0.149)  charge=  5.4083  magn=  0.0846
+     atom   6 (R=0.149)  charge=  5.4083  magn= -0.0846
+     atom   7 (R=0.149)  charge=  5.4083  magn=  0.0846
+     atom   8 (R=0.149)  charge=  5.4083  magn= -0.0846
+     atom   9 (R=0.149)  charge=  5.4083  magn=  0.0846
+     atom  10 (R=0.149)  charge=  5.4083  magn= -0.0846
+
+     total cpu time spent up to now is      507.1 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5368 ev
+
+!    total energy              =   -1138.57723902 Ry
+     estimated scf accuracy    <          4.4E-11 Ry
+     smearing contrib. (-TS)   =      -0.00000293 Ry
+     internal energy E=F+TS    =   -1138.57723609 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.49841521 Ry
+     hartree contribution      =     328.93527040 Ry
+     xc contribution           =    -142.58491215 Ry
+     ewald contribution        =    -756.42917913 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00018655   -0.00000020    0.00005979
+     atom    2 type  2   force =    -0.00018659    0.00000017   -0.00005983
+     atom    3 type  1   force =    -0.00018655   -0.00000020   -0.00005979
+     atom    4 type  2   force =     0.00018659    0.00000017    0.00005983
+     atom    5 type  3   force =     0.00007024    0.00013306   -0.00021949
+     atom    6 type  3   force =    -0.00007024   -0.00013299    0.00021947
+     atom    7 type  3   force =    -0.00007024    0.00013306    0.00021949
+     atom    8 type  3   force =     0.00007024   -0.00013299   -0.00021947
+     atom    9 type  3   force =     0.00000000   -0.00026602    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00026595    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06051800   -0.00000002    0.01937432
+     atom    2 type  2   force =    -0.06051791   -0.00000014   -0.01937438
+     atom    3 type  1   force =    -0.06051800   -0.00000002   -0.01937432
+     atom    4 type  2   force =     0.06051791   -0.00000014    0.01937438
+     atom    5 type  3   force =    -0.00399601   -0.00756571    0.01247780
+     atom    6 type  3   force =     0.00399629    0.00756564   -0.01247782
+     atom    7 type  3   force =     0.00399601   -0.00756571   -0.01247780
+     atom    8 type  3   force =    -0.00399629    0.00756564    0.01247782
+     atom    9 type  3   force =     0.00000000    0.01513025    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01513047    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.31715380   -0.00001473   -2.34251242
+     atom    2 type  2   force =     7.31715296    0.00001219    2.34250962
+     atom    3 type  1   force =     7.31715380   -0.00001473    2.34251242
+     atom    4 type  2   force =    -7.31715296    0.00001219   -2.34250962
+     atom    5 type  3   force =     0.67737368    1.28266273   -2.11582766
+     atom    6 type  3   force =    -0.67737663   -1.28265918    2.11582707
+     atom    7 type  3   force =    -0.67737368    1.28266273    2.11582766
+     atom    8 type  3   force =     0.67737663   -1.28265918   -2.11582707
+     atom    9 type  3   force =     0.00000000   -2.56530959   -0.00000000
+     atom   10 type  3   force =    -0.00000000    2.56530756   -0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.25681478    0.00001453    2.32319547
+     atom    2 type  2   force =    -7.25681404   -0.00001188   -2.32319265
+     atom    3 type  1   force =    -7.25681478    0.00001453   -2.32319547
+     atom    4 type  2   force =     7.25681404   -0.00001188    2.32319265
+     atom    5 type  3   force =    -0.67330699   -1.27496311    2.10312897
+     atom    6 type  3   force =     0.67330974    1.27495985   -2.10312862
+     atom    7 type  3   force =     0.67330699   -1.27496311   -2.10312897
+     atom    8 type  3   force =    -0.67330974    1.27495985    2.10312862
+     atom    9 type  3   force =    -0.00000000    2.54991162   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -2.54990974    0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =     0.00000756    0.00000001    0.00000242
+     atom    2 type  2   force =    -0.00000760   -0.00000001   -0.00000241
+     atom    3 type  1   force =    -0.00000756    0.00000001   -0.00000242
+     atom    4 type  2   force =     0.00000760   -0.00000001    0.00000241
+     atom    5 type  3   force =    -0.00000045   -0.00000085    0.00000139
+     atom    6 type  3   force =     0.00000037    0.00000070   -0.00000115
+     atom    7 type  3   force =     0.00000045   -0.00000085   -0.00000139
+     atom    8 type  3   force =    -0.00000037    0.00000070    0.00000115
+     atom    9 type  3   force =     0.00000000    0.00000169   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -0.00000140    0.00000000
+
+     Total force =     0.000760     Total SCF correction =     0.000016
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.66
+  -0.00000042   0.00000000   0.00000207           -0.06        0.00        0.30
+   0.00000000  -0.00000690   0.00000000            0.00       -1.01        0.00
+   0.00000207   0.00000000  -0.00000624            0.30        0.00       -0.92
+
+     Energy error            =      3.6E-06 Ry
+     Gradient error          =      2.7E-04 Ry/Bohr
+     Cell gradient error     =      1.0E+00 kbar
+
+     number of scf cycles    =   6
+     number of bfgs steps    =   5
+
+     enthalpy           old  =   -1138.5772353912 Ry
+     enthalpy           new  =   -1138.5772390204 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0025320316 bohr
+     new conv_thr            =            1.0E-10 Ry
+
+     new unit-cell volume =    691.69628 a.u.^3 (   102.49881 Ang^3 )
+     density =      5.17404 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.796832148  -2.545596821  -0.007515946
+   4.796832148   2.545596821  -0.007515946
+   3.452508614   0.000000000   4.191645785
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1462771390        0.1462771170        0.1462770197
+Fe2           0.8537228688        0.8537228890        0.8537229712
+Fe1           0.3537228830        0.3537228610        0.3537229803
+Fe2           0.6462771110        0.6462771312        0.6462770288
+O             0.7499999639        0.0541791005        0.4458209613
+O             0.2500000445        0.9458209408        0.5541790072
+O             0.4458208995        0.7500000361        0.0541790387
+O             0.5541790592        0.2499999555        0.9458209928
+O             0.0541791362        0.4458208638        0.7500000000
+O             0.9458208949        0.5541791051        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge   99.99606, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      511.7 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  6.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     PPCG style diagonalization
+     ethr =  7.14E-09,  avg # of iterations =  5.2
+
+     total cpu time spent up to now is      524.7 secs
+
+     total energy              =   -1138.57723913 Ry
+     estimated scf accuracy    <       0.00000718 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  7.18E-09,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      530.6 secs
+
+     total energy              =   -1138.57724098 Ry
+     estimated scf accuracy    <       0.00000284 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.84E-09,  avg # of iterations =  2.8
+
+     total cpu time spent up to now is      533.6 secs
+
+     total energy              =   -1138.57724186 Ry
+     estimated scf accuracy    <       0.00000200 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.00E-09,  avg # of iterations =  5.5
+
+     total cpu time spent up to now is      539.7 secs
+
+     total energy              =   -1138.57724214 Ry
+     estimated scf accuracy    <       0.00000024 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.40E-10,  avg # of iterations =  4.6
+
+     total cpu time spent up to now is      544.8 secs
+
+     total energy              =   -1138.57724214 Ry
+     estimated scf accuracy    <       0.00000005 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.41E-11,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      550.7 secs
+
+     total energy              =   -1138.57724215 Ry
+     estimated scf accuracy    <          9.7E-09 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  9.66E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      556.6 secs
+
+     total energy              =   -1138.57724215 Ry
+     estimated scf accuracy    <          6.0E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.98E-13,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      562.5 secs
+
+     total energy              =   -1138.57724215 Ry
+     estimated scf accuracy    <          4.6E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.64E-13,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9885  magn=  3.5459
+     atom   2 (R=0.149)  charge= 12.9885  magn= -3.5459
+     atom   3 (R=0.149)  charge= 12.9885  magn=  3.5459
+     atom   4 (R=0.149)  charge= 12.9885  magn= -3.5459
+     atom   5 (R=0.149)  charge=  5.4083  magn=  0.0844
+     atom   6 (R=0.149)  charge=  5.4083  magn= -0.0844
+     atom   7 (R=0.149)  charge=  5.4083  magn=  0.0844
+     atom   8 (R=0.149)  charge=  5.4083  magn= -0.0844
+     atom   9 (R=0.149)  charge=  5.4083  magn=  0.0844
+     atom  10 (R=0.149)  charge=  5.4083  magn= -0.0844
+
+     total cpu time spent up to now is      568.4 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5370 ev
+
+!    total energy              =   -1138.57724215 Ry
+     estimated scf accuracy    <          6.8E-12 Ry
+     smearing contrib. (-TS)   =      -0.00000292 Ry
+     internal energy E=F+TS    =   -1138.57723922 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.58761587 Ry
+     hartree contribution      =     328.97979930 Ry
+     xc contribution           =    -142.58541351 Ry
+     ewald contribution        =    -756.38400914 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00001931   -0.00000007    0.00000627
+     atom    2 type  2   force =    -0.00001932    0.00000007   -0.00000626
+     atom    3 type  1   force =    -0.00001931   -0.00000007   -0.00000627
+     atom    4 type  2   force =     0.00001932    0.00000007    0.00000626
+     atom    5 type  3   force =     0.00006084    0.00011508   -0.00019004
+     atom    6 type  3   force =    -0.00006087   -0.00011513    0.00019011
+     atom    7 type  3   force =    -0.00006084    0.00011508    0.00019004
+     atom    8 type  3   force =     0.00006087   -0.00011513   -0.00019011
+     atom    9 type  3   force =     0.00000000   -0.00023012    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00023022    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06103913   -0.00000013    0.01954143
+     atom    2 type  2   force =    -0.06103918    0.00000009   -0.01954142
+     atom    3 type  1   force =    -0.06103913   -0.00000013   -0.01954143
+     atom    4 type  2   force =     0.06103918    0.00000009    0.01954142
+     atom    5 type  3   force =    -0.00426390   -0.00807511    0.01331863
+     atom    6 type  3   force =     0.00426393    0.00807501   -0.01331852
+     atom    7 type  3   force =     0.00426390   -0.00807511   -0.01331863
+     atom    8 type  3   force =    -0.00426393    0.00807501    0.01331852
+     atom    9 type  3   force =     0.00000000    0.01614678    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01614670    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.31640562    0.00000184   -2.34227766
+     atom    2 type  2   force =     7.31640194   -0.00000250    2.34227806
+     atom    3 type  1   force =     7.31640562    0.00000184    2.34227766
+     atom    4 type  2   force =    -7.31640194   -0.00000250   -2.34227806
+     atom    5 type  3   force =     0.67991436    1.28747960   -2.12379360
+     atom    6 type  3   force =    -0.67991649   -1.28748124    2.12379636
+     atom    7 type  3   force =    -0.67991436    1.28747960    2.12379360
+     atom    8 type  3   force =     0.67991649   -1.28748124   -2.12379636
+     atom    9 type  3   force =    -0.00000000   -2.57492668   -0.00000000
+     atom   10 type  3   force =    -0.00000000    2.57493128   -0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.25538498   -0.00000180    2.32274224
+     atom    2 type  2   force =    -7.25538133    0.00000249   -2.32274268
+     atom    3 type  1   force =    -7.25538498   -0.00000180   -2.32274224
+     atom    4 type  2   force =     7.25538133    0.00000249    2.32274268
+     atom    5 type  3   force =    -0.67558970   -1.27928955    2.11028519
+     atom    6 type  3   force =     0.67559168    1.27929107   -2.11028769
+     atom    7 type  3   force =     0.67558970   -1.27928955   -2.11028519
+     atom    8 type  3   force =    -0.67559168    1.27929107    2.11028769
+     atom    9 type  3   force =     0.00000000    2.55855008   -0.00000000
+     atom   10 type  3   force =     0.00000000   -2.55855431   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =     0.00000082    0.00000002    0.00000025
+     atom    2 type  2   force =    -0.00000075   -0.00000002   -0.00000022
+     atom    3 type  1   force =    -0.00000082    0.00000002   -0.00000025
+     atom    4 type  2   force =     0.00000075   -0.00000002    0.00000022
+     atom    5 type  3   force =     0.00000008    0.00000015   -0.00000025
+     atom    6 type  3   force =     0.00000001    0.00000002   -0.00000004
+     atom    7 type  3   force =    -0.00000008    0.00000015    0.00000025
+     atom    8 type  3   force =    -0.00000001    0.00000002    0.00000004
+     atom    9 type  3   force =     0.00000000   -0.00000030    0.00000000
+     atom   10 type  3   force =    -0.00000000   -0.00000004    0.00000000
+
+     Total force =     0.000566     Total SCF correction =     0.000002
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.47
+  -0.00000298   0.00000000   0.00000010           -0.44        0.00        0.01
+   0.00000000  -0.00000330   0.00000000            0.00       -0.49        0.00
+   0.00000010   0.00000000  -0.00000326            0.01        0.00       -0.48
+
+     Energy error            =      3.1E-06 Ry
+     Gradient error          =      2.3E-04 Ry/Bohr
+     Cell gradient error     =      4.9E-01 kbar
+
+     number of scf cycles    =   7
+     number of bfgs steps    =   6
+
+     enthalpy           old  =   -1138.5772390204 Ry
+     enthalpy           new  =   -1138.5772421484 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0006505992 bohr
+     new conv_thr            =            1.0E-10 Ry
+
+     new unit-cell volume =    691.58783 a.u.^3 (   102.48274 Ang^3 )
+     density =      5.17485 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.797170631  -2.545281963  -0.007217177
+   4.797170631   2.545281963  -0.007217177
+   3.453012969   0.000000000   4.191425364
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1462940889        0.1462940045        0.1462939659
+Fe2           0.8537059238        0.8537059963        0.8537060223
+Fe1           0.3537059955        0.3537059111        0.3537060341
+Fe2           0.6462940037        0.6462940762        0.6462939777
+O             0.7499999675        0.0542258464        0.4457742068
+O             0.2500000319        0.9457742016        0.5542257617
+O             0.4457741536        0.7500000325        0.0542257932
+O             0.5542257984        0.2499999681        0.9457742383
+O             0.0542258630        0.4457741370        0.7500000000
+O             0.9457741735        0.5542258265        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge   99.98435, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      572.8 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  5.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     PPCG style diagonalization
+     ethr =  5.71E-08,  avg # of iterations =  1.7
+
+     total cpu time spent up to now is      580.7 secs
+
+     total energy              =   -1138.57722118 Ry
+     estimated scf accuracy    <       0.00005724 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.20 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.72E-08,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      586.7 secs
+
+     total energy              =   -1138.57724315 Ry
+     estimated scf accuracy    <       0.00000541 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.41E-09,  avg # of iterations =  4.4
+
+     total cpu time spent up to now is      591.5 secs
+
+     total energy              =   -1138.57724278 Ry
+     estimated scf accuracy    <       0.00000277 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.77E-09,  avg # of iterations =  4.1
+
+     total cpu time spent up to now is      596.0 secs
+
+     total energy              =   -1138.57724275 Ry
+     estimated scf accuracy    <       0.00000053 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.33E-10,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      601.9 secs
+
+     total energy              =   -1138.57724284 Ry
+     estimated scf accuracy    <          6.6E-09 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.62E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      607.7 secs
+
+     total energy              =   -1138.57724284 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.62E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      613.5 secs
+
+     total energy              =   -1138.57724284 Ry
+     estimated scf accuracy    <          3.1E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.07E-13,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      619.5 secs
+
+     total energy              =   -1138.57724284 Ry
+     estimated scf accuracy    <          4.1E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.07E-13,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9886  magn=  3.5457
+     atom   2 (R=0.149)  charge= 12.9886  magn= -3.5457
+     atom   3 (R=0.149)  charge= 12.9886  magn=  3.5457
+     atom   4 (R=0.149)  charge= 12.9886  magn= -3.5457
+     atom   5 (R=0.149)  charge=  5.4084  magn=  0.0845
+     atom   6 (R=0.149)  charge=  5.4084  magn= -0.0845
+     atom   7 (R=0.149)  charge=  5.4084  magn=  0.0845
+     atom   8 (R=0.149)  charge=  5.4084  magn= -0.0845
+     atom   9 (R=0.149)  charge=  5.4084  magn=  0.0845
+     atom  10 (R=0.149)  charge=  5.4084  magn= -0.0845
+
+     total cpu time spent up to now is      625.3 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5398 ev
+
+!    total energy              =   -1138.57724284 Ry
+     estimated scf accuracy    <          1.4E-11 Ry
+     smearing contrib. (-TS)   =      -0.00000297 Ry
+     internal energy E=F+TS    =   -1138.57723987 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.54322074 Ry
+     hartree contribution      =     328.96649918 Ry
+     xc contribution           =    -142.58630127 Ry
+     ewald contribution        =    -756.41421704 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00001015    0.00000001    0.00000331
+     atom    2 type  2   force =    -0.00001014    0.00000000   -0.00000329
+     atom    3 type  1   force =    -0.00001015    0.00000001   -0.00000331
+     atom    4 type  2   force =     0.00001014    0.00000000    0.00000329
+     atom    5 type  3   force =     0.00003847    0.00007272   -0.00012014
+     atom    6 type  3   force =    -0.00003850   -0.00007278    0.00012022
+     atom    7 type  3   force =    -0.00003847    0.00007272    0.00012014
+     atom    8 type  3   force =     0.00003850   -0.00007278   -0.00012022
+     atom    9 type  3   force =     0.00000000   -0.00014543    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00014555    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06141612   -0.00000011    0.01966212
+     atom    2 type  2   force =    -0.06141618    0.00000012   -0.01966209
+     atom    3 type  1   force =    -0.06141612   -0.00000011   -0.01966212
+     atom    4 type  2   force =     0.06141618    0.00000012    0.01966209
+     atom    5 type  3   force =    -0.00434814   -0.00823434    0.01358217
+     atom    6 type  3   force =     0.00434811    0.00823425   -0.01358206
+     atom    7 type  3   force =     0.00434814   -0.00823434   -0.01358217
+     atom    8 type  3   force =    -0.00434811    0.00823425    0.01358206
+     atom    9 type  3   force =     0.00000000    0.01646587    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01646573    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.31098012    0.00000818   -2.34054166
+     atom    2 type  2   force =     7.31097670   -0.00000820    2.34054292
+     atom    3 type  1   force =     7.31098012    0.00000818    2.34054166
+     atom    4 type  2   force =    -7.31097670   -0.00000820   -2.34054292
+     atom    5 type  3   force =     0.67980211    1.28726290   -2.12344505
+     atom    6 type  3   force =    -0.67980361   -1.28726536    2.12344789
+     atom    7 type  3   force =    -0.67980211    1.28726290    2.12344505
+     atom    8 type  3   force =     0.67980361   -1.28726536   -2.12344789
+     atom    9 type  3   force =    -0.00000000   -2.57450115    0.00000000
+     atom   10 type  3   force =    -0.00000000    2.57450609   -0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.24957112   -0.00000806    2.32088187
+     atom    2 type  2   force =    -7.24956785    0.00000809   -2.32088323
+     atom    3 type  1   force =    -7.24957112   -0.00000806   -2.32088187
+     atom    4 type  2   force =     7.24956785    0.00000809    2.32088323
+     atom    5 type  3   force =    -0.67541559   -1.27895602    2.10974303
+     atom    6 type  3   force =     0.67541699    1.27895830   -2.10974558
+     atom    7 type  3   force =     0.67541559   -1.27895602   -2.10974303
+     atom    8 type  3   force =    -0.67541699    1.27895830    2.10974558
+     atom    9 type  3   force =     0.00000000    2.55789020    0.00000000
+     atom   10 type  3   force =     0.00000000   -2.55789477   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =     0.00000302    0.00000000    0.00000097
+     atom    2 type  2   force =    -0.00000282   -0.00000000   -0.00000090
+     atom    3 type  1   force =    -0.00000302    0.00000000   -0.00000097
+     atom    4 type  2   force =     0.00000282   -0.00000000    0.00000090
+     atom    5 type  3   force =     0.00000009    0.00000017   -0.00000029
+     atom    6 type  3   force =     0.00000001    0.00000002   -0.00000003
+     atom    7 type  3   force =    -0.00000009    0.00000017    0.00000029
+     atom    8 type  3   force =    -0.00000001    0.00000002    0.00000003
+     atom    9 type  3   force =     0.00000000   -0.00000034   -0.00000000
+     atom   10 type  3   force =    -0.00000000   -0.00000004   -0.00000000
+
+     Total force =     0.000357     Total SCF correction =     0.000006
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.16
+  -0.00000210   0.00000000  -0.00000053           -0.31        0.00       -0.08
+   0.00000000  -0.00000045   0.00000000            0.00       -0.07        0.00
+  -0.00000053   0.00000000  -0.00000062           -0.08        0.00       -0.09
+
+     Energy error            =      6.9E-07 Ry
+     Gradient error          =      1.5E-04 Ry/Bohr
+     Cell gradient error     =      3.1E-01 kbar
+
+     number of scf cycles    =   8
+     number of bfgs steps    =   7
+
+     enthalpy           old  =   -1138.5772421484 Ry
+     enthalpy           new  =   -1138.5772428404 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0003343210 bohr
+     new conv_thr            =            1.0E-10 Ry
+
+     new unit-cell volume =    691.50673 a.u.^3 (   102.47072 Ang^3 )
+     density =      5.17546 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.796984482  -2.545181795  -0.007216228
+   4.796984482   2.545181795  -0.007216228
+   3.452879561   0.000000000   4.191261911
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1462985024        0.1462984038        0.1462983944
+Fe2           0.8537015098        0.8537015957        0.8537015955
+Fe1           0.3537015962        0.3537014976        0.3537016056
+Fe2           0.6462984043        0.6462984902        0.6462984045
+O             0.7499999847        0.0542605775        0.4457394582
+O             0.2500000139        0.9457394563        0.5542605235
+O             0.4457394225        0.7500000153        0.0542605418
+O             0.5542605437        0.2499999861        0.9457394765
+O             0.0542605733        0.4457394267        0.7500000000
+O             0.9457394493        0.5542605507        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge   99.98829, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      629.8 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  5.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     PPCG style diagonalization
+     ethr =  3.22E-08,  avg # of iterations =  1.4
+
+     total cpu time spent up to now is      637.4 secs
+
+     total energy              =   -1138.57723102 Ry
+     estimated scf accuracy    <       0.00003223 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.21 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.22E-08,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      643.3 secs
+
+     total energy              =   -1138.57724329 Ry
+     estimated scf accuracy    <       0.00000286 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  2.86E-09,  avg # of iterations =  4.4
+
+     total cpu time spent up to now is      648.1 secs
+
+     total energy              =   -1138.57724310 Ry
+     estimated scf accuracy    <       0.00000144 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.44E-09,  avg # of iterations =  3.9
+
+     total cpu time spent up to now is      652.5 secs
+
+     total energy              =   -1138.57724304 Ry
+     estimated scf accuracy    <       0.00000036 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.56E-10,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      658.3 secs
+
+     total energy              =   -1138.57724308 Ry
+     estimated scf accuracy    <          7.9E-09 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  7.88E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      664.1 secs
+
+     total energy              =   -1138.57724308 Ry
+     estimated scf accuracy    <          6.1E-09 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  6.08E-12,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9886  magn=  3.5456
+     atom   2 (R=0.149)  charge= 12.9886  magn= -3.5456
+     atom   3 (R=0.149)  charge= 12.9886  magn=  3.5456
+     atom   4 (R=0.149)  charge= 12.9886  magn= -3.5456
+     atom   5 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   6 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   7 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   8 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   9 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom  10 (R=0.149)  charge=  5.4085  magn= -0.0845
+
+     total cpu time spent up to now is      670.0 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5418 ev
+
+!    total energy              =   -1138.57724308 Ry
+     estimated scf accuracy    <          3.8E-11 Ry
+     smearing contrib. (-TS)   =      -0.00000302 Ry
+     internal energy E=F+TS    =   -1138.57724006 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.49363388 Ry
+     hartree contribution      =     328.94872522 Ry
+     xc contribution           =    -142.58689937 Ry
+     ewald contribution        =    -756.44543203 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   7 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00001746    0.00000006    0.00000560
+     atom    2 type  2   force =    -0.00001747   -0.00000005   -0.00000559
+     atom    3 type  1   force =    -0.00001746    0.00000006   -0.00000560
+     atom    4 type  2   force =     0.00001747   -0.00000005    0.00000559
+     atom    5 type  3   force =     0.00001714    0.00003238   -0.00005354
+     atom    6 type  3   force =    -0.00001717   -0.00003242    0.00005358
+     atom    7 type  3   force =    -0.00001714    0.00003238    0.00005354
+     atom    8 type  3   force =     0.00001717   -0.00003242   -0.00005358
+     atom    9 type  3   force =     0.00000000   -0.00006478    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00006486    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06164979   -0.00000011    0.01973681
+     atom    2 type  2   force =    -0.06164984    0.00000012   -0.01973678
+     atom    3 type  1   force =    -0.06164979   -0.00000011   -0.01973681
+     atom    4 type  2   force =     0.06164984    0.00000012    0.01973678
+     atom    5 type  3   force =    -0.00440249   -0.00833660    0.01375150
+     atom    6 type  3   force =     0.00440246    0.00833655   -0.01375144
+     atom    7 type  3   force =     0.00440249   -0.00833660   -0.01375150
+     atom    8 type  3   force =    -0.00440246    0.00833655    0.01375144
+     atom    9 type  3   force =     0.00000000    0.01667146    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01667137    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.30740269    0.00000912   -2.33939783
+     atom    2 type  2   force =     7.30740017   -0.00000901    2.33939910
+     atom    3 type  1   force =     7.30740269    0.00000912    2.33939783
+     atom    4 type  2   force =    -7.30740017   -0.00000901   -2.33939910
+     atom    5 type  3   force =     0.67938993    1.28647997   -2.12215555
+     atom    6 type  3   force =    -0.67939089   -1.28648171    2.12215729
+     atom    7 type  3   force =    -0.67938993    1.28647997    2.12215555
+     atom    8 type  3   force =     0.67939089   -1.28648171   -2.12215729
+     atom    9 type  3   force =    -0.00000000   -2.57294571    0.00000000
+     atom   10 type  3   force =     0.00000000    2.57294897   -0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.24577286   -0.00000889    2.31966739
+     atom    2 type  2   force =    -7.24577039    0.00000879   -2.31966868
+     atom    3 type  1   force =    -7.24577286   -0.00000889   -2.31966739
+     atom    4 type  2   force =     7.24577039    0.00000879    2.31966868
+     atom    5 type  3   force =    -0.67497145   -1.27811318    2.10835412
+     atom    6 type  3   force =     0.67497227    1.27811464   -2.10835540
+     atom    7 type  3   force =     0.67497145   -1.27811318   -2.10835412
+     atom    8 type  3   force =    -0.67497227    1.27811464    2.10835540
+     atom    9 type  3   force =     0.00000000    2.55621384   -0.00000000
+     atom   10 type  3   force =     0.00000000   -2.55621654   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =    -0.00000249   -0.00000007   -0.00000077
+     atom    2 type  2   force =     0.00000260    0.00000006    0.00000077
+     atom    3 type  1   force =     0.00000249   -0.00000007    0.00000077
+     atom    4 type  2   force =    -0.00000260    0.00000006   -0.00000077
+     atom    5 type  3   force =     0.00000115    0.00000219   -0.00000360
+     atom    6 type  3   force =    -0.00000100   -0.00000190    0.00000313
+     atom    7 type  3   force =    -0.00000115    0.00000219    0.00000360
+     atom    8 type  3   force =     0.00000100   -0.00000190   -0.00000313
+     atom    9 type  3   force =     0.00000000   -0.00000437   -0.00000000
+     atom   10 type  3   force =    -0.00000000    0.00000379   -0.00000000
+
+     Total force =     0.000163     Total SCF correction =     0.000011
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=        0.06
+  -0.00000058   0.00000000  -0.00000050           -0.09        0.00       -0.07
+   0.00000000   0.00000098   0.00000000            0.00        0.14        0.00
+  -0.00000050   0.00000000   0.00000082           -0.07        0.00        0.12
+
+     Energy error            =      2.4E-07 Ry
+     Gradient error          =      6.5E-05 Ry/Bohr
+     Cell gradient error     =      1.4E-01 kbar
+
+     number of scf cycles    =   9
+     number of bfgs steps    =   8
+
+     enthalpy           old  =   -1138.5772428404 Ry
+     enthalpy           new  =   -1138.5772430813 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0002353237 bohr
+     new conv_thr            =            1.0E-10 Ry
+
+     new unit-cell volume =    691.49364 a.u.^3 (   102.46879 Ang^3 )
+     density =      5.17556 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.796787299  -2.545217010  -0.007300773
+   4.796787299   2.545217010  -0.007300773
+   3.452663718   0.000000000   4.191236189
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1462998214        0.1462997364        0.1462997272
+Fe2           0.8537001883        0.8537002632        0.8537002645
+Fe1           0.3537002636        0.3537001786        0.3537002728
+Fe2           0.6462997368        0.6462998117        0.6462997355
+O             0.7500000005        0.0542787392        0.4457212805
+O             0.2499999999        0.9457212786        0.5542787131
+O             0.4457212608        0.7499999995        0.0542787195
+O             0.5542787214        0.2500000001        0.9457212869
+O             0.0542787218        0.4457212782        0.7500000000
+O             0.9457212854        0.5542787146        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge   99.99811, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      674.4 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  4.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     PPCG style diagonalization
+     ethr =  8.56E-10,  avg # of iterations =  4.3
+
+     total cpu time spent up to now is      684.1 secs
+
+     total energy              =   -1138.57724284 Ry
+     estimated scf accuracy    <       0.00000088 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.76E-10,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      690.1 secs
+
+     total energy              =   -1138.57724316 Ry
+     estimated scf accuracy    <       0.00000008 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.37E-11,  avg # of iterations =  4.4
+
+     total cpu time spent up to now is      694.9 secs
+
+     total energy              =   -1138.57724315 Ry
+     estimated scf accuracy    <       0.00000005 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.59E-11,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      700.7 secs
+
+     total energy              =   -1138.57724316 Ry
+     estimated scf accuracy    <          5.4E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.43E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      706.6 secs
+
+     total energy              =   -1138.57724316 Ry
+     estimated scf accuracy    <          5.2E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.19E-13,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      712.5 secs
+
+     total energy              =   -1138.57724316 Ry
+     estimated scf accuracy    <          4.2E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.18E-13,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9887  magn=  3.5455
+     atom   2 (R=0.149)  charge= 12.9887  magn= -3.5455
+     atom   3 (R=0.149)  charge= 12.9887  magn=  3.5455
+     atom   4 (R=0.149)  charge= 12.9887  magn= -3.5455
+     atom   5 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   6 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   7 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   8 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   9 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom  10 (R=0.149)  charge=  5.4085  magn= -0.0845
+
+     total cpu time spent up to now is      718.3 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5419 ev
+
+!    total energy              =   -1138.57724316 Ry
+     estimated scf accuracy    <          3.1E-12 Ry
+     smearing contrib. (-TS)   =      -0.00000305 Ry
+     internal energy E=F+TS    =   -1138.57724010 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.48126373 Ry
+     hartree contribution      =     328.94362825 Ry
+     xc contribution           =    -142.58696092 Ry
+     ewald contribution        =    -756.45264371 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   7 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00001457    0.00000008    0.00000467
+     atom    2 type  2   force =    -0.00001457   -0.00000007   -0.00000466
+     atom    3 type  1   force =    -0.00001457    0.00000008   -0.00000467
+     atom    4 type  2   force =     0.00001457   -0.00000007    0.00000466
+     atom    5 type  3   force =     0.00000538    0.00001017   -0.00001683
+     atom    6 type  3   force =    -0.00000539   -0.00001019    0.00001685
+     atom    7 type  3   force =    -0.00000538    0.00001017    0.00001683
+     atom    8 type  3   force =     0.00000539   -0.00001019   -0.00001685
+     atom    9 type  3   force =     0.00000000   -0.00002037    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00002041    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06173465   -0.00000009    0.01976389
+     atom    2 type  2   force =    -0.06173467    0.00000010   -0.01976387
+     atom    3 type  1   force =    -0.06173465   -0.00000009   -0.01976389
+     atom    4 type  2   force =     0.06173467    0.00000010    0.01976387
+     atom    5 type  3   force =    -0.00444086   -0.00840872    0.01387083
+     atom    6 type  3   force =     0.00444085    0.00840869   -0.01387080
+     atom    7 type  3   force =     0.00444086   -0.00840872   -0.01387083
+     atom    8 type  3   force =    -0.00444085    0.00840869    0.01387080
+     atom    9 type  3   force =     0.00000000    0.01681652    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01681648    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.30642204    0.00000715   -2.33908409
+     atom    2 type  2   force =     7.30642074   -0.00000707    2.33908519
+     atom    3 type  1   force =     7.30642204    0.00000715    2.33908409
+     atom    4 type  2   force =    -7.30642074   -0.00000707   -2.33908519
+     atom    5 type  3   force =     0.67921468    1.28614702   -2.12160567
+     atom    6 type  3   force =    -0.67921528   -1.28614783    2.12160626
+     atom    7 type  3   force =    -0.67921468    1.28614702    2.12160567
+     atom    8 type  3   force =     0.67921528   -1.28614783   -2.12160626
+     atom    9 type  3   force =    -0.00000000   -2.57228717    0.00000000
+     atom   10 type  3   force =    -0.00000000    2.57228861    0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.24470102   -0.00000700    2.31932458
+     atom    2 type  2   force =    -7.24469982    0.00000691   -2.31932573
+     atom    3 type  1   force =    -7.24470102   -0.00000700   -2.31932458
+     atom    4 type  2   force =     7.24469982    0.00000691    2.31932573
+     atom    5 type  3   force =    -0.67476868   -1.27772857    2.10771874
+     atom    6 type  3   force =     0.67476909    1.27772904   -2.10771877
+     atom    7 type  3   force =     0.67476868   -1.27772857   -2.10771874
+     atom    8 type  3   force =    -0.67476909    1.27772904    2.10771877
+     atom    9 type  3   force =     0.00000000    2.55545115   -0.00000000
+     atom   10 type  3   force =     0.00000000   -2.55545191   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =     0.00000093    0.00000001    0.00000030
+     atom    2 type  2   force =    -0.00000082   -0.00000001   -0.00000025
+     atom    3 type  1   force =    -0.00000093    0.00000001   -0.00000030
+     atom    4 type  2   force =     0.00000082   -0.00000001    0.00000025
+     atom    5 type  3   force =     0.00000023    0.00000044   -0.00000073
+     atom    6 type  3   force =    -0.00000005   -0.00000009    0.00000016
+     atom    7 type  3   force =    -0.00000023    0.00000044    0.00000073
+     atom    8 type  3   force =     0.00000005   -0.00000009   -0.00000016
+     atom    9 type  3   force =     0.00000000   -0.00000088    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000019   -0.00000000
+
+     Total force =     0.000059     Total SCF correction =     0.000002
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=        0.09
+   0.00000014   0.00000000  -0.00000025            0.02        0.00       -0.04
+   0.00000000   0.00000091   0.00000000            0.00        0.13        0.00
+  -0.00000025   0.00000000   0.00000083           -0.04        0.00        0.12
+
+     Energy error            =      7.6E-08 Ry
+     Gradient error          =      2.0E-05 Ry/Bohr
+     Cell gradient error     =      1.3E-01 kbar
+
+     number of scf cycles    =  10
+     number of bfgs steps    =   9
+
+     enthalpy           old  =   -1138.5772430813 Ry
+     enthalpy           new  =   -1138.5772431573 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0001291544 bohr
+     new conv_thr            =            1.0E-10 Ry
+
+     new unit-cell volume =    691.51284 a.u.^3 (   102.47163 Ang^3 )
+     density =      5.17541 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.796704993  -2.545279515  -0.007365014
+   4.796704993   2.545279515  -0.007365014
+   3.452548403   0.000000000   4.191275531
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1463013100        0.1463012506        0.1463012336
+Fe2           0.8536986974        0.8536987493        0.8536987599
+Fe1           0.3536987494        0.3536986900        0.3536987664
+Fe2           0.6463012507        0.6463013026        0.6463012401
+O             0.7500000094        0.0542881977        0.4457118113
+O             0.2499999930        0.9457118089        0.5542881902
+O             0.4457118023        0.7499999906        0.0542881887
+O             0.5542881911        0.2500000070        0.9457118098
+O             0.0542881768        0.4457118232        0.7500000000
+O             0.9457118198        0.5542881802        0.2500000000
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+     NEW-OLD atomic charge density approx. for the potential
+     extrapolated charge  100.00277, renormalised to  100.00000
+     Generating pointlists ...
+
+     total cpu time spent up to now is      722.8 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  4.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     PPCG style diagonalization
+     ethr =  1.73E-09,  avg # of iterations =  2.7
+
+     total cpu time spent up to now is      730.6 secs
+
+     total energy              =   -1138.57724251 Ry
+     estimated scf accuracy    <       0.00000177 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.77E-09,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      736.6 secs
+
+     total energy              =   -1138.57724319 Ry
+     estimated scf accuracy    <       0.00000017 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.68E-10,  avg # of iterations =  4.4
+
+     total cpu time spent up to now is      741.4 secs
+
+     total energy              =   -1138.57724318 Ry
+     estimated scf accuracy    <       0.00000008 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.39E-11,  avg # of iterations =  4.9
+
+     total cpu time spent up to now is      746.9 secs
+
+     total energy              =   -1138.57724318 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.15E-11,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      752.8 secs
+
+     total energy              =   -1138.57724318 Ry
+     estimated scf accuracy    <          9.4E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  9.39E-13,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      758.6 secs
+
+     total energy              =   -1138.57724318 Ry
+     estimated scf accuracy    <          3.9E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.88E-13,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9886  magn=  3.5456
+     atom   2 (R=0.149)  charge= 12.9886  magn= -3.5456
+     atom   3 (R=0.149)  charge= 12.9886  magn=  3.5456
+     atom   4 (R=0.149)  charge= 12.9886  magn= -3.5456
+     atom   5 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   6 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   7 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   8 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   9 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom  10 (R=0.149)  charge=  5.4085  magn= -0.0845
+
+     total cpu time spent up to now is      764.5 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5413 ev
+
+!    total energy              =   -1138.57724318 Ry
+     estimated scf accuracy    <          1.9E-11 Ry
+     smearing contrib. (-TS)   =      -0.00000307 Ry
+     internal energy E=F+TS    =   -1138.57724012 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.49033984 Ry
+     hartree contribution      =     328.94633812 Ry
+     xc contribution           =    -142.58678067 Ry
+     ewald contribution        =    -756.44645772 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in   7 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000573    0.00000006    0.00000183
+     atom    2 type  2   force =    -0.00000573   -0.00000005   -0.00000182
+     atom    3 type  1   force =    -0.00000573    0.00000006   -0.00000183
+     atom    4 type  2   force =     0.00000573   -0.00000005    0.00000182
+     atom    5 type  3   force =    -0.00000068   -0.00000125    0.00000206
+     atom    6 type  3   force =     0.00000067    0.00000125   -0.00000206
+     atom    7 type  3   force =     0.00000068   -0.00000125   -0.00000206
+     atom    8 type  3   force =    -0.00000067    0.00000125    0.00000206
+     atom    9 type  3   force =     0.00000000    0.00000248    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.00000247    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06176062   -0.00000008    0.01977212
+     atom    2 type  2   force =    -0.06176062    0.00000008   -0.01977211
+     atom    3 type  1   force =    -0.06176062   -0.00000008   -0.01977212
+     atom    4 type  2   force =     0.06176062    0.00000008    0.01977211
+     atom    5 type  3   force =    -0.00446901   -0.00846182    0.01395851
+     atom    6 type  3   force =     0.00446902    0.00846181   -0.01395851
+     atom    7 type  3   force =     0.00446901   -0.00846182   -0.01395851
+     atom    8 type  3   force =    -0.00446902    0.00846181    0.01395851
+     atom    9 type  3   force =     0.00000000    0.01692320    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01692320    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.30643502    0.00000424   -2.33908828
+     atom    2 type  2   force =     7.30643449   -0.00000423    2.33908913
+     atom    3 type  1   force =     7.30643502    0.00000424    2.33908828
+     atom    4 type  2   force =    -7.30643449   -0.00000423   -2.33908913
+     atom    5 type  3   force =     0.67921010    1.28613905   -2.12159041
+     atom    6 type  3   force =    -0.67921050   -1.28613916    2.12159027
+     atom    7 type  3   force =    -0.67921010    1.28613905    2.12159041
+     atom    8 type  3   force =     0.67921050   -1.28613916   -2.12159027
+     atom    9 type  3   force =    -0.00000000   -2.57227500    0.00000000
+     atom   10 type  3   force =     0.00000000    2.57227519    0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.24467888   -0.00000411    2.31931758
+     atom    2 type  2   force =    -7.24467847    0.00000409   -2.31931848
+     atom    3 type  1   force =    -7.24467888   -0.00000411   -2.31931758
+     atom    4 type  2   force =     7.24467847    0.00000409    2.31931848
+     atom    5 type  3   force =    -0.67474178   -1.27767851    2.10763402
+     atom    6 type  3   force =     0.67474199    1.27767831   -2.10763336
+     atom    7 type  3   force =     0.67474178   -1.27767851   -2.10763402
+     atom    8 type  3   force =    -0.67474199    1.27767831    2.10763336
+     atom    9 type  3   force =     0.00000000    2.55535434   -0.00000000
+     atom   10 type  3   force =     0.00000000   -2.55535389   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =     0.00000125    0.00000000    0.00000040
+     atom    2 type  2   force =    -0.00000112    0.00000000   -0.00000036
+     atom    3 type  1   force =    -0.00000125    0.00000000   -0.00000040
+     atom    4 type  2   force =     0.00000112    0.00000000    0.00000036
+     atom    5 type  3   force =     0.00000002    0.00000003   -0.00000005
+     atom    6 type  3   force =     0.00000015    0.00000028   -0.00000047
+     atom    7 type  3   force =    -0.00000002    0.00000003    0.00000005
+     atom    8 type  3   force =    -0.00000015    0.00000028    0.00000047
+     atom    9 type  3   force =     0.00000000   -0.00000006    0.00000000
+     atom   10 type  3   force =    -0.00000000   -0.00000057   -0.00000000
+
+     Total force =     0.000013     Total SCF correction =     0.000003
+     SCF correction compared to forces is large: reduce conv_thr to get better values
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=        0.02
+   0.00000009   0.00000000  -0.00000003            0.01        0.00       -0.00
+   0.00000000   0.00000019   0.00000000            0.00        0.03        0.00
+  -0.00000003   0.00000000   0.00000018           -0.00        0.00        0.03
+
+     Energy error            =      2.5E-08 Ry
+     Gradient error          =      5.7E-06 Ry/Bohr
+     Cell gradient error     =      2.8E-02 kbar
+
+     bfgs converged in  11 scf cycles and  10 bfgs steps
+     (criteria: energy <  1.0E-05 Ry, force <  1.0E-04 Ry/Bohr, cell <  1.0E-01 kbar)
+
+     End of BFGS Geometry Optimization
+
+     Final enthalpy           =   -1138.5772431821 Ry
+
+     File ./out_Fe2O3_afm1/Fe2O3_afm1.bfgs deleted, as requested
+Begin final coordinates
+     new unit-cell volume =    691.51284 a.u.^3 (   102.47163 Ang^3 )
+     density =      5.17541 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+   4.796704993  -2.545279515  -0.007365014
+   4.796704993   2.545279515  -0.007365014
+   3.452548403   0.000000000   4.191275531
+
+ATOMIC_POSITIONS (crystal)
+Fe1           0.1463013100        0.1463012506        0.1463012336
+Fe2           0.8536986974        0.8536987493        0.8536987599
+Fe1           0.3536987494        0.3536986900        0.3536987664
+Fe2           0.6463012507        0.6463013026        0.6463012401
+O             0.7500000094        0.0542881977        0.4457118113
+O             0.2499999930        0.9457118089        0.5542881902
+O             0.4457118023        0.7499999906        0.0542881887
+O             0.5542881911        0.2500000070        0.9457118098
+O             0.0542881768        0.4457118232        0.7500000000
+O             0.9457118198        0.5542881802        0.2500000000
+End final coordinates
+
+
+
+     Writing config-only to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+
+     Final scf calculation at the relaxed structure.
+     The G-vectors are recalculated for the final unit cell
+     Results may differ from those at the preceding step.
+ 
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min          79      79     22                 2389     2389     366
+     Max          80      80     23                 2392     2392     371
+     Sum        2233    2233    637                66937    66937   10317
+ 
+     Using Slab Decomposition
+ 
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      10.3027  a.u.
+     unit-cell volume          =     691.5128 (a.u.)^3
+     number of atoms/cell      =           10
+     number of atomic types    =            3
+     number of electrons       =       100.00
+     number of Kohn-Sham states=           60
+     kinetic-energy cutoff     =      80.0000  Ry
+     charge density cutoff     =     320.0000  Ry
+     scf convergence threshold =      1.0E-10
+     mixing beta               =       0.2000
+     number of iterations used =            8  local-TF  mixing
+     press convergence thresh. =      1.0E-01
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+     celldm(1)=  10.302689  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   0.879815  -0.466857  -0.001351 )  
+               a(2) = (   0.879815   0.466857  -0.001351 )  
+               a(3) = (   0.633269   0.000000   0.768767 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  0.567584 -1.070992 -0.467545 )  
+               b(2) = (  0.567584  1.070992 -0.467545 )  
+               b(3) = (  0.001995  0.000000  1.299142 )  
+
+
+     PseudoPot. # 1 for Fe read from file:
+     /arf/scratch/nparan/Bi25FeO39/00_pseudo/Fe_ONCV_PBE-1.0.upf
+     MD5 check sum: fe283b6ba02a3a1f8320501f93d169b6
+     Pseudo is Norm-conserving, Zval = 16.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of  602 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     PseudoPot. # 2 for Fe read from file:
+     /arf/scratch/nparan/Bi25FeO39/00_pseudo/Fe_ONCV_PBE-1.0.upf
+     MD5 check sum: fe283b6ba02a3a1f8320501f93d169b6
+     Pseudo is Norm-conserving, Zval = 16.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of  602 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     PseudoPot. # 3 for O  read from file:
+     /arf/scratch/nparan/Bi25FeO39/00_pseudo/O_ONCV_PBE-1.0.upf
+     MD5 check sum: 80a85145cbbb6f60b39549a50e3ff56c
+     Pseudo is Norm-conserving, Zval =  6.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of  602 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+
+     atomic species   valence    mass     pseudopotential
+        Fe1           16.00    55.84500     Fe( 1.00)
+        Fe2           16.00    55.84500     Fe( 1.00)
+        O              6.00    15.99900     O ( 1.00)
+
+     Starting magnetic structure 
+     atomic species   magnetization
+        Fe1          0.273
+        Fe2         -0.273
+        O           -0.000
+
+      2 Sym. Ops. (no inversion) found ( 1 have fractional translation)
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1           Fe1 tau(   1) = (   0.3500841  -0.0000000   0.1120762  )
+         2           Fe2 tau(   2) = (   2.0428143   0.0000000   0.6539885  )
+         3           Fe1 tau(   3) = (   0.8463651  -0.0000000   0.2709562  )
+         4           Fe2 tau(   4) = (   1.5465332   0.0000000   0.4951086  )
+         5           O   tau(   5) = (   0.9898800  -0.3247978   0.3415618  )
+         6           O   tau(   6) = (   1.4030183   0.3247978   0.4245029  )
+         7           O   tau(   7) = (   1.0863840   0.1420590   0.0401197  )
+         8           O   tau(   8) = (   1.3065144  -0.1420590   0.7259451  )
+         9           O   tau(   9) = (   0.9148589   0.1827388   0.5758995  )
+        10           O   tau(  10) = (   1.4780394  -0.1827388   0.1901653  )
+
+     number of k points=    68  Gaussian smearing, width (Ry)=  0.0050
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0046296
+        k(    2) = (   0.0003325   0.0000000   0.2165236), wk =   0.0092593
+        k(    3) = (   0.0006649   0.0000000   0.4330473), wk =   0.0092593
+        k(    4) = (  -0.0009974   0.0000000  -0.6495709), wk =   0.0046296
+        k(    5) = (   0.0945973   0.1784987  -0.0779242), wk =   0.0185185
+        k(    6) = (   0.0949297   0.1784987   0.1385995), wk =   0.0185185
+        k(    7) = (   0.0952622   0.1784987   0.3551231), wk =   0.0185185
+        k(    8) = (   0.0935999   0.1784987  -0.7274951), wk =   0.0185185
+        k(    9) = (   0.0939323   0.1784987  -0.5109714), wk =   0.0185185
+        k(   10) = (   0.0942648   0.1784987  -0.2944478), wk =   0.0185185
+        k(   11) = (   0.1891945   0.3569974  -0.1558483), wk =   0.0185185
+        k(   12) = (   0.1895270   0.3569974   0.0606753), wk =   0.0185185
+        k(   13) = (   0.1898594   0.3569974   0.2771990), wk =   0.0185185
+        k(   14) = (   0.1881971   0.3569974  -0.8054192), wk =   0.0185185
+        k(   15) = (   0.1885296   0.3569974  -0.5888956), wk =   0.0185185
+        k(   16) = (   0.1888621   0.3569974  -0.3723720), wk =   0.0185185
+        k(   17) = (  -0.2837918  -0.5354960   0.2337725), wk =   0.0092593
+        k(   18) = (  -0.2834593  -0.5354960   0.4502961), wk =   0.0185185
+        k(   19) = (  -0.2831268  -0.5354960   0.6668197), wk =   0.0185185
+        k(   20) = (  -0.2847891  -0.5354960  -0.4157985), wk =   0.0092593
+        k(   21) = (   0.1891945   0.0000000  -0.1558483), wk =   0.0092593
+        k(   22) = (   0.1895270   0.0000000   0.0606753), wk =   0.0092593
+        k(   23) = (   0.1898594   0.0000000   0.2771990), wk =   0.0092593
+        k(   24) = (   0.1881971   0.0000000  -0.8054192), wk =   0.0092593
+        k(   25) = (   0.1885296   0.0000000  -0.5888956), wk =   0.0092593
+        k(   26) = (   0.1888621   0.0000000  -0.3723720), wk =   0.0092593
+        k(   27) = (   0.2837918   0.1784987  -0.2337725), wk =   0.0185185
+        k(   28) = (   0.2841242   0.1784987  -0.0172488), wk =   0.0185185
+        k(   29) = (   0.2844567   0.1784987   0.1992748), wk =   0.0185185
+        k(   30) = (   0.2827944   0.1784987  -0.8833434), wk =   0.0185185
+        k(   31) = (   0.2831268   0.1784987  -0.6668197), wk =   0.0185185
+        k(   32) = (   0.2834593   0.1784987  -0.4502961), wk =   0.0185185
+        k(   33) = (  -0.1891945  -0.7139947   0.1558483), wk =   0.0185185
+        k(   34) = (  -0.1888621  -0.7139947   0.3723720), wk =   0.0185185
+        k(   35) = (  -0.1885296  -0.7139947   0.5888956), wk =   0.0185185
+        k(   36) = (  -0.1901919  -0.7139947  -0.4937226), wk =   0.0185185
+        k(   37) = (  -0.1898594  -0.7139947  -0.2771990), wk =   0.0185185
+        k(   38) = (  -0.1895270  -0.7139947  -0.0606753), wk =   0.0185185
+        k(   39) = (  -0.0945973  -0.5354960   0.0779242), wk =   0.0185185
+        k(   40) = (  -0.0942648  -0.5354960   0.2944478), wk =   0.0185185
+        k(   41) = (  -0.0939323  -0.5354960   0.5109714), wk =   0.0185185
+        k(   42) = (  -0.0955946  -0.5354960  -0.5716468), wk =   0.0185185
+        k(   43) = (  -0.0952622  -0.5354960  -0.3551231), wk =   0.0185185
+        k(   44) = (  -0.0949297  -0.5354960  -0.1385995), wk =   0.0185185
+        k(   45) = (  -0.0000000  -0.3569974  -0.0000000), wk =   0.0092593
+        k(   46) = (   0.0003325  -0.3569974   0.2165236), wk =   0.0185185
+        k(   47) = (   0.0006649  -0.3569974   0.4330473), wk =   0.0185185
+        k(   48) = (  -0.0009974  -0.3569974  -0.6495709), wk =   0.0092593
+        k(   49) = (   0.3783890   0.0000000  -0.3116966), wk =   0.0092593
+        k(   50) = (   0.3787215   0.0000000  -0.0951730), wk =   0.0092593
+        k(   51) = (   0.3790539   0.0000000   0.1213507), wk =   0.0092593
+        k(   52) = (   0.3773916   0.0000000  -0.9612675), wk =   0.0092593
+        k(   53) = (   0.3777241   0.0000000  -0.7447439), wk =   0.0092593
+        k(   54) = (   0.3780566   0.0000000  -0.5282203), wk =   0.0092593
+        k(   55) = (  -0.0945973  -0.8924934   0.0779242), wk =   0.0185185
+        k(   56) = (  -0.0942648  -0.8924934   0.2944478), wk =   0.0185185
+        k(   57) = (  -0.0939323  -0.8924934   0.5109714), wk =   0.0185185
+        k(   58) = (  -0.0955946  -0.8924934  -0.5716468), wk =   0.0185185
+        k(   59) = (  -0.0952622  -0.8924934  -0.3551231), wk =   0.0185185
+        k(   60) = (  -0.0949297  -0.8924934  -0.1385995), wk =   0.0185185
+        k(   61) = (   0.0000000  -0.7139947   0.0000000), wk =   0.0092593
+        k(   62) = (   0.0003325  -0.7139947   0.2165236), wk =   0.0185185
+        k(   63) = (   0.0006649  -0.7139947   0.4330473), wk =   0.0185185
+        k(   64) = (  -0.0009974  -0.7139947  -0.6495709), wk =   0.0092593
+        k(   65) = (  -0.5675835   0.0000000   0.4675449), wk =   0.0046296
+        k(   66) = (  -0.5672511   0.0000000   0.6840686), wk =   0.0092593
+        k(   67) = (  -0.5669186   0.0000000   0.9005922), wk =   0.0092593
+        k(   68) = (  -0.5685809   0.0000000  -0.1820260), wk =   0.0046296
+
+     Dense  grid:    66937 G-vectors     FFT dimensions: (  60,  60,  60)
+
+     Estimated max dynamical RAM per process >      32.13 MB
+
+     Estimated total dynamical RAM >       1.73 GB
+     Generating pointlists ...
+
+     Initial potential from superposition of free atoms
+
+     starting charge      99.8142, renormalised to     100.0000
+     Starting wfcs are random
+
+     total cpu time spent up to now is      769.8 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations = 21.0
+
+     total cpu time spent up to now is      793.4 secs
+
+     total energy              =   -1138.15255878 Ry
+     estimated scf accuracy    <       3.08976929 Ry
+
+     total magnetization       =     0.02 Bohr mag/cell
+     absolute magnetization    =    14.37 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.09E-03,  avg # of iterations = 14.1
+
+     total cpu time spent up to now is      809.1 secs
+
+     total energy              =   -1138.36360497 Ry
+     estimated scf accuracy    <       1.69516398 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    17.58 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.70E-03,  avg # of iterations =  8.8
+
+     total cpu time spent up to now is      819.7 secs
+
+     total energy              =   -1138.55857937 Ry
+     estimated scf accuracy    <       0.07702498 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.33 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  7.70E-05,  avg # of iterations =  6.4
+
+     total cpu time spent up to now is      827.0 secs
+
+     total energy              =   -1138.57297912 Ry
+     estimated scf accuracy    <       0.04539655 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.15 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.54E-05,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is      833.6 secs
+
+     total energy              =   -1138.57495977 Ry
+     estimated scf accuracy    <       0.01339539 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.36 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.34E-05,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is      840.2 secs
+
+     total energy              =   -1138.57706636 Ry
+     estimated scf accuracy    <       0.00058180 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.20 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.82E-07,  avg # of iterations =  6.3
+
+     total cpu time spent up to now is      847.1 secs
+
+     total energy              =   -1138.57709430 Ry
+     estimated scf accuracy    <       0.00046397 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.19 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.64E-07,  avg # of iterations =  4.4
+
+     total cpu time spent up to now is      851.9 secs
+
+     total energy              =   -1138.57708946 Ry
+     estimated scf accuracy    <       0.00008925 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.20 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  8.93E-08,  avg # of iterations =  5.9
+
+     total cpu time spent up to now is      858.5 secs
+
+     total energy              =   -1138.57710564 Ry
+     estimated scf accuracy    <       0.00000597 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration # 10     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  5.97E-09,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      864.2 secs
+
+     total energy              =   -1138.57710632 Ry
+     estimated scf accuracy    <       0.00000033 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration # 11     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  3.27E-10,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      870.1 secs
+
+     total energy              =   -1138.57710636 Ry
+     estimated scf accuracy    <       0.00000005 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration # 12     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  4.81E-11,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      875.7 secs
+
+     total energy              =   -1138.57710637 Ry
+     estimated scf accuracy    <          9.4E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration # 13     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  9.45E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      881.5 secs
+
+     total energy              =   -1138.57710637 Ry
+     estimated scf accuracy    <          1.6E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration # 14     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.57E-12,  avg # of iterations =  5.3
+
+     total cpu time spent up to now is      887.3 secs
+
+     total energy              =   -1138.57710637 Ry
+     estimated scf accuracy    <          1.8E-10 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     iteration # 15     ecut=    80.00 Ry     beta= 0.20
+     PPCG style diagonalization
+     ethr =  1.78E-13,  avg # of iterations =  5.3
+ 
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.149)  charge= 12.9886  magn=  3.5456
+     atom   2 (R=0.149)  charge= 12.9886  magn= -3.5456
+     atom   3 (R=0.149)  charge= 12.9886  magn=  3.5456
+     atom   4 (R=0.149)  charge= 12.9886  magn= -3.5456
+     atom   5 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   6 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   7 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom   8 (R=0.149)  charge=  5.4085  magn= -0.0845
+     atom   9 (R=0.149)  charge=  5.4085  magn=  0.0845
+     atom  10 (R=0.149)  charge=  5.4085  magn= -0.0845
+
+     total cpu time spent up to now is      893.0 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.5413 ev
+
+!    total energy              =   -1138.57710637 Ry
+     estimated scf accuracy    <          5.0E-11 Ry
+     smearing contrib. (-TS)   =      -0.00000307 Ry
+     internal energy E=F+TS    =   -1138.57710331 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -568.48994750 Ry
+     hartree contribution      =     328.94606256 Ry
+     xc contribution           =    -142.58676064 Ry
+     ewald contribution        =    -756.44645772 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    16.22 Bohr mag/cell
+
+     convergence has been achieved in  15 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000547    0.00000006    0.00000176
+     atom    2 type  2   force =    -0.00000550   -0.00000005   -0.00000176
+     atom    3 type  1   force =    -0.00000547    0.00000006   -0.00000176
+     atom    4 type  2   force =     0.00000550   -0.00000005    0.00000176
+     atom    5 type  3   force =    -0.00000106   -0.00000198    0.00000326
+     atom    6 type  3   force =     0.00000105    0.00000197   -0.00000325
+     atom    7 type  3   force =     0.00000106   -0.00000198   -0.00000326
+     atom    8 type  3   force =    -0.00000105    0.00000197    0.00000325
+     atom    9 type  3   force =     0.00000000    0.00000394    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.00000393    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.06175854   -0.00000007    0.01977147
+     atom    2 type  2   force =    -0.06175855    0.00000009   -0.01977146
+     atom    3 type  1   force =    -0.06175854   -0.00000007   -0.01977147
+     atom    4 type  2   force =     0.06175855    0.00000009    0.01977146
+     atom    5 type  3   force =    -0.00446961   -0.00846296    0.01396039
+     atom    6 type  3   force =     0.00446964    0.00846296   -0.01396038
+     atom    7 type  3   force =     0.00446961   -0.00846296   -0.01396039
+     atom    8 type  3   force =    -0.00446964    0.00846296    0.01396038
+     atom    9 type  3   force =     0.00000000    0.01692553    0.00000000
+     atom   10 type  3   force =     0.00000000   -0.01692546    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =    -7.30643502    0.00000424   -2.33908828
+     atom    2 type  2   force =     7.30643449   -0.00000423    2.33908913
+     atom    3 type  1   force =     7.30643502    0.00000424    2.33908828
+     atom    4 type  2   force =    -7.30643449   -0.00000423   -2.33908913
+     atom    5 type  3   force =     0.67921010    1.28613905   -2.12159041
+     atom    6 type  3   force =    -0.67921050   -1.28613916    2.12159027
+     atom    7 type  3   force =    -0.67921010    1.28613905    2.12159041
+     atom    8 type  3   force =     0.67921050   -1.28613916   -2.12159027
+     atom    9 type  3   force =    -0.00000000   -2.57227500    0.00000000
+     atom   10 type  3   force =     0.00000000    2.57227519    0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =     7.24468316   -0.00000409    2.31931908
+     atom    2 type  2   force =    -7.24468248    0.00000411   -2.31931964
+     atom    3 type  1   force =    -7.24468316   -0.00000409   -2.31931908
+     atom    4 type  2   force =     7.24468248    0.00000411    2.31931964
+     atom    5 type  3   force =    -0.67474175   -1.27767847    2.10763394
+     atom    6 type  3   force =     0.67474213    1.27767857   -2.10763383
+     atom    7 type  3   force =     0.67474175   -1.27767847   -2.10763394
+     atom    8 type  3   force =    -0.67474213    1.27767857    2.10763383
+     atom    9 type  3   force =    -0.00000000    2.55535423   -0.00000000
+     atom   10 type  3   force =     0.00000000   -2.55535447   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  3   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  3   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =    -0.00000120   -0.00000002   -0.00000051
+     atom    2 type  2   force =     0.00000105   -0.00000002    0.00000022
+     atom    3 type  1   force =     0.00000120   -0.00000002    0.00000051
+     atom    4 type  2   force =    -0.00000105   -0.00000002   -0.00000022
+     atom    5 type  3   force =     0.00000021    0.00000040   -0.00000066
+     atom    6 type  3   force =    -0.00000021   -0.00000040    0.00000069
+     atom    7 type  3   force =    -0.00000021    0.00000040    0.00000066
+     atom    8 type  3   force =     0.00000021   -0.00000040   -0.00000069
+     atom    9 type  3   force =     0.00000000   -0.00000082   -0.00000000
+     atom   10 type  3   force =    -0.00000000    0.00000082    0.00000000
+
+     Total force =     0.000015     Total SCF correction =     0.000003
+     SCF correction compared to forces is large: reduce conv_thr to get better values
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.38
+  -0.00000423   0.00000000  -0.00000083           -0.62        0.00       -0.12
+   0.00000000  -0.00000164   0.00000000            0.00       -0.24        0.00
+  -0.00000083   0.00000000  -0.00000190           -0.12        0.00       -0.28
+
+
+     Writing all to output data dir ./out_Fe2O3_afm1/Fe2O3_afm1.save/
+ 
+     init_run     :      2.07s CPU      2.58s WALL (       2 calls)
+     electrons    :    817.09s CPU    841.01s WALL (      12 calls)
+     update_pot   :      1.08s CPU      1.09s WALL (      10 calls)
+     forces       :      4.14s CPU      4.24s WALL (      12 calls)
+     stress       :     46.82s CPU     47.49s WALL (      12 calls)
+
+     Called by init_run:
+     wfcinit      :      1.87s CPU      2.20s WALL (       2 calls)
+     potinit      :      0.09s CPU      0.11s WALL (       2 calls)
+     hinit0       :      0.07s CPU      0.18s WALL (       2 calls)
+
+     Called by electrons:
+     c_bands      :    764.82s CPU    786.89s WALL (     131 calls)
+     sum_band     :     50.06s CPU     51.46s WALL (     131 calls)
+     v_of_rho     :      1.30s CPU      1.33s WALL (     138 calls)
+     mix_rho      :      0.87s CPU      0.90s WALL (     131 calls)
+
+     Called by c_bands:
+     init_us_2    :      5.23s CPU      5.97s WALL (   19584 calls)
+     init_us_2:cp :      5.17s CPU      5.93s WALL (   19584 calls)
+     ppcg_k       :    645.31s CPU    661.91s WALL (    8908 calls)
+     wfcrot       :     95.61s CPU     98.41s WALL (    7888 calls)
+
+     Called by ppcg_*:
+     h_psi        :    532.75s CPU    547.08s WALL (   56938 calls)
+
+     Called by h_psi:
+     h_psi:calbec :     29.24s CPU     29.98s WALL (   56938 calls)
+     vloc_psi     :    479.82s CPU    492.97s WALL (   56938 calls)
+     add_vuspsi   :     22.01s CPU     22.46s WALL (   56938 calls)
+
+     General routines
+     calbec       :     32.55s CPU     33.39s WALL (   61018 calls)
+     fft          :      0.41s CPU      0.52s WALL (    2750 calls)
+     ffts         :      0.40s CPU      0.40s WALL (    3414 calls)
+     fftw         :    462.02s CPU    474.69s WALL ( 6601736 calls)
+ 
+     Parallel routines
+ 
+     PWSCF        :  14m32.04s CPU  14m58.34s WALL
+
+ 
+   This run was terminated on:  18:46:43  12Aug2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

@@ -1,0 +1,43 @@
+&CONTROL
+  calculation='vc-relax', prefix='Fe2O3_afm1', outdir='./out_Fe2O3_afm1', pseudo_dir='/arf/scratch/nparan/Bi25FeO39/00_pseudo'
+  tprnfor=.true., tstress=.true., etot_conv_thr=1.0d-5, forc_conv_thr=1.0d-4, nstep=300
+/
+&SYSTEM
+  ibrav=0, nat=10, ntyp=3
+  ecutwfc=80.0, ecutrho=320.0
+  nspin       = 2
+  starting_magnetization(1) =  0.7
+  starting_magnetization(2) = -0.7
+  starting_magnetization(3) =  0.0
+  occupations='smearing', smearing='gaussian', degauss=0.005
+/
+&ELECTRONS
+  conv_thr=1.0d-8, mixing_beta=0.2, mixing_mode='local-TF', electron_maxstep=300
+  diagonalization = 'ppcg'
+/
+&IONS
+/
+&CELL
+  cell_dofree='all', press_conv_thr=0.1
+/
+ATOMIC_SPECIES
+  Fe1  55.845  Fe_ONCV_PBE-1.0.upf
+  Fe2  55.845  Fe_ONCV_PBE-1.0.upf
+  O    15.999  O_ONCV_PBE-1.0.upf
+CELL_PARAMETERS (angstrom)
+      4.8209827907    -2.5459510250     0.0000000000
+      4.8209827907     2.5459510250     0.0000000000
+      3.4764713284     0.0000000000     4.1997486583
+ATOMIC_POSITIONS (crystal)
+  Fe1     0.1451771700    0.1451771700    0.1451771700
+  Fe2     0.8548228300    0.8548228300    0.8548228300
+  Fe1     0.3548228300    0.3548228300    0.3548228300
+  Fe2     0.6451771700    0.6451771700    0.6451771700
+  O       0.7500000000    0.0554009000    0.4445991000
+  O       0.2500000000    0.9445991000    0.5554009000
+  O       0.4445991000    0.7500000000    0.0554009000
+  O       0.5554009000    0.2500000000    0.9445991000
+  O       0.0554009000    0.4445991000    0.7500000000
+  O       0.9445991000    0.5554009000    0.2500000000
+K_POINTS (automatic)
+  6 6 6 0 0 0

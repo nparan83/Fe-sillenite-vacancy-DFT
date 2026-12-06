@@ -1,0 +1,13 @@
+COHPstartEnergy -14
+COHPendEnergy 5
+usebasisset pbeVaspFit2015
+cohpGenerator from 1.9 to 2.7 type Bi type O
+cohpBetween atom 26 atom 62 orbitalWise
+cohpBetween atom 26 atom 63 orbitalWise
+cohpBetween atom 26 atom 64 orbitalWise
+cohpBetween atom 26 atom 65 orbitalWise
+cohpBetween atom 2 atom 29 orbitalWise
+cohpBetween atom 2 atom 33 orbitalWise
+cohpBetween atom 2 atom 42 orbitalWise
+cohpBetween atom 2 atom 43 orbitalWise
+cohpBetween atom 2 atom 54 orbitalWise

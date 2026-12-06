@@ -1,0 +1,5 @@
+&PROJWFC
+  prefix='uB0', outdir='./out_uB0'
+  ngauss=0, degauss=0.01, DeltaE=0.02, Emin=-25.0, Emax=15.0
+  filpdos='pdos_uB0/uB0'
+/

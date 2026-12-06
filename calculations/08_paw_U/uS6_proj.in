@@ -1,0 +1,7 @@
+&PROJWFC
+  prefix = 'uS6'
+  outdir = './out_uS6'
+  filpdos = 'pdos_uS6/uS6'
+  degauss = 0.01
+  DeltaE = 0.02
+/

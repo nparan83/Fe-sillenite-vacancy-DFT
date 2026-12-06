@@ -1,0 +1,4 @@
+&DOS
+  prefix='dosSaf', outdir='./out_dosSaf', DeltaE=0.02, Emin=-25.0, Emax=15.0
+  fildos='dosSaf.dos'
+/

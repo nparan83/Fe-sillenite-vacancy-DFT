@@ -1,0 +1,24 @@
+&CONTROL
+  calculation='vc-relax', prefix='Bi_bulk', outdir='./out_Bi', pseudo_dir='/arf/scratch/nparan/Bi25FeO39/00_pseudo'
+  tprnfor=.true., tstress=.true., etot_conv_thr=1.0d-5, forc_conv_thr=1.0d-4
+/
+&SYSTEM
+  ibrav=5, celldm(1)=8.9695, celldm(4)=0.54171, nat=2, ntyp=1
+  ecutwfc=80.0, ecutrho=320.0
+  occupations='smearing', smearing='mv', degauss=0.02
+/
+&ELECTRONS
+  conv_thr=1.0d-10, mixing_beta=0.3
+/
+&IONS
+/
+&CELL
+  cell_dofree='ibrav', press_conv_thr=0.1
+/
+ATOMIC_SPECIES
+  Bi  208.980  Bi_ONCV_PBE-1.0.upf
+ATOMIC_POSITIONS (crystal)
+  Bi  0.23410  0.23410  0.23410
+  Bi -0.23410 -0.23410 -0.23410
+K_POINTS (automatic)
+  12 12 12 0 0 0

@@ -1,0 +1,7 @@
+&PROJWFC
+  prefix = 'vcB6'
+  outdir = './out_vcB6'
+  filpdos = 'pdos_vcB6/vcB6'
+  degauss = 0.01
+  DeltaE = 0.02
+/
