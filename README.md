@@ -1,10 +1,14 @@
 # Fe-sillenite-vacancy-DFT
 
+[![DOI](https://zenodo.org/badge/github/1486100814.svg)](https://doi.org/10.5281/zenodo.24903103)
+
 Input and output files, relaxed structures and analysis scripts for
 
 > N. Paran, *Why the tetrahedral bismuth in iron sillenite is trivalent: oxygen-vacancy site preference and lone-pair activation in Bi<sub>25</sub>FeO<sub>39</sub> from first principles*, J. Solid State Chem. (under revision, manuscript JSSC-26-2217).
 
 Author: Nejdet Paran, Department of Physics, Faculty of Science, Erciyes University, 38039 Kayseri, Türkiye · ORCID [0000-0003-0317-0438](https://orcid.org/0000-0003-0317-0438)
+
+Dataset DOI (release v1.0, cited in the article): [10.5281/zenodo.24903104](https://doi.org/10.5281/zenodo.24903104); all versions: [10.5281/zenodo.24903103](https://doi.org/10.5281/zenodo.24903103).
 
 The calculations were performed at TUBITAK ULAKBIM, High Performance and Grid Computing Center (TRUBA resources).
 
