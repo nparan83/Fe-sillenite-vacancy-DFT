@@ -32,7 +32,7 @@ The inputs contain the absolute `pseudo_dir` of the original cluster (`/arf/scra
 
 ```
 calculations/   Quantum ESPRESSO / LOBSTER inputs, outputs and SLURM job scripts (original directory names)
-structures/     starting structure (Materials Project mp-759730) and relaxed structures (XSF, VESTA file of Fig. 1a)
+structures/     starting structure (Materials Project mp-759730) and relaxed structures (XSF; VESTA file of Fig. 1a: Bi25FeO40_Green_v2.vesta)
 data/figure_data/sekil_v2/   processed data behind Figs. 1, 2 and 4 (npz, dat, xsf)
 scripts/analysis/            post-processing scripts (bond-valence sums, ELF profiles, PDOS integration, formation energies, ...)
 scripts/figures/             one script per figure (Google Colab cells) and the TOC graphic

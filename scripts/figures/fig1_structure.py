@@ -1,5 +1,5 @@
 # ==== Makale A - Sekil 1 (rev1): (a) VESTA hucre goruntusu + lejant, (b) [111] ekseni boyunca alti O sitesi, (c) Bi_tet cevreleri ====
-# Veri (Drive): Rev1/Sekiller/Bi25FeO40_relaxed_VESTA_v2.png (Nejdet, VESTA), Veri/sekil_v2.tar.gz (XSF'ler, 24.10).
+# Veri (Drive): Rev1/Sekiller/Bi25FeO40_Green_v2.png (Nejdet, VESTA; Bi25FeO40_Green_v2.vesta: c dikey, derinlik efekti ve pusula kapali), Veri/sekil_v2.tar.gz (XSF'ler, 24.10).
 # (b) konumlari Tablo 1 (MP CIF baslangic yapisi, a = 10.3625 A): A 0.10771, D2 0.31432, B 0.61386, D1 0.80893 (4e, x,x,x).
 import glob, os, tarfile, numpy as np, matplotlib.pyplot as plt
 from matplotlib.patches import Patch, Circle, Polygon
@@ -8,11 +8,11 @@ try:
     from google.colab import drive; drive.mount('/content/drive'); R0 = '/content/drive/MyDrive'
 except ImportError: R0 = os.environ.get('YEREL', '.')
 g = lambda pat: (glob.glob(f'{R0}/Research/DFT/Bi25FeO39/{pat}') or glob.glob(f'{R0}/**/{os.path.basename(pat)}', recursive=True))[0]
-PNG, TAR = g('SillenitA/JSSC/Rev1/Sekiller/Bi25FeO40_relaxed_VESTA_v2.png'), g('Veri/sekil_v2.tar.gz')
+PNG, TAR = g('SillenitA/JSSC/Rev1/Sekiller/Bi25FeO40_Green_v2.png'), g('Veri/sekil_v2.tar.gz')
 OUT = os.path.dirname(PNG); D = '/tmp/sekil_v2'; os.makedirs(D, exist_ok=True)
 tarfile.open(TAR).extractall('/tmp', filter='data') if hasattr(tarfile, 'data_filter') else tarfile.open(TAR).extractall('/tmp')
 INK, MUTED = '#1a1a1a', '#6b6a66'
-C_FE, C_BIT, C_O, C_BI, C_BOND = '#d2bd9b', '#8c8ce1', '#dc3228', '#3c3c3c', '#6e6e6e'     # VESTA goruntusunden olculdu
+C_FE, C_BIT, C_O, C_BI, C_BOND = '#d2bd9b', '#8c8ce1', '#dc3228', '#3c3c3c', '#00ff80'     # VESTA (bag rengi SBOND 0 255 128)
 SC = {'A': '#1baf7a', 'B': '#eb6834', 'C': '#eda100', 'Cp': '#cc79a7', 'D1': '#56b4e9', 'D2': '#0072b2'}
 plt.rcParams.update({'font.size': 9, 'axes.titlesize': 9, 'legend.fontsize': 8, 'savefig.dpi': 600, 'legend.frameon': False})
 fig = plt.figure(figsize=(7.2, 6.3))
@@ -21,9 +21,14 @@ fig = plt.figure(figsize=(7.2, 6.3))
 im = plt.imread(PNG)[..., :3]; m = np.where((im < 0.98).any(2)); im = im[m[0].min():m[0].max() + 1, m[1].min():m[1].max() + 1]
 ax = fig.add_axes([0.0, 0.43, 0.56, 0.54]); ax.imshow(im); ax.set_axis_off()
 fig.text(0.005, 0.965, 'a', fontweight='bold', fontsize=10)
+P = np.array([[0.900419, 0.428197, 0.076780], [-0.160510, 0.162968, 0.973487]])   # VESTA SCENE satir 1-2: ekran x, y <- a, b, c
+tx = ax.inset_axes([0.0, 0.0, 0.15, 0.15]); tx.set_aspect('equal'); tx.set_xlim(-0.25, 1.25); tx.set_ylim(-0.25, 1.25); tx.set_axis_off()
+for k, (lab, col) in enumerate((('a', '#d62728'), ('b', '#2ca02c'), ('c', '#1f4fd6'))):
+    tx.annotate('', xy=tuple(0.8 * P[:, k]), xytext=(0, 0), arrowprops=dict(arrowstyle='-|>', color=col, lw=1.2, mutation_scale=7))
+    tx.text(*(1.02 * P[:, k] + np.array([0.06, 0.0])), lab, color=col, fontsize=8, fontstyle='italic', ha='center', va='center')
 H = [Patch(fc=C_FE, ec='#8a7a60', lw=0.5, label=r'FeO$_4$ tetrahedron'), Patch(fc=C_BIT, ec='#5050a0', lw=0.5, label=r'Bi$_{\rm tet}$O$_4$ tetrahedron'),
      Line2D([], [], marker='o', ls='', ms=7, mfc=C_BI, mec=C_BI, label=r'framework Bi$^{3+}$'),
-     Line2D([], [], marker='o', ls='', ms=5, mfc=C_O, mec=C_O, label='O'), Line2D([], [], color=C_BOND, lw=2, label='Bi–O ≤ 2.32 Å')]
+     Line2D([], [], marker='o', ls='', ms=5, mfc=C_O, mec=C_O, label='O'), Line2D([], [], color=C_BOND, lw=2, label='M–O bond')]
 fig.legend(handles=H, loc='upper left', bbox_to_anchor=(0.02, 0.43), ncol=3, columnspacing=1.0, handlelength=1.4, fontsize=7.5)
 
 # ---- (b) [111] govde kosegeni: Fe (0) - Bi_tet (1/2) - Fe (1); 4e oksijenleri eksen uzerinde, 12j'ler eksen disinda ----
@@ -51,7 +56,7 @@ for k, (s, nm) in enumerate((('C', 'C'), ('Cp', 'C′'))):
     yy = 4.6 - 1.15 * k
     bx.add_patch(Circle((-5.6, yy), 0.30, fc=C_O, ec='none', zorder=5)); bx.add_patch(Circle((-5.6, yy), 0.45, fc='none', ec=SC[s], lw=1.5, zorder=6))
     bx.text(-4.9, yy, nm, color=SC[s], fontweight='bold', va='center', fontsize=9)
-bx.text(-6.1, 2.6, 'framework O(1), 12j,\nnot on this axis', fontsize=7, color=INK, va='top')
+bx.text(-6.4, 2.6, 'framework O(1), 12j,\nnot on this axis', fontsize=7, color=INK, va='top')
 fig.text(0.585, 0.965, 'b', fontweight='bold', fontsize=10)
 
 # ---- (c) Bi_tet cevreleri (dusey [111]; bakis [1-10]'dan [111] etrafinda 20 derece) ----
