@@ -42,7 +42,7 @@ Files larger than 1 MB (mostly pw.x and projwfc.x outputs) are compressed with g
 
 | Directory | Content |
 |---|---|
-| `calculations/01_ecut` | convergence tests: wavefunction cutoff (`ec*`), charge-density cutoff (`rho*`), k-point mesh (`k*`) — Tables S1–S3 |
+| `calculations/01_ecut` | convergence tests: wavefunction cutoff (`ec*`), charge-density cutoff (`rho*`), k-point mesh (`k*`) — Sec. 2.2 |
 | `calculations/03_saf_relax` | stoichiometric Bi<sub>25</sub>FeO<sub>40</sub>: fixed-cell relaxation (`safrel`), variable-cell relaxations (`safvc1`, `safvc2`), k-mesh checks, ELF |
 | `calculations/04_site_ABC` | vacancy configurations B (`siteB2`), A (`siteA`, re-relaxation from a perturbed geometry `siteA_r1`) and C (`siteC3b`; two-stage SCF `siteC3a`/`siteC3b`); ELF post-processing |
 | `calculations/05_ozellik` | non-self-consistent 4 × 4 × 4 calculations for gaps (`dosSaf`, `dosB`), Löwdin populations (`lw_O39`, `lw_O40`), ELF of the reference geometries |
@@ -59,15 +59,15 @@ Files larger than 1 MB (mostly pw.x and projwfc.x outputs) are compressed with g
 
 | Result in the paper | Files |
 |---|---|
-| Tables S1–S3 (convergence) | `calculations/01_ecut/*`; `scripts/analysis/oku_conv.py` |
+| Convergence tests (Sec. 2.2) | `calculations/01_ecut/*`; `scripts/analysis/oku_conv.py` |
 | Table 1 (six oxygen sites) | `calculations/09_rev1/site_tablo.py`, `calculations/05_ozellik/Bi25FeO40_CIF.pos`, `structures/mp-759730_Bi25FeO40_P23_start.cif` |
-| Table 2, Table S4 (bond-valence sums, cutoff test) | `scripts/analysis/bvs.py`; `calculations/09_rev1/bvs_kes.py`, `bvs_kes.log` |
+| Table 2, Table 4 and Sec. 2.7 (bond-valence sums, cutoff test) | `scripts/analysis/bvs.py`; `calculations/09_rev1/bvs_kes.py`, `bvs_kes.log` |
 | Table 3 (site energies, ONCV) | `calculations/03_saf_relax/safrel.out.gz`, `calculations/04_site_ABC/siteB2.out.gz`, `siteA.out.gz`, `siteC3b.out.gz`, `calculations/09_rev1/H3/siteD1.out.gz`, `siteD2.out.gz`, `siteCp.out.gz`; `calculations/09_rev1/sonuc_h3.py` |
 | Table 3 (PAW, U = 0, 4, 6 eV) | `calculations/08_paw_U/u{A,B,C}{0,4,6}.out`, `u_ozet.log`, `u_ozet6.log`; `scripts/analysis/u_ozet.py` |
 | Table 4 (orbital weights, Löwdin populations, ELF maxima) | `calculations/08_paw_U/proj_u*0.out.gz`, `pdos_u*0/pdos_ozet.dat`; `scripts/analysis/pdos_topla.py`, `pdos_vbm.py`, `pdos_pencere.py`, `elf_profil.py`, `elf_nokta.py`; PseudoDojo: `calculations/10_pdtest`, `scripts/analysis/pd_tablo.dat`, `pd2_tablo.dat` |
 | Table 5 (dependence on U) | `calculations/09_rev1/H1`, `calculations/09_rev1/H2`, `calculations/08_paw_U/uS*`; `calculations/09_rev1/sonuc_h2.py`, `H1/h1_pdos_ozet.py`, `pdos_ozet.py`, `rev1_sonuc_041226.log` |
 | Table 6, Fig. 6 (formation energies), hull (Sec. 3.5) | `scripts/analysis/eform.py`; `calculations/06_referans` |
-| Tables S5, S6, Fig. 5 (COHP, charges) | `calculations/09_rev1/H4/*/ICOHPLIST.lobster`, `COHPCAR.lobster.gz`, `CHARGE.lobster`; `calculations/09_rev1/gen_h4.py`, `h4_detay.log`; `scripts/figures/fig5_cohp.py` |
+| Table 4 (COHP rows, LOBSTER charges), Fig. 5 | `calculations/09_rev1/H4/*/ICOHPLIST.lobster`, `COHPCAR.lobster.gz`, `CHARGE.lobster`; `calculations/09_rev1/gen_h4.py`, `h4_detay.log`; `scripts/figures/fig5_cohp.py` |
 | Gaps by electron counting, N↑/N↓ | `calculations/05_ozellik/dosSaf.out`, `dosB.out`; `scripts/analysis/sayim_gap.py`; `calculations/09_rev1/kenar.py`, `kenar_08.log` |
 | Bi displacement and Bi–O / Fe–O distances, comparison with the neutron structure | `scripts/analysis/kafes_bi.py`, `radaev_geo.py`, `bitet.py`, `site_tespit.py` |
 | Framework Bi<sup>3+</sup> ELF control (Sec. 3.1) | `scripts/analysis/elf_tarama.py` (with `yama_tarama.py`), `tr2_tablo.dat`, `tr2.log`, `yon_kafes.py`, `yon_kafes.log` |
