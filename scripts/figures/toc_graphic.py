@@ -17,7 +17,7 @@ for n in ['saf', 'B']:
     ax.imshow(E, origin='lower', extent=(s[0], s[-1], t[0], t[-1]), cmap=SEQ, vmin=0, vmax=1)
     ax.contour(s, t, E, levels=[0.6], colors=INK, linewidths=0.4)
     for x, y, kk, _ in z['atoms']:
-        if kk == 0: ax.plot(x, y, 'o', ms=6, mfc='#787878', mec=INK, mew=0.5, zorder=4)
+        if kk == 0: ax.plot(x, y, 'o', ms=6, mfc='#4646e6', mec=INK, mew=0.5, zorder=4)
         elif kk == 2: ax.plot(x, y, 'o', ms=4, mfc=C_O, mec='white', mew=0.5, zorder=4)
     vx, vy, bos = z['vac']
     if bos:
@@ -27,6 +27,7 @@ for n in ['saf', 'B']:
         ax.annotate('lone pair', xy=(-0.2, 1.35), xytext=(-2.15, 0.6), color=INK, ha='left', va='center', bbox=bb, zorder=6,
                     arrowprops=dict(arrowstyle='-', color=INK, lw=0.5))
     ax.set(xlim=XL, ylim=YL, xticks=[], yticks=[]); ax.set_aspect('equal')
+    for sp in ax.spines.values(): sp.set_visible(True); sp.set_linewidth(0.8)
     ax.set_title(TT[n], fontsize=8, pad=2)
     ax.text(0.5, -0.06, SUB[n], transform=ax.transAxes, ha='center', va='top', linespacing=1.15)
 fig.savefig('PaperA_TOC_graphic.tif', dpi=600, pil_kwargs={'compression': 'tiff_lzw'})

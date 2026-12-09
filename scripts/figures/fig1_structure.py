@@ -1,18 +1,20 @@
 # ==== Makale A - Sekil 1 (rev1): (a) VESTA hucre goruntusu + lejant, (b) [111] ekseni boyunca alti O sitesi, (c) Bi_tet cevreleri ====
-# Veri (Drive): Rev1/Sekiller/Bi25FeO40_Green_v2.png (Nejdet, VESTA; Bi25FeO40_Green_v2.vesta: c dikey, derinlik efekti ve pusula kapali), Veri/sekil_v2.tar.gz (XSF'ler, 24.10).
+# Veri (Drive): Rev1/Sekiller/Bi25FeO40_Green_v3.png (Nejdet, VESTA; Bi25FeO40_Green_v3.vesta: c dikey, derinlik efekti ve pusula kapali, Fe kahve, Bi_tet mavi), Veri/sekil_v2.tar.gz (XSF'ler, 24.10).
 # (b) konumlari Tablo 1 (MP CIF baslangic yapisi, a = 10.3625 A): A 0.10771, D2 0.31432, B 0.61386, D1 0.80893 (4e, x,x,x).
 import glob, os, tarfile, numpy as np, matplotlib.pyplot as plt
 from matplotlib.patches import Patch, Circle, Polygon
 from matplotlib.lines import Line2D
+from matplotlib.legend_handler import HandlerTuple
 try:
     from google.colab import drive; drive.mount('/content/drive'); R0 = '/content/drive/MyDrive'
 except ImportError: R0 = os.environ.get('YEREL', '.')
 g = lambda pat: (glob.glob(f'{R0}/Research/DFT/Bi25FeO39/{pat}') or glob.glob(f'{R0}/**/{os.path.basename(pat)}', recursive=True))[0]
-PNG, TAR = g('SillenitA/JSSC/Rev1/Sekiller/Bi25FeO40_Green_v2.png'), g('Veri/sekil_v2.tar.gz')
+PNG, TAR = g('SillenitA/JSSC/Rev1/Sekiller/Bi25FeO40_Green_v3.png'), g('Veri/sekil_v2.tar.gz')
 OUT = os.path.dirname(PNG); D = '/tmp/sekil_v2'; os.makedirs(D, exist_ok=True)
 tarfile.open(TAR).extractall('/tmp', filter='data') if hasattr(tarfile, 'data_filter') else tarfile.open(TAR).extractall('/tmp')
 INK, MUTED = '#1a1a1a', '#6b6a66'
 C_FE, C_BIT, C_O, C_BI, C_BOND = '#d2bd9b', '#8c8ce1', '#dc3228', '#3c3c3c', '#00ff80'     # VESTA (bag rengi SBOND 0 255 128)
+A_FE, A_BIT = '#b57100', '#4646e6'      # VESTA atom renkleri: Fe 181 113 0, Bi_tet (Po) 70 70 230
 SC = {'A': '#1baf7a', 'B': '#eb6834', 'C': '#eda100', 'Cp': '#cc79a7', 'D1': '#56b4e9', 'D2': '#0072b2'}
 plt.rcParams.update({'font.size': 9, 'axes.titlesize': 9, 'legend.fontsize': 8, 'savefig.dpi': 600, 'legend.frameon': False})
 fig = plt.figure(figsize=(7.2, 6.3))
@@ -26,10 +28,12 @@ tx = ax.inset_axes([0.0, 0.0, 0.15, 0.15]); tx.set_aspect('equal'); tx.set_xlim(
 for k, (lab, col) in enumerate((('a', '#d62728'), ('b', '#2ca02c'), ('c', '#1f4fd6'))):
     tx.annotate('', xy=tuple(0.8 * P[:, k]), xytext=(0, 0), arrowprops=dict(arrowstyle='-|>', color=col, lw=1.2, mutation_scale=7))
     tx.text(*(1.02 * P[:, k] + np.array([0.06, 0.0])), lab, color=col, fontsize=8, fontstyle='italic', ha='center', va='center')
-H = [Patch(fc=C_FE, ec='#8a7a60', lw=0.5, label=r'FeO$_4$ tetrahedron'), Patch(fc=C_BIT, ec='#5050a0', lw=0.5, label=r'Bi$_{\rm tet}$O$_4$ tetrahedron'),
+dot = lambda c: Line2D([], [], marker='o', ls='', ms=4.5, mfc=c, mec='k', mew=0.3)
+H = [(Patch(fc=C_FE, ec='#8a7a60', lw=0.5), dot(A_FE)), (Patch(fc=C_BIT, ec='#5050a0', lw=0.5), dot(A_BIT)),
      Line2D([], [], marker='o', ls='', ms=7, mfc=C_BI, mec=C_BI, label=r'framework Bi$^{3+}$'),
      Line2D([], [], marker='o', ls='', ms=5, mfc=C_O, mec=C_O, label='O'), Line2D([], [], color=C_BOND, lw=2, label='M–O bond')]
-fig.legend(handles=H, loc='upper left', bbox_to_anchor=(0.02, 0.43), ncol=3, columnspacing=1.0, handlelength=1.4, fontsize=7.5)
+LB = [r'FeO$_4$ tetrahedron (Fe)', r'Bi$_{\rm tet}$O$_4$ tetrahedron (Bi$_{\rm tet}$)', r'framework Bi$^{3+}$', 'O', 'M–O bond']
+fig.legend(H, LB, handler_map={tuple: HandlerTuple(ndivide=None)}, loc='upper left', bbox_to_anchor=(0.02, 0.43), ncol=3, columnspacing=1.0, handlelength=1.4, fontsize=7.5)
 
 # ---- (b) [111] govde kosegeni: Fe (0) - Bi_tet (1/2) - Fe (1); 4e oksijenleri eksen uzerinde, 12j'ler eksen disinda ----
 a = 10.3625; L = a * np.sqrt(3); bx = fig.add_axes([0.60, 0.36, 0.39, 0.61]); bx.set_axis_off()
@@ -43,7 +47,7 @@ def tet(z0, r, c, ec):                                  # tetrahedron yandan: te
     for x in (-w, w): bx.add_patch(Circle((x, z0 - h), 0.32, fc=C_O, ec='none', zorder=3))
 for z0 in (0, L): tet(z0, 1.933, C_FE, '#8a7a60')
 tet(L / 2, 2.044, C_BIT, '#5050a0')
-for z0, c, lab in ((0, C_FE, 'Fe'), (L, C_FE, 'Fe'), (L / 2, C_BIT, r'Bi$_{\rm tet}$')):
+for z0, c, lab in ((0, A_FE, 'Fe'), (L, A_FE, 'Fe'), (L / 2, A_BIT, r'Bi$_{\rm tet}$')):
     bx.add_patch(Circle((0, z0), 0.55, fc=c, ec=INK, lw=0.6, zorder=4))
     bx.text(-2.15, z0, lab, ha='right', va='center', fontsize=8)
 S4 = [('A', 0.10771, 'Fe–O 1.93 Å'), ('D2', 0.31432, r'Bi$_{\rm tet}$···O 3.33 Å'), ('B', 0.61386, r'Bi$_{\rm tet}$–O 2.04 Å'), ('D1', 0.80893, 'Fe···O 3.43 Å')]
@@ -75,7 +79,7 @@ for j, (fx, ttl) in enumerate(LAB):
     for v, rr in zip(d[nb], r[nb]):
         cx.plot([0, v @ ev], [0, v @ eu], color=INK, lw=1.2, ls='-' if rr <= 2.3 else (0, (3, 2)), zorder=1)
         cx.add_patch(Circle((v @ ev, v @ eu), 0.26 * (1 + 0.15 * (v @ ew) / 2.75), fc=C_O, ec='#7a1a14', lw=0.5, zorder=3))
-    cx.add_patch(Circle((0, 0), 0.36, fc='#787878', ec=INK, lw=0.6, zorder=4))
+    cx.add_patch(Circle((0, 0), 0.36, fc=A_BIT, ec=INK, lw=0.6, zorder=4))
     c0 = mi(np.full(3, aa / 2) - R[t], aa)                      # ideal 1b konumu
     if np.linalg.norm(c0) > 0.05: cx.plot(c0 @ ev, c0 @ eu, '+', color=MUTED, ms=7, mew=1.2, zorder=5)
     vb = mi((np.full(3, 0.61386) - 0.5) * aa + c0, aa)          # B sitesi

@@ -22,9 +22,9 @@ for k, (ax, n) in enumerate(zip(axs, ['saf', 'B', 'A', 'C'])):
     im = ax.imshow(E, origin='lower', extent=(s[0], s[-1], t[0], t[-1]), cmap=SEQ, vmin=0, vmax=1)
     ax.contour(s, t, E, levels=[0.6], colors=INK, linewidths=0.5)
     for x, y, kk, _ in z['atoms']:
-        if kk == 0 and abs(x) < 0.3 and abs(y) < 0.5: ax.plot(x, y, 'o', ms=8, mfc='#787878', mec=INK, mew=0.7, zorder=4)
+        if kk == 0 and abs(x) < 0.3 and abs(y) < 0.5: ax.plot(x, y, 'o', ms=8, mfc='#4646e6', mec=INK, mew=0.7, zorder=4)
         elif kk == 2: ax.plot(x, y, 'o', ms=5, mfc=C_O, mec='white', mew=0.7, zorder=4)
-        elif kk == 1: ax.plot(x, y, 'o', ms=6, mfc='#d2bd9b', mec=INK, mew=0.6, zorder=4)
+        elif kk == 1: ax.plot(x, y, 'o', ms=6, mfc='#b57100', mec=INK, mew=0.6, zorder=4)
         else: ax.plot(x, y, 'o', ms=7, mfc='#3c3c3c', mec='white', mew=0.6, zorder=4)
     ax.text(0.35, -0.45, r'Bi$_{\rm tet}$', fontsize=7, color=INK, bbox=bb, zorder=6)
     vx, vy, bos = z['vac']
