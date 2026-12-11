@@ -5,7 +5,7 @@ try:
     from google.colab import drive; drive.mount('/content/drive'); R0 = '/content/drive/MyDrive'
 except ImportError: R0 = os.environ.get('YEREL', '.')
 g = lambda pat: (glob.glob(f'{R0}/Research/DFT/Bi25FeO39/{pat}') or glob.glob(f'{R0}/**/{os.path.basename(pat)}', recursive=True))[0]
-TAR = g('Veri/sekil_v2.tar.gz'); OUT = os.path.dirname(g('SillenitA/JSSC/Rev1/Sekiller/Bi25FeO40_relaxed_VESTA_v2.png'))
+TAR = g('Veri/sekil_v2.tar.gz'); OUT = os.path.dirname(g('Sillenit_A/JSSC/Rev1/Sekiller/Bi25FeO40_relaxed_VESTA_v2.png'))
 tarfile.open(TAR).extractall('/tmp', filter='data') if hasattr(tarfile, 'data_filter') else tarfile.open(TAR).extractall('/tmp')
 D = '/tmp/sekil_v2'; INK, MUTED, GRID = '#1a1a1a', '#6b6a66', '#e6e5e0'; C_O = '#dc3228'
 COL = {'saf': '#2a78d6', 'B': '#eb6834', 'A': '#1baf7a', 'C': '#eda100'}; LS = {'saf': '-', 'B': '-', 'A': '--', 'C': ':'}
@@ -26,16 +26,16 @@ for k, (ax, n) in enumerate(zip(axs, ['saf', 'B', 'A', 'C'])):
         elif kk == 2: ax.plot(x, y, 'o', ms=5, mfc=C_O, mec='white', mew=0.7, zorder=4)
         elif kk == 1: ax.plot(x, y, 'o', ms=6, mfc='#b57100', mec=INK, mew=0.6, zorder=4)
         else: ax.plot(x, y, 'o', ms=7, mfc='#3c3c3c', mec='white', mew=0.6, zorder=4)
-    ax.text(0.35, -0.45, r'Bi$_{\rm tet}$', fontsize=7, color=INK, bbox=bb, zorder=6)
+    ax.text(0.35, -0.45, r'Bi$_{\rm tet}$', fontsize=8, color=INK, bbox=bb, zorder=6)
     vx, vy, bos = z['vac']
     if bos:
         ax.plot(vx, vy, 'o', ms=9, mfc='none', mec=COL['B'], mew=1.3, zorder=5)
-        ax.annotate('vacant B site', xy=(vx + 0.18, vy + 0.15), xytext=(0.9, 2.75), fontsize=7, color=INK, bbox=bb, zorder=6,
+        ax.annotate('vacant B site', xy=(vx + 0.18, vy + 0.15), xytext=(0.5, 2.75), fontsize=8, color=INK, bbox=bb, zorder=6,
                     arrowprops=dict(arrowstyle='-', color=INK, lw=0.6))
-        ax.annotate('lone pair', xy=(-0.25, 1.45), xytext=(-2.85, 2.75), fontsize=7, color=INK, bbox=bb, zorder=6,
+        ax.annotate('lone pair', xy=(-0.25, 1.45), xytext=(-2.85, 2.75), fontsize=8, color=INK, bbox=bb, zorder=6,
                     arrowprops=dict(arrowstyle='-', color=INK, lw=0.6))
     if n == 'saf':
-        ax.annotate('O basin', xy=(0.35, 2.3), xytext=(1.0, 3.0), fontsize=7, color=INK, bbox=bb, zorder=6,
+        ax.annotate('O basin', xy=(0.35, 2.3), xytext=(1.0, 3.0), fontsize=8, color=INK, bbox=bb, zorder=6,
                     arrowprops=dict(arrowstyle='-', color=INK, lw=0.6))
     ax.set_title(LAB[n], pad=2); ax.set_aspect('equal'); ax.set_xlim(s[0], s[-1]); ax.set_ylim(t[0], t[-1])
     ax.set_xticks([-2, 0, 2]); ax.set_yticks([-2, 0, 2])
@@ -49,8 +49,8 @@ bx = fig.add_subplot(gs[:, 4]); A = np.loadtxt(f'{D}/fig4b_elf.dat'); ad = open(
 bx.axvspan(1.05, 1.65, color=GRID, lw=0)
 for n in ['saf', 'B', 'A', 'C']:
     j = ad.index(n); bx.plot(A[:, 0], A[:, j + 1], color=COL[n], ls=LS[n], lw=1.6, label=LAB[n])
-bx.text(1.35, 0.03, 'search\nwindow', ha='center', va='bottom', fontsize=7, color=MUTED)
-bx.text(2.2, 0.03, 'neighbouring\nO basins', ha='center', va='bottom', fontsize=7, color=MUTED)
+bx.text(1.35, 0.03, 'search\nwindow', ha='center', va='bottom', fontsize=8, color=MUTED)
+bx.text(2.2, 0.03, 'neighbouring\nO basins', ha='center', va='bottom', fontsize=8, color=MUTED)
 bx.set(xlim=(A[0, 0], A[-1, 0]), ylim=(0, 1), xlabel=r'distance from Bi$_{\rm tet}$ (Å)', ylabel='max ELF (bond directions excluded)')
 bx.legend(loc='upper left'); fig.text(0.585, 0.95, 'b', fontweight='bold', fontsize=10)
 fig.savefig(f'{OUT}/Fig2_rev1.png', bbox_inches='tight')

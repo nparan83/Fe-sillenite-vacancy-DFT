@@ -4,7 +4,7 @@ import glob, os, tarfile, numpy as np, matplotlib.pyplot as plt
 try:
     from google.colab import drive; drive.mount('/content/drive'); R = '/content/drive/MyDrive'
 except ImportError: R = os.environ.get('YEREL', '.')
-T = (glob.glob(f'{R}/Research/DFT/Bi25FeO39/SillenitA/JSSC/Rev1/h1_pdos_csv.tar.gz') or glob.glob(f'{R}/**/h1_pdos_csv.tar.gz', recursive=True))[0]
+T = (glob.glob(f'{R}/Research/DFT/Bi25FeO39/Sillenit_A/JSSC/Rev1/h1_pdos_csv.tar.gz') or glob.glob(f'{R}/**/h1_pdos_csv.tar.gz', recursive=True))[0]
 RV = os.path.dirname(T); D = '/tmp/h1pdos'; os.makedirs(D, exist_ok=True); OUT = f'{RV}/Sekiller'; os.makedirs(OUT, exist_ok=True)
 tarfile.open(T).extractall(D, filter='data') if hasattr(tarfile, 'data_filter') else tarfile.open(T).extractall(D)
 DOSYA = lambda yap, u: f'{RV}/pdos_uS{u}.csv' if yap == 'saf' else f'{D}/h1_pdos_U{u}.csv'
@@ -31,7 +31,7 @@ for j, (yap, bas) in enumerate((('saf', r'Bi$_{25}$FeO$_{40}$'), ('B', r'Bi$_{25
               f'{m(2, gap, gap + .5):.3f} Bi_tet6s {m(9, gap, gap + .5):.3f}/{m(10, gap, gap + .5):.3f} Bi_fw6p {m(7, gap, gap + .5):.2f}/{m(8, gap, gap + .5):.2f}')
 ax[0, 0].set_ylim(-7, 7); ax[0, 0].set_yticks([-5, 0, 5]); ax[0, 0].set_yticklabels(['5', '0', '5']); ax[-1, 0].set_xlim(-3, 3.5)
 for a in ax[:, 0]: a.text(-0.13, 0.75, '↑', transform=a.transAxes, ha='center', va='center'); a.text(-0.13, 0.25, '↓', transform=a.transAxes, ha='center', va='center')
-fig.supxlabel(r'$E - E_{\rm VBM}$ (eV)', fontsize=9, y=0.035); fig.supylabel('PDOS (states/eV/cell)', fontsize=9, x=0.035)
+fig.supxlabel(r'$E - E_{\rm VBM}$ (eV)', fontsize=10, y=0.035); fig.supylabel('PDOS (states/eV/cell)', fontsize=10, x=0.035)
 fig.legend(*ax[0, 0].get_legend_handles_labels(), loc='upper center', ncol=5, bbox_to_anchor=(0.5, 0.995), handlelength=1.5, columnspacing=1.2)
 fig.subplots_adjust(top=0.88)
 fig.savefig(f'{OUT}/Fig3_PDOS_U_rev1.png', bbox_inches='tight')

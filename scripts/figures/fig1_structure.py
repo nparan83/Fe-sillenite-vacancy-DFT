@@ -10,7 +10,7 @@ try:
     from google.colab import drive; drive.mount('/content/drive'); R0 = '/content/drive/MyDrive'
 except ImportError: R0 = os.environ.get('YEREL', '.')
 g = lambda pat: (glob.glob(f'{R0}/Research/DFT/Bi25FeO39/{pat}') or glob.glob(f'{R0}/**/{os.path.basename(pat)}', recursive=True))[0]
-PNG, TAR = g('SillenitA/JSSC/Rev1/Sekiller/Bi25FeO40_Green_v3.png'), g('Veri/sekil_v2.tar.gz')
+PNG, TAR = g('Sillenit_A/JSSC/Rev1/Sekiller/Bi25FeO40_Green_v3.png'), g('Veri/sekil_v2.tar.gz')
 OUT = os.path.dirname(PNG); D = '/tmp/sekil_v2'; os.makedirs(D, exist_ok=True)
 tarfile.open(TAR).extractall('/tmp', filter='data') if hasattr(tarfile, 'data_filter') else tarfile.open(TAR).extractall('/tmp')
 INK, MUTED = '#1a1a1a', '#6b6a66'
@@ -56,12 +56,12 @@ for s, x, txt in S4:
     z = x * L; bx.add_patch(Circle((0, z), 0.32, fc=C_O, ec='none', zorder=5))
     bx.add_patch(Circle((0, z), 0.62, fc='none', ec=SC[s], lw=1.6, zorder=6))
     bx.text(0.95, z, s, color=SC[s], fontweight='bold', va='center', fontsize=9)
-    bx.text(2.3, z, txt, color=INK, va='center', fontsize=7)
+    bx.text(2.3, z, txt, color=INK, va='center', fontsize=8)
 for k, (s, nm) in enumerate((('C', 'C'), ('Cp', 'C′'))):
     yy = 4.6 - 1.15 * k
     bx.add_patch(Circle((-5.6, yy), 0.30, fc=C_O, ec='none', zorder=5)); bx.add_patch(Circle((-5.6, yy), 0.45, fc='none', ec=SC[s], lw=1.5, zorder=6))
     bx.text(-4.9, yy, nm, color=SC[s], fontweight='bold', va='center', fontsize=9)
-bx.text(-6.4, 2.6, 'framework O(1), 12j,\nnot on this axis', fontsize=7, color=INK, va='top')
+bx.text(-7.8, 2.6, 'framework O(1), 12j,\nnot on this axis', fontsize=8, color=INK, va='top')
 fig.text(0.585, 0.965, 'b', fontweight='bold', fontsize=10)
 
 # ---- (c) Bi_tet cevreleri (dusey [111]; bakis [1-10]'dan [111] etrafinda 20 derece) ----
@@ -91,10 +91,10 @@ for j, (fx, ttl) in enumerate(LAB):
         if gr and abs(rr - gr[-1][0]) < 0.006: gr[-1][1] += 1
         else: gr.append([rr, 1])
     cx.text(0.5, -0.02, 'Bi–O: ' + ', '.join(('%d×%.2f' % (mm, x) if mm > 1 else '%.2f' % x) for x, mm in gr), transform=cx.transAxes,
-            fontsize=6.5, color=INK, ha='center', va='top')
+            fontsize=8, color=INK, ha='center', va='top')
     print(f'{fx}: Bi-O ' + ', '.join(f'{x:.3f}' for x in r[nb]) + f' | Bi_tet kaymasi {np.linalg.norm(c0):.3f} A')
     cx.set_title(ttl, pad=2); cx.set(xlim=(-2.9, 2.9), ylim=(-2.5, 3.1), aspect='equal'); cx.set_xticks([]); cx.set_yticks([])
-    for sp in cx.spines.values(): sp.set_color('#d8d7d2')
-    if j == 0: cx.plot([1.6, 2.6], [-2.2, -2.2], color=INK, lw=1.5); cx.text(2.1, -2.05, '1 Å', ha='center', va='bottom', fontsize=6.5)
+    for sp in cx.spines.values(): sp.set_visible(True); sp.set_color('#d8d7d2')     # kutu: onceki hucrelerin rcParams ayari (ust/sag cerceve kapali) etkilemesin
+    if j == 0: cx.plot([1.6, 2.6], [-2.2, -2.2], color=INK, lw=1.5); cx.text(2.1, -2.05, '1 Å', ha='center', va='bottom', fontsize=8)
 fig.savefig(f'{OUT}/Fig1_rev1.png', bbox_inches='tight')
 fig.savefig(f'{OUT}/Fig1_rev1.tif', dpi=600, bbox_inches='tight', pil_kwargs={'compression': 'tiff_lzw'}); plt.show()

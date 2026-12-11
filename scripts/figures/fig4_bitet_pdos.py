@@ -5,11 +5,11 @@ try:
     from google.colab import drive; drive.mount('/content/drive'); R0 = '/content/drive/MyDrive'
 except ImportError: R0 = os.environ.get('YEREL', '.')
 g = lambda pat: (glob.glob(f'{R0}/Research/DFT/Bi25FeO39/{pat}') or glob.glob(f'{R0}/**/{os.path.basename(pat)}', recursive=True))[0]
-TAR = g('Veri/sekil_v2.tar.gz'); OUT = os.path.dirname(g('SillenitA/JSSC/Rev1/Sekiller/Bi25FeO40_relaxed_VESTA_v2.png'))
+TAR = g('Veri/sekil_v2.tar.gz'); OUT = os.path.dirname(g('Sillenit_A/JSSC/Rev1/Sekiller/Bi25FeO40_relaxed_VESTA_v2.png'))
 tarfile.open(TAR).extractall('/tmp', filter='data') if hasattr(tarfile, 'data_filter') else tarfile.open(TAR).extractall('/tmp')
 D = '/tmp/sekil_v2'; INK, MUTED, GRID = '#1a1a1a', '#6b6a66', '#e6e5e0'; C6P = '#6250d6'
 LAB = {'saf': r'Bi$_{25}$FeO$_{40}$', 'B': 'vacancy at B', 'A': 'vacancy at A', 'C': 'vacancy at C'}
-plt.rcParams.update({'font.size': 9, 'axes.titlesize': 9, 'legend.fontsize': 8, 'savefig.dpi': 600, 'legend.frameon': False,
+plt.rcParams.update({'font.size': 9, 'axes.titlesize': 9, 'legend.fontsize': 9, 'savefig.dpi': 600, 'legend.frameon': False,
                      'axes.spines.top': False, 'axes.spines.right': False})
 fig, axs = plt.subplots(4, 1, figsize=(3.4, 6.0), sharex=True, gridspec_kw={'hspace': 0.32})
 for ax, (r, n) in zip(axs, [('uS0', 'saf'), ('uB0', 'B'), ('uA0', 'A'), ('uC0', 'C')]):

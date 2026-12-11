@@ -1,9 +1,9 @@
-# Sekil (rev1): Bi_tet–O pCOHP, LOBSTER 6.0.0 (PAW, U = 0, nscf nosym 2x2x2). Veri: PaperA_rev1_H4.tar.gz (Drive SillenitA/JSSC/Rev1)
+# ==== Makale A - Sekil 5  (rev1): Bi_tet–O pCOHP, LOBSTER 6.0.0 (PAW, U = 0, nscf nosym 2x2x2). Veri: PaperA_rev1_H4.tar.gz (Drive SillenitA/JSSC/Rev1)
 import glob, os, re, tarfile, numpy as np, matplotlib.pyplot as plt
 try:
     from google.colab import drive; drive.mount('/content/drive'); R = '/content/drive/MyDrive'
 except ImportError: R = os.environ.get('YEREL', '.')
-T = (glob.glob(f'{R}/Research/DFT/Bi25FeO39/SillenitA/JSSC/Rev1/PaperA_rev1_H4.tar.gz') or glob.glob(f'{R}/**/PaperA_rev1_H4.tar.gz', recursive=True))[0]
+T = (glob.glob(f'{R}/Research/DFT/Bi25FeO39/Sillenit_A/JSSC/Rev1/PaperA_rev1_H4.tar.gz') or glob.glob(f'{R}/**/PaperA_rev1_H4.tar.gz', recursive=True))[0]
 D = '/tmp/h4'; os.makedirs(D, exist_ok=True); tarfile.open(T).extractall(D, filter='data') if hasattr(tarfile, 'data_filter') else tarfile.open(T).extractall(D); OUT = os.path.join(os.path.dirname(T), 'Sekiller'); os.makedirs(OUT, exist_ok=True)
 def oku(f, tet='Bi26'):
     L = open(f).read().splitlines(); p = L[1].split(); n, ns, ne = int(p[0]), int(p[1]), int(p[2])
