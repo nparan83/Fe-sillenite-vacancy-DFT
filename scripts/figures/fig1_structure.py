@@ -5,6 +5,7 @@ import glob, os, tarfile, numpy as np, matplotlib.pyplot as plt
 from matplotlib.patches import Patch, Circle, Polygon
 from matplotlib.lines import Line2D
 from matplotlib.legend_handler import HandlerTuple
+import matplotlib.patheffects as pe
 try:
     from google.colab import drive; drive.mount('/content/drive'); R0 = '/content/drive/MyDrive'
 except ImportError: R0 = os.environ.get('YEREL', '.')
@@ -81,7 +82,7 @@ for j, (fx, ttl) in enumerate(LAB):
         cx.add_patch(Circle((v @ ev, v @ eu), 0.26 * (1 + 0.15 * (v @ ew) / 2.75), fc=C_O, ec='#7a1a14', lw=0.5, zorder=3))
     cx.add_patch(Circle((0, 0), 0.36, fc=A_BIT, ec=INK, lw=0.6, zorder=4))
     c0 = mi(np.full(3, aa / 2) - R[t], aa)                      # ideal 1b konumu
-    if np.linalg.norm(c0) > 0.05: cx.plot(c0 @ ev, c0 @ eu, '+', color=MUTED, ms=7, mew=1.2, zorder=5)
+    if np.linalg.norm(c0) > 0.05: cx.plot(c0 @ ev, c0 @ eu, '+', color='white', ms=8, mew=1.4, zorder=5, path_effects=[pe.withStroke(linewidth=2.6, foreground=INK)])
     vb = mi((np.full(3, 0.61386) - 0.5) * aa + c0, aa)          # B sitesi
     if np.min(np.linalg.norm(d - vb, axis=1)) > 0.8:
         cx.add_patch(Circle((vb @ ev, vb @ eu), 0.40, fc='none', ec=SC['B'], lw=1.5, zorder=3))
